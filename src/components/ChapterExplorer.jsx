@@ -2,8 +2,8 @@ import { useEffect, useState } from "react";
 import { ArrowRightIcon, CloseIcon } from "./Icons";
 import { getParicchedaByNumber } from "../lib/abhidhammaLoader";
 import { toMyanmarDigits } from "../lib/content";
+import { BOOKMARK_KEY, notifyProgressChange } from "../lib/progress";
 
-const BOOKMARK_KEY = "abhidhamma:bookmarked-chapters:v1";
 const FONT_MIN = 14;
 const FONT_MAX = 24;
 const FONT_STEP = 2;
@@ -58,6 +58,7 @@ function writeBookmarks(numbers) {
   try {
     if (typeof window === "undefined" || !window.localStorage) return false;
     window.localStorage.setItem(BOOKMARK_KEY, JSON.stringify(numbers));
+    notifyProgressChange();
     return true;
   } catch {
     return false;

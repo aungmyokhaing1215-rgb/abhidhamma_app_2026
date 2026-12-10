@@ -4,8 +4,7 @@ import {
   getParicchedaByNumber,
 } from "./abhidhammaLoader";
 import { toMyanmarDigits } from "./content";
-
-const SCORE_KEY = "abhidhamma:study-score:v1";
+import { QUIZ_SCORE_KEY, notifyProgressChange } from "./progress";
 
 const TYPE_META = {
   1: { id: "citta", label: "စိတ်" },
@@ -467,7 +466,7 @@ export function readStudyScore() {
     if (typeof window === "undefined" || !window.localStorage) {
       return { attempted: 0, correct: 0 };
     }
-    const raw = window.localStorage.getItem(SCORE_KEY);
+    const raw = window.localStorage.getItem(QUIZ_SCORE_KEY);
     if (!raw) return { attempted: 0, correct: 0 };
     const parsed = JSON.parse(raw);
     return {
@@ -487,7 +486,8 @@ export function recordStudyAnswer(isCorrect) {
   };
   try {
     if (typeof window !== "undefined" && window.localStorage) {
-      window.localStorage.setItem(SCORE_KEY, JSON.stringify(next));
+      window.localStorage.setItem(QUIZ_SCORE_KEY, JSON.stringify(next));
+      notifyProgressChange();
     }
   } catch {
     return next;
@@ -498,7 +498,8 @@ export function recordStudyAnswer(isCorrect) {
 export function resetStudyScore() {
   try {
     if (typeof window !== "undefined" && window.localStorage) {
-      window.localStorage.removeItem(SCORE_KEY);
+      window.localStorage.removeItem(QUIZ_SCORE_KEY);
+      notifyProgressChange();
     }
     return { attempted: 0, correct: 0 };
   } catch {

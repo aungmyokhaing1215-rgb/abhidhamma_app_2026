@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { DharmachakraIcon } from "./Icons";
 
 const actions = [
@@ -58,6 +59,13 @@ function ActionPill({ action, onAction }) {
 }
 
 export default function AppHeader({ onAction, onHome }) {
+  const [mobileOpen, setMobileOpen] = useState(false);
+
+  const handleAction = (id) => {
+    setMobileOpen(false);
+    onAction(id);
+  };
+
   return (
     <header className="sticky top-0 z-40 border-b border-white/5 bg-midnight/85 backdrop-blur-xl">
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold-500/45 to-transparent" />
@@ -96,15 +104,34 @@ export default function AppHeader({ onAction, onHome }) {
           </div>
         </div>
 
+        <div className="flex items-center justify-between gap-3 pb-1.5 sm:hidden">
+          <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-slate-500">
+            အမြန်လုပ်ဆောင်ချက်များ
+          </span>
+          <button
+            type="button"
+            onClick={() => setMobileOpen((value) => !value)}
+            aria-expanded={mobileOpen}
+            aria-controls="quick-actions"
+            className="inline-flex items-center gap-1.5 rounded-full border border-slate-700/70 bg-slate-800/50 px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:border-gold-500/40 hover:text-white"
+          >
+            {mobileOpen ? "ပိတ်ရန်" : "ကိရိယာများ"}
+            <span aria-hidden="true">{mobileOpen ? "×" : "▾"}</span>
+          </button>
+        </div>
+
         <nav
+          id="quick-actions"
           aria-label="အမြန်လုပ်ဆောင်ချက်များ"
-          className="no-scrollbar -mx-1 flex snap-x items-center gap-2 overflow-x-auto px-1 pb-3.5"
+          className={`no-scrollbar -mx-1 items-center gap-2 px-1 pb-3.5 ${
+            mobileOpen ? "flex flex-wrap" : "hidden"
+          } sm:flex sm:flex-nowrap sm:overflow-x-auto`}
         >
           {actions.map((action) => (
             <ActionPill
               key={action.id}
               action={action}
-              onAction={onAction}
+              onAction={handleAction}
             />
           ))}
         </nav>

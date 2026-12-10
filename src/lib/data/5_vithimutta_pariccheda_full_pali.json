@@ -1,0 +1,352 @@
+{
+  "metadata": {
+    "treatise_pali_roman": "Abhidhammattha-saṅgaha",
+    "treatise_pali_myanmar": "အဘိဓမ္မတ္ထသင်္ဂဟ",
+    "chapter_number": 5,
+    "chapter_title_pali_roman": "Pañcamo Paricchedo — Vīthimuttasaṅgahavibhāgo",
+    "chapter_title_pali_myanmar": "ပဉ္စမော ပရိစ္ဆေဒေါ — ဝီထိမုတ္တသင်္ဂဟဝိဘာဂေါ",
+    "chapter_title_myanmar": "ပဉ္စမပိုင်း — ဝီထိမုတ်ပိုင်း (ဝီထိပြင်ပ စိတ်ဖြစ်စဉ်၊ ဘုံ၊ ပဋိသန္ဓေ၊ ကံ၊ မရဏ)",
+    "author": "Ācariya Anuruddha (အရှင်အနုရုဒ္ဓါထေရ်)"
+  },
+  "full_pali_text_sections": [
+    {
+      "section_id": "5.0_uddesa",
+      "title_pali": "ဝီထိမုတ္တသင်္ဂဟ ဥဒ္ဒေသဂါထာ (Introductory Overview)",
+      "type": "gatha",
+      "pali_myanmar": "ဣစ္စေဝံ စိတ္တပ္ပဝတ္တိယာ ဝုတ္တာယ၊ ဣဒါနိ ဝီထိမုတ္တသင်္ဂဟော နာမ ဝုစ္စတိ။\n\nဝီထိမုတ္တေ ပန ဘူမိစတုက္ကံ၊ ပဋိသန္ဓိစတုက္ကံ၊ ကမ္မစတုက္ကံ၊ ကမ္မနိဗ္ဗတ္တိစတုက္ကဉ္စေတိ စတုက္ကာနိ စတ္တာရိ ဝေဒိတဗ္ဗာနိ။",
+      "pali_roman": "Iccevaṃ cittappavattiyā vuttāya, idāni vīthimuttasaṅgaho nāma vuccati.\n\nVīthimutte pana bhūmicatukkaṃ, paṭisandhicatukkaṃ, kammacatukkaṃ, kammanibbatticatukkañ ceti catukkāni cattāri veditabbāni."
+    },
+    {
+      "section_id": "5.1_bhumicatukka",
+      "title_pali": "ဘူမိစတုက္က (ဘုံ ၄ ပါး အပြား)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "တတ္ထ ဘူမိစတုက္ကေ တာဝ အပါယဘူမိ၊ ကာမာဝစရသုဂတိဘူမိ၊ ရူပါဝစရဘူမိ၊ အရူပါဝစရဘူမိ စေတိ စတဿော ဘူမယော ဟောန္တိ။\n\nတတ္ထ နိရယော၊ တိရစ္ဆာနယောနိ၊ ပေတ္တိဝိသယော၊ အသုရကာယော စေတိ စတဿော အပါယဘူမယော နာမ။\n\nမာနုသံ၊ စာတုမဟာရာဇိကံ၊ တာဝတိံသံ၊ ယာမံ၊ တုသိတံ၊ နိမ္မာနရတိံ၊ ပရနိမ္မိတဝသဝတ္တိ စေတိ သတ္တ ကာမာဝစရသုဂတိဘူမယော နာမ။ ဧတာ စ သတ္တ စတဿော စ ဧကာဒသ ကာမာဝစရဘူမယော နာမ။\n\nဗြဟ္မပာရိသဇ္ဇာ၊ ဗြဟ္မပုရောဟိတာ၊ မဟာဗြဟ္မာ စေတိ တယော ပဌမဇ္ဈာနဘူမိယော။\nပရိတ္တာဘာ၊ အပ္ပမာဏာဘာ၊ အာဘဿရာ စေတိ တယော ဒုတိယဇ္ဈာနဘူမိယော။\nပရိတ္တသုဘာ၊ အပ္ပမာဏသုဘာ၊ သုဘကိဏှာ စေတိ တယော တတိယဇ္ဈာနဘူမိယော။\nဝေဟပ္ဖလာ၊ အသညသတ္တာ၊ သုဒ္ဓါဝါသာ စေတိ သတ္တ စတုတ္ထဇ္ဈာနဘူမိယော။ တတ္ထာပိ အဝိဟာ၊ အတပ္ပါ၊ သုဒဿာ၊ သုဒဿီ၊ အကနိဋ္ဌာ စေတိ ပဉ္စ သုဒ္ဓါဝါသဘူမိယော။ ဧတာ သောဠသ ရူပါဝစရဘူမယော နာမ။\n\nအာကာသာနဉ္စာယတနဘူမိ၊ ဝိညာဏဉ္စာယတနဘူမိ၊ အာကိဉ္စညာယတနဘူမိ၊ နေဝသညာနာသညာယတနဘူမိ စေတိ စတဿော အရူပါဝစရဘူမယော နာမ။\n\nအပါယာ သုဂတီ ကာမေ၊ ရူပေ သောဠသ ဘူမိယော။\nအရူပေ စတသော စေတိ၊ စတုဗ္ဗီသတိ ဘူမိယော။",
+      "pali_roman": "Tattha bhūmicatukke tāva apāyabhūmi, kāmāvacarasugatibhūmi, rūpāvacarabhūmi, arūpāvacarabhūmi ceti catasso bhūmayo honti.\n\nTattha nirayo, tiracchānayoni, pettivisayo, asurakāyo ceti catasso apāyabhūmayo nāma.\n\nMānusaṃ, cātumahārājikaṃ, tāvatiṃsaṃ, yāmaṃ, tusitaṃ, nimmānaratī, paranimmitavasavattī ceti satta kāmāvacarasugatibhūmayo nāma. Etā ca satta catasso ca ekādasa kāmāvacarabhūmayo nāma.\n\nBrahmapārisajjā, brahmapurohitā, mahābrahmā ceti tayo paṭhamajjhānabhūmiyo.\nParittābhā, appamāṇābhā, ābhassarā ceti tayo dutiyajjhānabhūmiyo.\nParittasubhā, appamāṇasubhā, subhakiṇhā ceti tayo tatiyajjhānabhūmiyo.\nVehapphalā, asaññasattā, suddhāvāsā ceti satta catutthajjhānabhūmiyo. Tatthā'pi avihā, atappā, sudassā, sudassī, akaniṭṭhā ceti pañca suddhāvāsabhūmiyo. Etā soḷasa rūpāvacarabhūmayo nāma.\n\nĀkāsānañcāyatanabhūmi, viññāṇañcāyatanabhūmi, ākiñcaññāyatanabhūmi, nevasaññānāsaññāyatanabhūmi ceti catasso arūpāvacarabhūmayo nāma.\n\nApāyā sugatī kāme, rūpe soḷasa bhūmiyo;\nArūpe catasso ceti, catubbīsati bhūmiyo."
+    },
+    {
+      "section_id": "5.2_patisandhicatukka",
+      "title_pali": "ပဋိသန္ဓိစတုက္က (ပဋိသန္ဓေ ၄ မျိုး)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "ပဋိသန္ဓိစတုက္ကေ ပန အပါယပဋိသန္ဓိ၊ သုဂတိပဋိသန္ဓိ၊ ဩက္ကန္တိပဋိသန္ဓိ၊ အနိဋ္ဌပဋိသန္ဓိ စေတိ စတဿော ပဋိသန္ဓိယော ဟောန္တိ။\n\nတတ္ထ ဥပေက္ခာသဟဂတသန္တီရဏအကုသလဝိပါကံ အပါယဘူမိယံ ပဋိသန္ဓိ ဘဝင်္ဂ စုတိဝသေန နိဗ္ဗတ္တတိ။ တမေဝ စ ကာမာဝစရသုဂတိယံ ကုသလမူလေန ပဋိသန္ဓိဘဝင်္ဂစုတိဝသေန နိဗ္ဗတ္တတိ။ တထာ ဥပေက္ခာသဟဂတသန္တီရဏကုသလဝိပါကံ မနုဿေသု စေဝ ဇစ္စန္ဓာဒီသု ဒုဂ္ဂတျဟေတုကေသု။ သောမနဿသဟဂတသန္တီရဏကုသလဝိပါကံ ပန ကာမာဝစရသုဂတိယံ ယေဘုယျေန။ အဋ္ဌ မဟာဝိပါကာနိ ပန သဗ္ဗာနိပိ သုဂတိယံ တိဟေတုကဒွိဟေတုကာနံ ယထာရဟံ ပဋိသန္ဓိဘဝင်္ဂစုတိဝသေန နိဗ္ဗတ္တန္တိ။ ဧတ္တာဝတာ ဒသ ကာမာဝစရပဋိသန္ဓိယော နာမ။\n\nရူပဝိပါကာနိ ပန ပဉ္စ ယထာက္ကမံ ရူပါဝစရဘူမီသု ပဋိသန္ဓိဘဝင်္ဂစုတိဝသေန နိဗ္ဗတ္တန္တိ။ န တု အသညသတ္တာနံ။ တေသံ ဟိ ရူပမေဝ ပဋိသန္ဓိ။\n\nတထာ အရူပဝိပါကာနိ စတ္တာရိ ယထာက္ကမံ အရူပါဝစရဘူမီသု ပဋိသန္ဓိဘဝင်္ဂစုတိဝသေန နိဗ္ဗတ္တန္တိ။\n\nဧတ္တာဝတာ ဧကူနဝီသတိ ပဋိသန္ဓိဘဝင်္ဂစုတိဝသေန ပဝတ္တန္တိ။\n\nတတ္ထ အပါယဘူမိယံ ဧကာ ပဋိသန္ဓိ။ ကာမာဝစရသုဂတိယံ နဝ။ ရူပဘူမီသု ပဉ္စ။ အရူပဘူမီသု စတဿောတိ။\n\nဧကာ နဝ စ ပဉ္စ စ၊ စတဿော စာတိ ကေဝလာ။\nဧကူနဝီသတိ ဌာနာ၊ ပဋိသန္ဓိစုတိဂါမိနော။",
+      "pali_roman": "Paṭisandhicatukke pana apāyapaṭisandhi, sugatipaṭisandhi, okkantipaṭisandhi, aniṭṭhapaṭisandhi ceti catasso paṭisandhiyo honti.\n\nTattha upekkhāsahagatasantīraṇa-akusalavipākaṃ apāyabhūmiyaṃ paṭisandhi bhavaṅga cutivasena nibbattati. Tam eva ca kāmāvacarasugatiyaṃ kusalamūlena paṭisandhibhavaṅgacutivasena nibbattati. Tathā upekkhāsahagatasantīraṇakusalavipākaṃ manussesu c'eva jaccandhādīsu duggatyahetukesu. Somanassasahagatasantīraṇakusalavipākaṃ pana kāmāvacarasugatiyaṃ yebhuyyena. Aṭṭha mahāvipākāni pana sabbāni'pi sugatiyaṃ tihetukadvihetukānaṃ yathārahaṃ paṭisandhibhavaṅgacutivasena nibbattanti. Ettāvatā dasa kāmāvacarapaṭisandhiyo nāma.\n\nRūpavipākāni pana pañca yathākkamaṃ rūpāvacarabhūmīsu paṭisandhibhavaṅgacutivasena nibbattanti. Na tu asaññasattānaṃ. Tesaṃ hi rūpam eva paṭisandhi.\n\nTathā arūpavipākāni cattāri yathākkamaṃ arūpāvacarabhūmīsu paṭisandhibhavaṅgacutivasena nibbattanti.\n\nEttāvatā ekūnavīsati paṭisandhibhavaṅgacutivasena pavattanti.\n\nTattha apāyabhūmiyaṃ ekā paṭisandhi. Kāmāvacarasugatiyaṃ nava. Rūpabhūmīsu pañca. Arūpāvacarabhūmīsu catassō'ti.\n\nEkā nava ca pañca ca, catasso cā'ti kevalā;\nEkūnavīsati ṭhānā, paṭisandhicutigāmino."
+    },
+    {
+      "section_id": "5.3_kammacatukka",
+      "title_pali": "ကမ္မစတုက္က (ကံ ၄ မျိုး)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "ကမ္မစတုက္ကေ ပန ပာကဒါနဝသေန၊ ကိစ္စဝသေန၊ ပာကကာလဝသေန၊ ပာကဋ္ဌာနဝသေန စေတိ စတုဗ္ဗိဓော ကမ္မစတုက္ကော ဝေဒိတဗ္ဗော။\n\nတတ္ထ ပာကဒါနဝသေန တာဝ အကုသလကမ္မာနိ၊ ကာမာဝစရကုသလကမ္မာနိ၊ ရူပါဝစရကုသလကမ္မာနိ၊ အရူပါဝစရကုသလကမ္မာနိ စေတိ စတုဗ္ဗိဓံ ဟောတိ။\n\nတတ္ထ ပါဏာတိပါတာဒီနိ ဒသ အကုသလကမ္မပထာနိ ကာမာဝစရေ အကုသလကမ္မာနိ နာမ။ တာနိ စ အပါယေ ပဋိသန္ဓိံ ဒဒန္တိ၊ ပဝတ္တိယံ ပန ဒွိပဉ္စဝိညာဏသမ္ပဋိစ္ဆနသန္တီရဏဝသေန အနိဋ္ဌဖလပ္ပဒါနာနိ ဟောန္တိ။\n\nဒါနသီလဘာဝနာဒီနိ ပန ကာမာဝစရကုသလကမ္မာနိ နာမ။ တာနိ စ ကာမာဝစရသုဂတိယံ ပဋိသန္ဓိံ ဒဒန္တိ၊ ပဝတ္တိယံ ပန ဒွိပဉ္စဝိညာဏသမ္ပဋိစ္ဆနသန္တီရဏဝသေန ဣဋ္ဌာတိဣဋ္ဌဖလပ္ပဒါနာနိ ဟောန္တိ။\n\nရူပဇ္ဈာနကုသလကမ္မာနိ ပန ရူပါဝစရကုသလကမ္မာနိ နာမ။ တာနိ စ ရူပဘူမီသု ပဋိသန္ဓိံ ဒဒန္တိ၊ ပဝတ္တိယံ ပန ရူပဝိပါကမေဝ ဒဒန္တိ။\n\nအရူပဇ္ဈာနကုသလကမ္မာနိ ပန အရူပါဝစရကုသလကမ္မာနိ နာမ။ တာနိ စ အရူပဘူမီသု ပဋိသန္ဓိံ ဒဒန္တိ၊ ပဝတ္တိယံ ပန အရူပဝိပါကမေဝ ဒဒန္တိ။\n\nကိစ္စဝသေန ပန ဇနကံ၊ ဥပတ္ထမ္ဘကံ၊ ဥပပီဠကံ၊ ဥပဃာတကဉ္စေတိ စတုဗ္ဗိဓံ ဟောတိ။\n\nပာကကာလဝသေန ပန ဒိဋ္ဌဓမ္မဝေဒနီယံ၊ ဥပပဇ္ဇဝေဒနီယံ၊ အပရာပရိယဝေဒနီယံ၊ အဟောသိကမ္မဉ္စေတိ စတုဗ္ဗိဓံ ဟောတိ။\n\nပာကဋ္ဌာနဝသေန ပန အကုသလံ၊ ကာမာဝစရကုသလံ၊ မဟဂ္ဂတကုသလဉ္စေတိ တိဗ္ဗိဓံ ဟောတိ။\n\nဂရုကံ မာသန္နဉ္စ၊ အာစိဏ္ဏံ ယဒိဒံ ကတံ။\nကဋတ္တာ စ ဝသေနေတံ၊ ကမ္မံ ဗာဟုလ္လိကံ သိယာ။\n\nဒသာကုသလကမ္မာနိ၊ ဒသ ကုသလကမ္မထာ။\nဇနကာဒိကမ္မာနိ၊ တထာ ဒိဋ္ဌာဒိကမ္မကာ။\nစတုဗ္ဗိဓာ စတုဗ္ဗိဓာ၊ တိဗ္ဗိဓာ စ ယထာက္ကမံ။\nကမ္မဘေဒါ ပဝုတ္တာ တေ၊ သင်္ဂဟေ ကမ္မသညိတေ။",
+      "pali_roman": "Kammacatukke pana pākadānavasena, kiccavasena, pākakālavasena, pākaṭṭhānavasena ceti catubbidho kammacatukko veditabbo.\n\nTattha pākadānavasena tāva akusalakammāni, kāmāvacarakusalakammāni, rūpāvacarakusalakammāni, arūpāvacarakusalakammāni ceti catubbidhaṃ hoti.\n\nTattha pāṇātipātādīni dasa akusalakammapathāni kāmāvacare akusalakammāni nāma. Tāni ca apāye paṭisandhiṃ dadanti, pavattiyaṃ pana dvipañcaviññāṇasampaṭicchanasantīraṇavasena aniṭṭhaphalappadānāni honti.\n\nDānasīlabhāvanādīni pana kāmāvacarakusalakammāni nāma. Tāni ca kāmāvacarasugatiyaṃ paṭisandhiṃ dadanti, pavattiyaṃ pana dvipañcaviññāṇasampaṭicchanasantīraṇavasena iṭṭhāti-iṭṭhaphalappadānāni honti.\n\nRūpajjhānakusalakammāni pana rūpāvacarakusalakammāni nāma. Tāni ca rūpabhūmīsu paṭisandhiṃ dadanti, pavattiyaṃ pana rūpavipākam eva dadanti.\n\nArūpajjhānakusalakammāni pana arūpāvacarakusalakammāni nāma. Tāni ca arūpabhūmīsu paṭisandhiṃ dadanti, pavattiyaṃ pana arūpavipākam eva dadanti.\n\nKiccavasena pana janakaṃ, upatthambhakaṃ, upapīḷakaṃ, upaghātakañ ceti catubbidhaṃ hoti.\n\nPākakālavasena pana diṭṭhadhammavedanīyaṃ, upapajjavedanīyaṃ, aparāpariyavedanīyaṃ, ahosikammañ ceti catubbidhaṃ hoti.\n\nPākaṭṭhānavasena pana akusalaṃ, kāmāvacarakusalaṃ, mahaggatakusalañ ceti tibbidhaṃ hoti.\n\nGarukaṃ māsannaṃ ca, āciṇṇaṃ yadidaṃ kataṃ;\nKaṭattā ca vasen'etaṃ, kammaṃ bāhullikaṃ siyā.\n\nDasākusalakammāni, dasa kusalakammathā;\nJanakādikammāni, tathā diṭṭhādikammakā.\nCatubbidhā catubbidhā, tibbidhā ca yathākkamaṃ;\nKammabhedā pavuttā te, saṅgahe kammasaṅñite."
+    },
+    {
+      "section_id": "5.4_kammanibbatticatukka",
+      "title_pali": "ကမ္မနိဗ္ဗတ္တိစတုက္က (ကံကြောင့် ဖြစ်သော ရုပ်၊ စိတ်၊ ဥတု၊ အာဟာရ ၄ ပါး)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "ကမ္မနိဗ္ဗတ္တိစတုက္ကေ ပန ကမ္မဇာနိ၊ စိတ္တဇာနိ၊ ဥတုဇာနိ၊ အာဟာရဇာနိ စေတိ စတုဗ္ဗိဓာ ပဝတ္တိနိဗ္ဗတ္တိ ဝေဒိတဗ္ဗာ။\n\nတတ္ထ ကမ္မာဘိသင်္ခတာနိ ကမ္မဇာနိ နာမ။ ကမ္မပစ္စယာ ပဝတ္တာနိ စိတ္တဇာနိ နာမ။ ဥတုပစ္စယာ ပဝတ္တာနိ ဥတုဇာနိ နာမ။ အာဟာရပစ္စယာ ပဝတ္တာနိ အာဟာရဇာနိ နာမ။\n\nတတ္ထ အဇ္ဈတ္တိကေသု ကမ္မဇာနေဝ ရူပါနိ ဥပ္ပဇ္ဇန္တိ၊ စိတ္တဇာနိ ဥတုဇာနိ စ။ ဗာဟိရေသု ပန ဥတုဇာနေဝ ရူပါနိ ဥပ္ပဇ္ဇန္တိ၊ ဥတုပစ္စယာ ပဝတ္တာနိ စေတိ။\n\nကမ္မဇာနိ စ စိတ္တဇာနိ စ၊ ဥတုဇာနိ စ အာဟာရဇာနိ စ။\nကမ္မာဘိသင်္ခတာနိ စေဝ၊ ကမ္မပစ္စယာ ပဝတ္တာနိ စ။\nဥတုပစ္စယာ ပဝတ္တာနိ စေဝ၊ အာဟာရပစ္စယာ ပဝတ္တာနိ စ။\n\nဣတိ အဘိဓမ္မတ္ထသင်္ဂဟေ ဝီထိမုတ္တသင်္ဂဟဝိဘာဂေါ နာမ ပဉ္စမော ပရိစ္ဆေဒေါ။",
+      "pali_roman": "Kammanibbatticatukke pana kammajāni, cittajāni, utujāni, āhārajāni ceti catubbidhā pavattinibbatti veditabbā.\n\nTattha kammābhisaṅkhatāni kammajāni nāma. Kammapaccayā pavattāni cittajāni nāma. Utupaccayā pavattāni utujāni nāma. Āhārapaccayā pavattāni āhārajāni nāma.\n\nTattha ajjhattikesu kammajāneva rūpāni uppajjanti, cittajāni utujāni ca. Bāhiresu pana utujāneva rūpāni uppajjanti, utupaccayā pavattāni ceti.\n\nKammajāni ca cittajāni ca, utujāni ca āhārajāni ca;\nKammābhisaṅkhatāni c'eva, kammapaccayā pavattāni ca;\nUtupaccayā pavattāni c'eva, āhārapaccayā pavattāni ca.\n\nIti Abhidhammatthasaṅgahe Vīthimuttasaṅgahavibhāgo nāma pañcamo paricchedo."
+    }
+  ],
+  "structured_vithimutta_categories": {
+    "1_bhumi_catukka": {
+      "pali_name": "Bhūmicatukka (24 Bhūmis)",
+      "myanmar_name": "ဘုံ ၂၄ ပါး",
+      "apaya_4": [
+        {
+          "id": 1,
+          "pali_roman": "Nirayo",
+          "pali_myanmar": "နိရယော"
+        },
+        {
+          "id": 2,
+          "pali_roman": "Tiracchānayoni",
+          "pali_myanmar": "တိရစ္ဆာနယောနိ"
+        },
+        {
+          "id": 3,
+          "pali_roman": "Pettivisayo",
+          "pali_myanmar": "ပေတ္တိဝိသယော"
+        },
+        {
+          "id": 4,
+          "pali_roman": "Asurakāyo",
+          "pali_myanmar": "အသုရကာယော"
+        }
+      ],
+      "kamasugati_7": [
+        {
+          "id": 5,
+          "pali_roman": "Mānusaṃ",
+          "pali_myanmar": "မာနုသံ"
+        },
+        {
+          "id": 6,
+          "pali_roman": "Cātumahārājikaṃ",
+          "pali_myanmar": "စာတုမဟာရာဇိကံ"
+        },
+        {
+          "id": 7,
+          "pali_roman": "Tāvatiṃsaṃ",
+          "pali_myanmar": "တာဝတိံသံ"
+        },
+        {
+          "id": 8,
+          "pali_roman": "Yāmaṃ",
+          "pali_myanmar": "ယာမံ"
+        },
+        {
+          "id": 9,
+          "pali_roman": "Tusitaṃ",
+          "pali_myanmar": "တုသိတံ"
+        },
+        {
+          "id": 10,
+          "pali_roman": "Nimmānaratī",
+          "pali_myanmar": "နိမ္မာနရတိံ"
+        },
+        {
+          "id": 11,
+          "pali_roman": "Paranimmitavasavattī",
+          "pali_myanmar": "ပရနိမ္မိတဝသဝတ္တိ"
+        }
+      ],
+      "rupa_16": [
+        {
+          "id": 12,
+          "pali_roman": "Brahmapārisajjā",
+          "pali_myanmar": "ဗြဟ္မပာရိသဇ္ဇာ",
+          "jhana_group": "Paṭhamajjhāna"
+        },
+        {
+          "id": 13,
+          "pali_roman": "Brahmapurohitā",
+          "pali_myanmar": "ဗြဟ္မပုရောဟိတာ",
+          "jhana_group": "Paṭhamajjhāna"
+        },
+        {
+          "id": 14,
+          "pali_roman": "Mahābrahmā",
+          "pali_myanmar": "မဟာဗြဟ္မာ",
+          "jhana_group": "Paṭhamajjhāna"
+        },
+        {
+          "id": 15,
+          "pali_roman": "Parittābhā",
+          "pali_myanmar": "ပရိတ္တာဘာ",
+          "jhana_group": "Dutiyajjhāna"
+        },
+        {
+          "id": 16,
+          "pali_roman": "Appamāṇābhā",
+          "pali_myanmar": "အပ္ပမာဏာဘာ",
+          "jhana_group": "Dutiyajjhāna"
+        },
+        {
+          "id": 17,
+          "pali_roman": "Ābhassarā",
+          "pali_myanmar": "အာဘဿရာ",
+          "jhana_group": "Dutiyajjhāna"
+        },
+        {
+          "id": 18,
+          "pali_roman": "Parittasubhā",
+          "pali_myanmar": "ပရိတ္တသုဘာ",
+          "jhana_group": "Tatiyajjhāna"
+        },
+        {
+          "id": 19,
+          "pali_roman": "Appamāṇasubhā",
+          "pali_myanmar": "အပ္ပမာဏသုဘာ",
+          "jhana_group": "Tatiyajjhāna"
+        },
+        {
+          "id": 20,
+          "pali_roman": "Subhakiṇhā",
+          "pali_myanmar": "သုဘကိဏှာ",
+          "jhana_group": "Tatiyajjhāna"
+        },
+        {
+          "id": 21,
+          "pali_roman": "Vehapphalā",
+          "pali_myanmar": "ဝေဟပ္ဖလာ",
+          "jhana_group": "Catutthajjhāna"
+        },
+        {
+          "id": 22,
+          "pali_roman": "Asaññasattā",
+          "pali_myanmar": "အသညသတ္တာ",
+          "jhana_group": "Catutthajjhāna"
+        },
+        {
+          "id": 23,
+          "pali_roman": "Avihā",
+          "pali_myanmar": "အဝိဟာ",
+          "jhana_group": "Suddhāvāsa"
+        },
+        {
+          "id": 24,
+          "pali_roman": "Atappā",
+          "pali_myanmar": "အတပ္ပါ",
+          "jhana_group": "Suddhāvāsa"
+        },
+        {
+          "id": 25,
+          "pali_roman": "Sudassā",
+          "pali_myanmar": "သုဒဿာ",
+          "jhana_group": "Suddhāvāsa"
+        },
+        {
+          "id": 26,
+          "pali_roman": "Sudassī",
+          "pali_myanmar": "သုဒဿီ",
+          "jhana_group": "Suddhāvāsa"
+        },
+        {
+          "id": 27,
+          "pali_roman": "Akaniṭṭhā",
+          "pali_myanmar": "အကနိဋ္ဌာ",
+          "jhana_group": "Suddhāvāsa"
+        }
+      ],
+      "arupa_4": [
+        {
+          "id": 28,
+          "pali_roman": "Ākāsānañcāyatanabhūmi",
+          "pali_myanmar": "အာကာသာနဉ္စာယတနဘူမိ"
+        },
+        {
+          "id": 29,
+          "pali_roman": "Viññāṇañcāyatanabhūmi",
+          "pali_myanmar": "ဝိညာဏဉ္စာယတနဘူမိ"
+        },
+        {
+          "id": 30,
+          "pali_roman": "Ākiñcaññāyatanabhūmi",
+          "pali_myanmar": "အာကိဉ္စညာယတနဘူမိ"
+        },
+        {
+          "id": 31,
+          "pali_roman": "Nevasaññānāsaññāyatanabhūmi",
+          "pali_myanmar": "နေဝသညာနာသညာယတနဘူမိ"
+        }
+      ]
+    },
+    "2_patisandhi_catukka": {
+      "pali_name": "Paṭisandhicatukka (4 Types of Rebirth-linking)",
+      "myanmar_name": "ပဋိသန္ဓေ ၄ မျိုး နှင့် ပဋိသန္ဓေစိတ် ၁၉ ပါး",
+      "types_4": [
+        {
+          "id": 1,
+          "pali_roman": "Apāyapaṭisandhi",
+          "pali_myanmar": "အပါယပဋိသန္ဓိ"
+        },
+        {
+          "id": 2,
+          "pali_roman": "Sugatipaṭisandhi",
+          "pali_myanmar": "သုဂတိပဋိသန္ဓိ"
+        },
+        {
+          "id": 3,
+          "pali_roman": "Okkantipaṭisandhi",
+          "pali_myanmar": "ဩက္ကန္တိပဋိသန္ဓိ"
+        },
+        {
+          "id": 4,
+          "pali_roman": "Aniṭṭhapaṭisandhi",
+          "pali_myanmar": "အနိဋ္ဌပဋိသန္ဓိ"
+        }
+      ],
+      "patisandhi_citta_count_by_realm": {
+        "apaya": 1,
+        "kamasugati": 9,
+        "rupa": 5,
+        "arupa": 4,
+        "total": 19
+      }
+    },
+    "3_kamma_catukka": {
+      "pali_name": "Kammacatukka (4 Fourfold Classifications of Kamma)",
+      "myanmar_name": "ကံစတုက္က ၄ စု",
+      "by_vipaka_giving": [
+        {
+          "pali_roman": "Akusalakammāni",
+          "pali_myanmar": "အကုသလကမ္မာနိ"
+        },
+        {
+          "pali_roman": "Kāmāvacarakusalakammāni",
+          "pali_myanmar": "ကာမာဝစရကုသလကမ္မာနိ"
+        },
+        {
+          "id": 3,
+          "pali_roman": "Rūpāvacarakusalakammāni",
+          "pali_myanmar": "ရူပါဝစရကုသလကမ္မာနိ"
+        },
+        {
+          "id": 4,
+          "pali_roman": "Arūpāvacarakusalakammāni",
+          "pali_myanmar": "အရူပါဝစရကုသလကမ္မာနိ"
+        }
+      ],
+      "by_function": [
+        {
+          "pali_roman": "Janakaṃ",
+          "pali_myanmar": "ဇနကံ"
+        },
+        {
+          "pali_roman": "Upatthambhakaṃ",
+          "pali_myanmar": "ဥပတ္ထမ္ဘကံ"
+        },
+        {
+          "pali_roman": "Upapīḷakaṃ",
+          "pali_myanmar": "ဥပပီဠကံ"
+        },
+        {
+          "pali_roman": "Upaghātakaṃ",
+          "pali_myanmar": "ဥပဃာတကံ"
+        }
+      ],
+      "by_rippening_time": [
+        {
+          "pali_roman": "Diṭṭhadhammavedanīyaṃ",
+          "pali_myanmar": "ဒိဋ္ဌဓမ္မဝေဒနီယံ"
+        },
+        {
+          "pali_roman": "Upapajjavedanīyaṃ",
+          "pali_myanmar": "ဥပပဇ္ဇဝေဒနီယံ"
+        },
+        {
+          "pali_roman": "Aparāpariyavedanīyaṃ",
+          "pali_myanmar": "အပရာပရိယဝေဒနီယံ"
+        },
+        {
+          "pali_roman": "Ahosikammaṃ",
+          "pali_myanmar": "အဟောသိကမ္မံ"
+        }
+      ]
+    },
+    "4_kammanibbatti_catukka": {
+      "pali_name": "Kammanibbatticatukka (4 Originations of Rupas)",
+      "myanmar_name": "ကမ္မနိဗ္ဗတ္တိစတုက္က ၄ မျိုး",
+      "types_4": [
+        {
+          "id": 1,
+          "pali_roman": "Kammajāni",
+          "pali_myanmar": "ကမ္မဇာနိ"
+        },
+        {
+          "id": 2,
+          "pali_roman": "Cittajāni",
+          "pali_myanmar": "စိတ္တဇာနိ"
+        },
+        {
+          "id": 3,
+          "pali_roman": "Utujāni",
+          "pali_myanmar": "ဥတုဇာနိ"
+        },
+        {
+          "id": 4,
+          "pali_roman": "Āhārajāni",
+          "pali_myanmar": "အာဟာရဇာနိ"
+        }
+      ]
+    }
+  }
+}

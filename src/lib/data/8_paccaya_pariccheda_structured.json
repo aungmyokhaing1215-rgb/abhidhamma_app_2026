@@ -1,0 +1,442 @@
+{
+  "metadata": {
+    "treatise_pali_roman": "Abhidhammattha-saṅgaha",
+    "treatise_pali_myanmar": "အဘိဓမ္မတ္ထသင်္ဂဟ",
+    "chapter_number": 8,
+    "chapter_title_pali_roman": "Aṭṭhamo Paricchedo — Paccayasaṅgahavibhāgo",
+    "chapter_title_pali_myanmar": "အဋ္ဌမော ပရိစ္ဆေဒေါ — ပစ္စယသင်္ဂဟဝိဘာဂေါ",
+    "chapter_title_myanmar": "အဋ္ဌမပိုင်း — ပစ္စည်းပိုင်း (ပဋိစ္စသမုပ္ပါဒ်နည်း နှင့် ပဋ္ဌာန်းပစ္စည်း ၂၄ ပါး)",
+    "author": "Ācariya Anuruddha (အရှင်အနုရုဒ္ဓါထေရ်)",
+    "content_mode": "structured_outline_and_taxonomy"
+  },
+  "section_summaries": [
+    {
+      "section_id": "8.0_uddesa",
+      "title_myanmar": "ပစ္စည်းပိုင်း ဥဒ္ဒေသ (အကြောင်းအကျိုးဆက်သွယ်ပုံ ၂ နည်း)",
+      "title_pali_roman": "Paccayasaṅgaha Uddesa",
+      "summary_myanmar": "ပရမတ္ထတရားတို့၏ အကြောင်းအကျိုး ကျေးဇူးပြုပုံကို ပဋိစ္စသမုပ္ပါဒ်နည်း (Paṭiccasamuppādanayo) နှင့် ပဋ္ဌာန်းနည်း (Paṭṭhānanayo) ဟူ၍ နှစ်နည်းခွဲခြား ညွှန်းဆိုသော အပိုင်းဖြစ်သည်။"
+    },
+    {
+      "section_id": "8.1_paticcasamuppadanayo",
+      "title_myanmar": "ပဋိစ္စသမုပ္ပါဒ်နည်း (အင်္ဂါ ၁၂ ပါး၊ အလွှာ ၄ လွှာ စသည်)",
+      "title_pali_roman": "Paṭiccasamuppādanayo",
+      "summary_myanmar": "အဝိဇ္ဇာမှ ဇရာမရဏတိုင်အောင် အင်္ဂါ ၁၂ ပါး အစဉ်လိုက် ဖြစ်ပေါ်ပုံနှင့် အတိတ်၊ ပစ္စုပ္ပန်၊ အနာဂတ် ကာလ ၃ ပါး၊ အင်္ဂါ ၁၂ ပါး၊ အခြင်းအရာ ၂၀၊ အစပ် ၃ ပါး၊ အလွှာ ၄ လွှာ၊ မူလ ၂ ပါး၊ ဝဋ် ၃ ပါးတို့ကို စနစ်တကျ ဖွဲ့စည်းပြသော အပိုင်းဖြစ်သည်။"
+    },
+    {
+      "section_id": "8.2_patthananayo",
+      "title_myanmar": "ပဋ္ဌာန်းနည်း (ပစ္စည်း ၂၄ ပါး နှင့် ကျေးဇူးပြုပုံ ၆ မျိုး)",
+      "title_pali_roman": "Paṭṭhānanayo (Catuvīsati Paccayā)",
+      "summary_myanmar": "ဟေတုပစ္စယောမှ အဝိဂတပစ္စယောတိုင်အောင် ပစ္စည်း ၂၄ ပါးကို ဖော်ပြပြီး နာမ်အချင်းချင်း၊ နာမ်နှင့်ရုပ်၊ ပညတ်နှင့်နာမ် စသည်ဖြင့် ကျေးဇူးပြုပုံ ၆ မျိုးနှင့် အာရမ္မဏ၊ အနန္တရ၊ ကမ္မ၊ အတ္ထိ ဟူသော အကျဉ်းပစ္စည်း ၄ မျိုးသို့ စုပေါင်းပြသော အပိုင်းဖြစ်သည်။"
+    },
+    {
+      "section_id": "8.3_pannattibhedo",
+      "title_myanmar": "ပညတ်အပြား (သဒ္ဒပညတ် နှင့် အတ္ထပညတ်)",
+      "title_pali_roman": "Paññattibhedo",
+      "summary_myanmar": "ပရမတ္ထတရားတို့၏ အမှီအာရုံဖြစ်သော ပညတ်တရားများကို သိစေတတ်သော သဒ္ဒပညတ် ၆ မျိုးနှင့် သိအပ်သော အတ္ထပညတ် ၆ မျိုးတို့ဖြင့် ခွဲခြားပြပြီး အခန်းနိဂုံးချုပ်သော အပိုင်းဖြစ်သည်။"
+    }
+  ],
+  "structured_paccaya_list": {
+    "summary_counts": {
+      "major_methods_count": 2,
+      "paticcasamuppada_anga_count": 12,
+      "patthana_paccaya_count": 24,
+      "condensed_paccaya_count": 4,
+      "pannatti_types_count": 2
+    },
+    "categories": [
+      {
+        "category_id": 1,
+        "pali_name": "Paṭiccasamuppādanayo",
+        "myanmar_name": "ပဋိစ္စသမုပ္ပါဒ်နည်း",
+        "groups": [
+          {
+            "group_id": "1.1",
+            "pali_roman": "Dvādasa Aṅgāni (12)",
+            "myanmar_name": "ပဋိစ္စသမုပ္ပါဒ် အင်္ဂါ ၁၂ ပါး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Avijjā",
+                "pali_myanmar": "အဝိဇ္ဇာ",
+                "myanmar": "အဝိဇ္ဇာ (မသိမှု)"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Saṅkhārā",
+                "pali_myanmar": "သင်္ခါရာ",
+                "myanmar": "သင်္ခါရ (ပြုပြင်စီရင်မှု)"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Viññāṇaṃ",
+                "pali_myanmar": "ဝိညာဏံ",
+                "myanmar": "ဝိညာဏ် (ပဋိသန္ဓေစိတ်စသည်)"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Nāmarūpaṃ",
+                "pali_myanmar": "နာမရူပံ",
+                "myanmar": "နာမ်ရုပ်"
+              },
+              {
+                "id": 5,
+                "pali_roman": "Saḷāyatanaṃ",
+                "pali_myanmar": "သဠာယတနံ",
+                "myanmar": "သဠာယတန (အာယတန ၆ ပါး)"
+              },
+              {
+                "id": 6,
+                "pali_roman": "Phasso",
+                "pali_myanmar": "ဖဿော",
+                "myanmar": "ဖဿ (တွေ့ထိမှု)"
+              },
+              {
+                "id": 7,
+                "pali_roman": "Vedanā",
+                "pali_myanmar": "ဝေဒနာ",
+                "myanmar": "ဝေဒနာ (ခံစားမှု)"
+              },
+              {
+                "id": 8,
+                "pali_roman": "Taṇhā",
+                "pali_myanmar": "တဏှာ",
+                "myanmar": "တဏှာ (တပ်မက်မှု)"
+              },
+              {
+                "id": 9,
+                "pali_roman": "Upādānaṃ",
+                "pali_myanmar": "ဥပါဒါနံ",
+                "myanmar": "ဥပါဒါန် (စွဲလမ်းမှု)"
+              },
+              {
+                "id": 10,
+                "pali_roman": "Bhavo",
+                "pali_myanmar": "ဘဝေါ",
+                "myanmar": "ဘဝ (ကမ္မဘဝ၊ ဥပပတ္တိဘဝ)"
+              },
+              {
+                "id": 11,
+                "pali_roman": "Jāti",
+                "pali_myanmar": "ဇာတိ",
+                "myanmar": "ဇာတိ (ပဋိသန္ဓေနေမှု)"
+              },
+              {
+                "id": 12,
+                "pali_roman": "Jarāmaraṇaṃ",
+                "pali_myanmar": "ဇရာမရဏံ",
+                "myanmar": "ဇရာမရဏ (အိုခြင်း၊ သေခြင်း)"
+              }
+            ]
+          },
+          {
+            "group_id": "1.2",
+            "pali_roman": "Paṭiccasamuppāda Saṅgahā",
+            "myanmar_name": "ပဋိစ္စသမုပ္ပါဒ် အစုအဖွဲ့များ (ကာလ၊ အခြင်းအရာ၊ အစပ်၊ အလွှာ၊ မူလ၊ ဝဋ်)",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Tayo Addhā (3)",
+                "pali_myanmar": "တယော အဒ္ဓါ",
+                "myanmar": "ကာလ ၃ ပါး (အတိတ်၊ ပစ္စုပ္ပန်၊ အနာဂတ်)"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Dvādasa Aṅgāni (12)",
+                "pali_myanmar": "ဒွါဒသ အင်္ဂါနိ",
+                "myanmar": "အင်္ဂါ ၁၂ ပါး"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Vīsat'ākārā (20)",
+                "pali_myanmar": "ဝီသတာကာရာ",
+                "myanmar": "အခြင်းအရာ ၂၀ (အတိတ်အကြောင်း ၅၊ ပစ္စုပ္ပန်အကျိုး ၅၊ ပစ္စုပ္ပန်အကြောင်း ၅၊ အနာဂတ်အကျိုး ၅)"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Tisandhi (3)",
+                "pali_myanmar": "တိသန္ဓိ",
+                "myanmar": "အစပ် ၃ ပါး (သင်္ခါရ-ဝိညာဏ်၊ ဝေဒနာ-တဏှာ၊ ကမ္မဘဝ-ဇာတိ)"
+              },
+              {
+                "id": 5,
+                "pali_roman": "Catusaṅkhepā (4)",
+                "pali_myanmar": "စတုသင်္ခေပါ",
+                "myanmar": "အလွှာ ၄ လွှာ"
+              },
+              {
+                "id": 6,
+                "pali_roman": "Tīṇi Vaṭṭāni (3)",
+                "pali_myanmar": "တီဏိ ဝဋ္ဋာနိ",
+                "myanmar": "ဝဋ် ၃ ပါး (ကိလေသဝဋ်၊ ကမ္မဝဋ်၊ ဝိပါကဝဋ်)"
+              },
+              {
+                "id": 7,
+                "pali_roman": "Dve Mūlāni (2)",
+                "pali_myanmar": "ဒွေ မူလာနိ",
+                "myanmar": "မူလ ၂ ပါး (အဝိဇ္ဇာ နှင့် တဏှာ)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category_id": 2,
+        "pali_name": "Paṭṭhānanayo (Catuvīsati Paccayā)",
+        "myanmar_name": "ပဋ္ဌာန်းနည်း (ပစ္စည်း ၂၄ ပါး)",
+        "groups": [
+          {
+            "group_id": "2.1",
+            "pali_roman": "Catuvīsati Paccayā (24)",
+            "myanmar_name": "ပဋ္ဌာန်းပစ္စည်း ၂၄ ပါး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Hetupaccayo",
+                "pali_myanmar": "ဟေတုပစ္စယော",
+                "myanmar": "ဟေတုပစ္စည်း"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Ārammaṇapaccayo",
+                "pali_myanmar": "အာရမ္မဏပစ္စယော",
+                "myanmar": "အာရမ္မဏပစ္စည်း"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Adhipatipaccayo",
+                "pali_myanmar": "အဓိပတိပစ္စယော",
+                "myanmar": "အဓိပတိပစ္စည်း"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Anantarapaccayo",
+                "pali_myanmar": "အနန္တရပစ္စယော",
+                "myanmar": "အနန္တရပစ္စည်း"
+              },
+              {
+                "id": 5,
+                "pali_roman": "Samanantarapaccayo",
+                "pali_myanmar": "သမနန္တရပစ္စယော",
+                "myanmar": "သမနန္တရပစ္စည်း"
+              },
+              {
+                "id": 6,
+                "pali_roman": "Sahajātapaccayo",
+                "pali_myanmar": "သဟဇာတပစ္စယော",
+                "myanmar": "သဟဇာတပစ္စည်း"
+              },
+              {
+                "id": 7,
+                "pali_roman": "Aññamaññapaccayo",
+                "pali_myanmar": "အညမညပစ္စယော",
+                "myanmar": "အညမညပစ္စည်း"
+              },
+              {
+                "id": 8,
+                "pali_roman": "Nissayapaccayo",
+                "pali_myanmar": "နိဿယပစ္စယော",
+                "myanmar": "နိဿယပစ္စည်း"
+              },
+              {
+                "id": 9,
+                "pali_roman": "Upanissayapaccayo",
+                "pali_myanmar": "ဥပနိဿယပစ္စယော",
+                "myanmar": "ဥပနိဿယပစ္စည်း"
+              },
+              {
+                "id": 10,
+                "pali_roman": "Purejātapaccayo",
+                "pali_myanmar": "ပုရေဇာတပစ္စယော",
+                "myanmar": "ပုရေဇာတပစ္စည်း"
+              },
+              {
+                "id": 11,
+                "pali_roman": "Pacchājātapaccayo",
+                "pali_myanmar": "ပစ္ဆာဇာတပစ္စယော",
+                "myanmar": "ပစ္ဆာဇာတပစ္စည်း"
+              },
+              {
+                "id": 12,
+                "pali_roman": "Āsevanapaccayo",
+                "pali_myanmar": "အာသေဝနပစ္စယော",
+                "myanmar": "အာသေဝနပစ္စည်း"
+              },
+              {
+                "id": 13,
+                "pali_roman": "Kammapaccayo",
+                "pali_myanmar": "ကမ္မပစ္စယော",
+                "myanmar": "ကမ္မပစ္စည်း"
+              },
+              {
+                "id": 14,
+                "pali_roman": "Vipākapaccayo",
+                "pali_myanmar": "ဝိပါကပစ္စယော",
+                "myanmar": "ဝိပါကပစ္စည်း"
+              },
+              {
+                "id": 15,
+                "pali_roman": "Āhārapaccayo",
+                "pali_myanmar": "အာဟာရပစ္စယော",
+                "myanmar": "အာဟာရပစ္စည်း"
+              },
+              {
+                "id": 16,
+                "pali_roman": "Indriyapaccayo",
+                "pali_myanmar": "ဣန္ဒြိယပစ္စယော",
+                "myanmar": "ဣန္ဒြိယပစ္စည်း"
+              },
+              {
+                "id": 17,
+                "pali_roman": "Jhānapaccayo",
+                "pali_myanmar": "ဈာနပစ္စယော",
+                "myanmar": "ဈာနပစ္စည်း"
+              },
+              {
+                "id": 18,
+                "pali_roman": "Maggapaccayo",
+                "pali_myanmar": "မဂ္ဂပစ္စယော",
+                "myanmar": "မဂ္ဂပစ္စည်း"
+              },
+              {
+                "id": 19,
+                "pali_roman": "Sampayuttapaccayo",
+                "pali_myanmar": "သမ္ပယုတ္တပစ္စယော",
+                "myanmar": "သမ္ပယုတ္တပစ္စည်း"
+              },
+              {
+                "id": 20,
+                "pali_roman": "Vippayuttapaccayo",
+                "pali_myanmar": "ဝိပ္ပယုတ္တပစ္စယော",
+                "myanmar": "ဝိပ္ပယုတ္တပစ္စည်း"
+              },
+              {
+                "id": 21,
+                "pali_roman": "Atthipaccayo",
+                "pali_myanmar": "အတ္ထိပစ္စယော",
+                "myanmar": "အတ္ထိပစ္စည်း"
+              },
+              {
+                "id": 22,
+                "pali_roman": "Natthipaccayo",
+                "pali_myanmar": "နတ္ထိပစ္စယော",
+                "myanmar": "နတ္ထိပစ္စည်း"
+              },
+              {
+                "id": 23,
+                "pali_roman": "Vigatapaccayo",
+                "pali_myanmar": "ဝိဂတပစ္စယော",
+                "myanmar": "ဝိဂတပစ္စည်း"
+              },
+              {
+                "id": 24,
+                "pali_roman": "Avigatapaccayo",
+                "pali_myanmar": "အဝိဂတပစ္စယော",
+                "myanmar": "အဝိဂတပစ္စည်း"
+              }
+            ]
+          },
+          {
+            "group_id": "2.2",
+            "pali_roman": "Chabbidhā Paccayaghaṭanā (6)",
+            "myanmar_name": "ကျေးဇူးပြုပုံ အစပ် ၆ မျိုး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Nāmaṃ nāmassa (6)",
+                "pali_myanmar": "နာမံ နာမဿ",
+                "myanmar": "နာမ်တရားက နာမ်တရားအား ကျေးဇူးပြုပုံ ၆ မျိုး"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Nāmaṃ nāmarūpānaṃ (5)",
+                "pali_myanmar": "နာမံ နာမရူပါနံ",
+                "myanmar": "နာမ်တရားက နာမ်ရုပ်တရားအား ကျေးဇူးပြုပုံ ၅ မျိုး"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Nāmaṃ rūpassa (1)",
+                "pali_myanmar": "နာမံ ရူပဿ",
+                "myanmar": "နာမ်တရားက ရုပ်တရားအား ကျေးဇူးပြုပုံ ၁ မျိုး (ပစ္ဆာဇာတ)"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Rūpaṃ nāmassa (1)",
+                "pali_myanmar": "ရူပံ နာမဿ",
+                "myanmar": "ရုပ်တရားက နာမ်တရားအား ကျေးဇူးပြုပုံ ၁ မျိုး (ပုရေဇာတ)"
+              },
+              {
+                "id": 5,
+                "pali_roman": "Paññattināmarūpāni nāmassa (2)",
+                "pali_myanmar": "ပညတ္တိနာမရူပါနိ နာမဿ",
+                "myanmar": "ပညတ်နှင့် နာမ်ရုပ်တို့က နာမ်တရားအား ကျေးဇူးပြုပုံ ၂ မျိုး (အာရမ္မဏ၊ ဥပနိဿယ)"
+              },
+              {
+                "id": 6,
+                "pali_roman": "Nāmarūpāni nāmarūpānaṃ (9)",
+                "pali_myanmar": "နာမရူပါနိ နာမရူပါနံ",
+                "myanmar": "နာမ်ရုပ်တရားတို့က နာမ်ရုပ်တရားတို့အား ကျေးဇူးပြုပုံ ၉ မျိုး"
+              }
+            ]
+          },
+          {
+            "group_id": "2.3",
+            "pali_roman": "Catubbidho Paccayasaṅkhepo (4)",
+            "myanmar_name": "အကျဉ်းပစ္စည်း ၄ မျိုး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Ārammaṇa",
+                "pali_myanmar": "အာရမ္မဏ",
+                "myanmar": "အာရမ္မဏပစ္စည်း"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Anantara",
+                "pali_myanmar": "အနန္တရ",
+                "myanmar": "အနန္တရပစ္စည်း"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Kamma",
+                "pali_myanmar": "ကမ္မ",
+                "myanmar": "ကမ္မပစ္စည်း"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Atthi",
+                "pali_myanmar": "အတ္ထိ",
+                "myanmar": "အတ္ထိပစ္စည်း"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category_id": 3,
+        "pali_name": "Paññattibhedo",
+        "myanmar_name": "ပညတ်အပြား",
+        "groups": [
+          {
+            "group_id": "3.1",
+            "pali_roman": "Duvidhā Paññatti (2)",
+            "myanmar_name": "ပညတ် ၂ မျိုး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Saddapaññatti (6)",
+                "pali_myanmar": "သဒ္ဒပညတ္တိ",
+                "myanmar": "သဒ္ဒပညတ် ၆ မျိုး (သိစေတတ်သော အမည်ပညတ်)"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Atthapaññatti (6)",
+                "pali_myanmar": "အတ္ထပညတ္တိ",
+                "myanmar": "အတ္ထပညတ် ၆ မျိုး (သိအပ်သော အနက်ပညတ်)"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

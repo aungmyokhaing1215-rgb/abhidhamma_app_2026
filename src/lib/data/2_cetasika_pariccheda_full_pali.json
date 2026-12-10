@@ -1,0 +1,449 @@
+{
+  "metadata": {
+    "treatise_pali_roman": "Abhidhammattha-saṅgaha",
+    "treatise_pali_myanmar": "အဘိဓမ္မတ္ထသင်္ဂဟ",
+    "chapter_number": 2,
+    "chapter_title_pali_roman": "Dutiyo Paricchedo — Cetasikasaṅgahavibhāgo",
+    "chapter_title_pali_myanmar": "ဒုတိယော ပရိစ္ဆေဒေါ — စေတသိကသင်္ဂဟဝိဘာဂေါ",
+    "chapter_title_myanmar": "ဒုတိယပိုင်း — စေတသိက်ပိုင်း (စေတသိက် ၅၂ ပါး)",
+    "author": "Ācariya Anuruddha (အရှင်အနုရုဒ္ဓါထေရ်)"
+  },
+  "full_pali_text_sections": [
+    {
+      "section_id": "2.0_uddesa_and_lakkhanam",
+      "title_pali": "စေတသိကလက္ခဏနှင့် ဥဒ္ဒေသ (Characteristics & Overview of 52 Cetasikas)",
+      "type": "gatha_and_cunniya",
+      "pali_myanmar": "ဧကုပ္ပါဒနိရောဓာ စ၊ ဧကာလမ္ဗဏဝတ္ထုကာ။\nစေတောယုတ္တာ ဒွိပညာသ၊ ဓမ္မာ စေတသိကာ မတာ။\n\nကထံ?\n(၁) ဖဿော၊ ဝေဒနာ၊ သညာ၊ စေတနာ၊ ဧကဂ္ဂတာ၊ ဇီဝိတိန္ဒြိယံ၊ မနသိကာရော စေတိ သတ္တိမေ စေတသိကာ သဗ္ဗစိတ္တသာဓာရဏာ နာမ။\n\n(၂) ဝိတက္ကော၊ ဝိစာရော၊ အဓိမောက္ခော၊ ဝီရိယံ၊ ပီတိ၊ ဆန္ဒော စေတိ ဆ ဣမေ စေတသိကာ ပကိဏ္ဏကာ နာမ။\n\nဧဝမေတေ တေရသ စေတသိကာ အညသမာနာတိ ဝေဒိတဗ္ဗာ။\n\n(၃) မောဟော၊ အဟိရိကံ၊ အနောတ္တပ္ပံ၊ ဥဒ္ဓစ္စံ၊ လောဘော၊ ဒိဋ္ဌိ၊ မာနော၊ ဒေါသော၊ ဣဿာ၊ မစ္ဆရိယံ၊ ကုက္ကုစ္စံ၊ ထိနံ၊ မိဒ္ဓံ၊ ဝိစိကိစ္ဆာ စေတိ စုဒ္ဒသိမေ စေတသိကာ အကုသလာ နာမ။\n\n(၄) သဒ္ဓါ၊ သတိ၊ ဟိရီ၊ ဩတ္တပ္ပံ၊ အလောဘော၊ အဒေါသော၊ တတြမဇ္ဈတ္တတာ၊ ကာယပဿဒ္ဓိ၊ စိတ္တပဿဒ္ဓိ၊ ကာယလဟုတာ၊ စိတ္တလဟုတာ၊ ကာယမုဒုတာ၊ စိတ္တမုဒုတာ၊ ကာယကမ္မညတာ၊ စိတ္တကမ္မညတာ၊ ကာယပါဂုညတာ၊ စိတ္တပါဂုညတာ၊ ကာယုဇုကတာ၊ စိတ္တုဇုကတာ စေတိ ဧကူနဝီသတိမေ စေတသိကာ သောဘဏသာဓာရဏာ နာမ။\n\n(၅) သမ္မာဝါစာ၊ သမ္မာကမ္မန္တော၊ သမ္မာအာဇီဝေါ စေတိ တိဿော ဝိရတိယော နာမ။\n\n(၆) ကရုဏာ၊ မုဒိတာ ပန အပ္ပမညာယော နာမာတိ သဗ္ဗထာပိ ပညိန္ဒြိယေန သဒ္ဓိံ ပဉ္စဝီသတိမေ စေတသိကာ သောဘဏာတိ ဝေဒိတဗ္ဗာ။\n\nဧတ္တာဝတာ စ —\nတေရသညသမာနာ စ၊ စုဒ္ဒသာကုသလာ တထာ။\nသောဘဏာ ပဉ္စဝီသာတိ၊ ဒွိပညာသ ပကာသိတာ။",
+      "pali_roman": "Ekuppādanirodhā ca, ekālambaṇavatthukā;\nCetoyuttā dvipaññāsa, dhammā cetasikā matā.\n\nKathaṃ?\n(1) Phasso, vedanā, saññā, cetanā, ekaggatā, jīvitindriyaṃ, manasikāro ceti satt'ime cetasikā sabbacittasādhāraṇā nāma.\n\n(2) Vitakko, vicāro, adhimokkho, vīriyaṃ, pīti, chando ceti cha ime cetasikā pakiṇṇakā nāma.\n\nEvam ete terasa cetasikā aññasamānā'ti veditabbā.\n\n(3) Moho, ahirikaṃ, anottappaṃ, uddhaccaṃ, lobho, diṭṭhi, māno, doso, issā, macchariyaṃ, kukkuccaṃ, thinaṃ, middhaṃ, vicikicchā ceti cuddas'ime cetasikā akusalā nāma.\n\n(4) Saddhā, sati, hirī, ottappaṃ, alobho, adoso, tatramajjhattatā, kāyapassaddhi, cittapassaddhi, kāyalahutā, cittalahutā, kāyamudutā, cittamudutā, kāyakammaññatā, cittakammaññatā, kāyapāguññatā, cittapāguññatā, kāyujukatā, cittujukatā ceti ekūnavīsat'ime cetasikā sobhaṇasādhāraṇā nāma.\n\n(5) Sammāvācā, sammākammanto, sammā-ājīvo ceti tisso viratiyo nāma.\n\n(6) Karuṇā, muditā pana appamaññāyo nāmā'ti sabbathā'pi paññindriyena saddhiṃ pañcavīsat'ime cetasikā sobhaṇā'ti veditabbā.\n\nEttāvatā ca —\nTeras'aññasamānā ca, cuddas'ākusalā tathā;\nSobhaṇā pañcavīsā'ti, dvipaññāsa pakāsitā."
+    },
+    {
+      "section_id": "2.1_sampayoganayo",
+      "title_pali": "သမ္ပယောဂနည်း (စေတသိက်တို့၏ စိတ်၌ ယှဉ်ပုံနည်း)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "တေသံ စိတ္တာဝိယုတ္တာနံ၊ ယထာယောဂမိတော ပရံ။\nစိတ္တုပ္ပါဒေသု ပစ္စေကံ၊ သမ္ပယောဂေါ ပဝုစ္စတိ။\nသတ္တ သဗ္ဗတ္ထ ယုဇ္ဇန္တိ၊ ယထာယောဂံ ပကိဏ္ဏကာ။\nစုဒ္ဒသာကုသလေသွေဝ၊ သောဘဏေသွေဝ သောဘဏာ။\n\nကထံ?\nသဗ္ဗစိတ္တသာဓာရဏာ တာဝ သတ္တ စေတသိကာ သဗ္ဗေသုပိ ဧကူနနဝုတိစိတ္တုပ္ပါဒေသု လဗ္ဘန္တိ။\n\nပကိဏ္ဏကေသု ပန —\nဝိတက္ကော တာဝ ဒွိပဉ္စဝိညာဏဝဇ္ဇိတကာမာဝစရစိတ္တေသု စေဝ ဧကာဒသသု ပဌမဇ္ဈာနစိတ္တေသု စေတိ ပဉ္စပညာသစိတ္တေသု ဥပ္ပဇ္ဇတိ။\nဝိစာရော ပန တေသု စေဝ ဧကာဒသသု ဒုတိယဇ္ဈာနစိတ္တေသု စေတိ ဆသဋ္ဌိစိတ္တေသု ဇာယတိ။\nအဓိမောက္ခော ဒွိပဉ္စဝိညာဏဝိစိကိစ္ဆာသဟဂတဝဇ္ဇိတစိတ္တေသု။\nဝီရိယံ ပဉ္စဒွါရာဝဇ္ဇနဒွိပဉ္စဝိညာဏသမ္ပဋိစ္ဆနသန္တီရဏဝဇ္ဇိတစိတ္တေသု။\nပီတိ ဒေါမနဿုပေက္ခာသဟဂတကာယဝိညာဏစတုတ္ထဇ္ဈာနဝဇ္ဇိတစိတ္တေသု။\nဆန္ဒော အဟေတုကမောမူဟဝဇ္ဇိတစိတ္တေသု လဗ္ဘတိ။\n\nတေ ပန စိတ္တုပ္ပါဒါ ယထာက္ကမံ —\nဆသဋ္ဌိ ပဉ္စပညာသ၊ ဧကာဒသ စ သောဠသ။\nသတ္တတိ ဝီသတိ စေဝ၊ ပကိဏ္ဏကဝိဝဇ္ဇိတာ။\nပဉ္စပညာသ ဆသဋ္ဌိ၊ အဋ္ဌသတ္တတိ တေသတ္တတိ။\nဧကပညာသ စေကူန-သတ္တတိ သပကိဏ္ဏကာ။\n\nအကုသလေသု ပန —\nမောဟော၊ အဟိရိကံ၊ အနောတ္တပ္ပံ၊ ဥဒ္ဓစ္စဉ္စေတိ စတ္တာရောမေ စေတသိကာ သဗ္ဗာကုသလသာဓာရဏာ နာမ၊ သဗ္ဗေသုပိ ဒွါဒသသု အကုသလစိတ္တေသု လဗ္ဘန္တိ။\nလောဘော အဋ္ဌသု လောဘသဟဂတစိတ္တေသွေဝ လဗ္ဘတိ။\nဒိဋ္ဌိ စတူသု ဒိဋ္ဌိဂတသမ္ပယုတ္တစိတ္တေသွေဝ လဗ္ဘတိ။\nမာနော စတူသု ဒိဋ္ဌိဂတဝိပ္ပယုတ္တစိတ္တေသွေဝ လဗ္ဘတိ။\nဒေါသော၊ ဣဿာ၊ မစ္ဆရိယံ၊ ကုက္ကုစ္စဉ္စေတိ စတ္တာရောမေ စေတသိကာ ဒွီသု ပဋိဃသမ္ပယုတ္တစိတ္တေသွေဝ လဗ္ဘန္တိ။\nထိနမိဒ္ဓံ ပဉ္စသု သသင်္ခါရိကစိတ္တေသွေဝ လဗ္ဘတိ။\nဝိစိကိစ္ဆာ ဝိစိကိစ္ဆာသဟဂတစိတ္တေယေဝ လဗ္ဘတီတိ။\n\nသဗ္ဗာပုညေသု စတ္တာရော၊ လောဘမူလေ တယော ဂတာ။\nဒေါသမူလေသု စတ္တာရော၊ သသင်္ခါရေ ဒွယံ တထာ။\nဝိစိကိစ္ဆာ ဝိစိကိစ္ဆာ-စိတ္တေ စေတိ စတုဒ္ဒသ။\nဒွါဒသာကုသလေသွေဝ၊ သမ္ပယုဇ္ဇန္တိ ပဉ္စဓာ။\n\nသောဘဏေသု ပန —\nသောဘဏသာဓာရဏာ တာဝ ဧကူနဝီသတိ စေတသိကာ သဗ္ဗေသုပိ ဧကူနသဋ္ဌိသောဘဏစိတ္တေသု သံဝိဇ္ဇန္တိ။\nဝိရတိယော ပန တိဿောပိ လောကုတ္တရစိတ္တေသု သဗ္ဗထာပိ နိယတာ ဧကတောဝ လဗ္ဘန္တိ၊ လောကိယေသု ပန ကာမာဝစရကုသလေသွေဝ ကဒါစိ သန္ဒိဿန္တိ ဝိသုံ ဝိသုံ။\nအပ္ပမညာယော ပန ဒွါဒသသု ပဉ္စမဇ္ဈာနဝဇ္ဇိတမဟဂ္ဂတစိတ္တေသု စေဝ ကာမာဝစရကုသလေသု စ သဟေတုကကာမာဝစရကိရိယစိတ္တေသု စေတိ အဋ္ဌဝီသတိစိတ္တေသွေဝ ကဒါစိ နာနာ ဟုတွာ ဇာယန္တိ၊ ဥပေက္ခာသဟဂတေသု ပန ဧတ္ထ ကရုဏာမုဒိတာ န သန္တီတိ ကေစိ ဝဒန္တိ။\nပညာ ပန ဒွါဒသသု ဉာဏသမ္ပယုတ္တကာမာဝစရစိတ္တေသု စေဝ သဗ္ဗေသုပိ ပဉ္စတိံသ မဟဂ္ဂတလောကုတ္တရစိတ္တေသု စေတိ သတ္တစတ္တာလီသစိတ္တေသု သမ္ပယောဂံ ဂစ္ဆတီတိ။\n\nဧကူနဝီသတိ ဓမ္မာ၊ ဇာယန္တေကူနသဋ္ဌိသု။\nတယော သောဠသစိတ္တေသု၊ အဋ္ဌဝီသတိယံ ဒွယံ။\nပညာ ပကာသိတာ သတ္တ-စတ္တာလီသဝိဓေသု ပိ။\nသမ္ပယုတ္တာ စတုဓေဝံ၊ သောဘဏေသွေဝ သောဘဏာ။\n\nဣဿာ မစ္ဆရိယံ ကုက္ကုစ္စံ၊ ဝိရတီ ကရုဏာဒယော။\nနာနာ ကဒါစိ မာနော စ၊ ထိနမိဒ္ဓံ တထာ သဟ။\nယထာဝုတ္တာနုသာရေန၊ သေသာ နိယတယောဂိနော။\nသင်္ဂဟဉ္စ ပဝက္ခာမိ၊ တေသံ ဒါနိ ယထာရဟံ။",
+      "pali_roman": "Tesaṃ cittāviyuttānaṃ, yathāyogam ito paraṃ;\nCittuppādesu paccekaṃ, sampayogo pavuccati.\nSatta sabbattha yujjanti, yathāyogaṃ pakiṇṇakā;\nCuddas'ākusalesv'eva, sobhaṇesv'eva sobhaṇā.\n\nKathaṃ?\nSabbacittasādhāraṇā tāva satta cetasikā sabbesu'pi ekūnanavuticittuppādesu labbhanti.\n\nPakiṇṇakesu pana —\nVitakko tāva dvipañcaviññāṇavajjitakāmāvacaracittesu c'eva ekādasasu paṭhamajjhānacittesu ceti pañcapaññāsacittesu uppajjati.\nVicāro pana tesu c'eva ekādasasu dutiyajjhānacittesu ceti chasaṭṭhicittesu jāyati.\nAdhimokkho dvipañcaviññāṇavicikicchāsahagatavajjitacittesu.\nVīriyaṃ pañcadvārāvajjanadvipañcaviññāṇasampaṭicchanasantīraṇavajjitacittesu.\nPīti domanassupekkhāsahagatakāyaviññāṇacatutthajjhānavajjitacittesu.\nChando ahetukamomūhavajjitacittesu labbhati.\n\nTe pana cittuppādā yathākkamaṃ —\nChasaṭṭhi pañcapaññāsa, ekādasa ca soḷasa;\nSattati vīsati c'eva, pakiṇṇakavivajjitā.\nPañcapaññāsa chasaṭṭhi, aṭṭhasattati tesattati;\nEkapaññāsa c'ekūna-sattati sapakiṇṇakā.\n\nAkusalesu pana —\nMoho, ahirikaṃ, anottappaṃ, uddhaccañ ceti cattāro'me cetasikā sabbākusalasādhāraṇā nāma, sabbesu'pi dvādasasu akusalacittesu labbhanti.\nLobho aṭṭhasu lobhasahagatacittesv'eva labbhati.\nDiṭṭhi catūsu diṭṭhigatasampayuttacittesv'eva labbhati.\nMāno catūsu diṭṭhigatavippayuttacittesv'eva labbhati.\nDoso, issā, macchariyaṃ, kukkuccañ ceti cattāro'me cetasikā dvīsu paṭighasampayuttacittesv'eva labbhanti.\nThinamiddhaṃ pañcasu sasaṅkhārikacittesv'eva labbhati.\nVicikicchā vicikicchāsahagatacitte'yeva labbhatī'ti.\n\nSabbāpuññesu cattāro, lobhamūle tayo gatā;\nDosamūlesu cattāro, sasaṅkhāre dvayaṃ tathā;\nVicikicchā vicikicchā-citte ceti catuddasa;\nDvādas'ākusalesv'eva, sampayujjanti pañcadhā.\n\nSobhaṇesu pana —\nSobhaṇasādhāraṇā tāva ekūnavīsati cetasikā sabbesu'pi ekūnasaṭṭhisobhaṇacittesu saṃvijjanti.\nViratiyo pana tisso'pi lokuttaracittesu sabbathā'pi niyatā ekato'va labbhanti, lokiyesu pana kāmāvacarakusalesv'eva kadāci sandissanti visuṃ visuṃ.\nAppamaññāyo pana dvādasasu pañcamajjhānavajjitamahaggatacittesu c'eva kāmāvacarakusalesu ca sahetukakāmāvacarakiriyacittesu ceti aṭṭhavīsaticittesv'eva kadāci nānā hutvā jāyanti, upekkhāsahagatesu pana ettha karuṇāmuditā na santī'ti keci vadanti.\nPaññā pana dvādasasu ñāṇasampayuttakāmāvacaracittesu c'eva sabbesu'pi pañcatiṃsa mahaggatalokuttaracittesu ceti sattacattālīsacittesu sampayogaṃ gacchatī'ti.\n\nEkūnavīsati dhammā, jāyant'ekūnasaṭṭhisu;\nTayo soḷasacittesu, aṭṭhavīsatiyaṃ dvayaṃ;\nPaññā pakāsitā satta-cattālīsavidhesu pi;\nSampayuttā catudh'evaṃ, sobhaṇesv'eva sobhaṇā.\n\nIssā macchariyaṃ kukkuccaṃ, viratī karuṇādayo;\nNānā kadāci māno ca, thinamiddhaṃ tathā saha;\nYathāvuttānusārena, sesā niyatayogino;\nSaṅgahañ ca pavakkhāmi, tesaṃ dāni yathārahaṃ."
+    },
+    {
+      "section_id": "2.2_sangahanayo",
+      "title_pali": "သင်္ဂဟနည်း (စိတ်တစ်ပါးစီ၌ စေတသိက်များ ပေါင်းရုံးယှဉ်ပုံနည်း)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "ဆတ္တိံသာနုတ္တရေ ဓမ္မာ၊ ပဉ္စတိံသ မဟဂ္ဂတေ။\nအဋ္ဌတိံသာပိ လဗ္ဘန္တိ၊ ကာမာဝစရသောဘဏေ။\nသတ္တဝီသတျပုညမှိ၊ ဒွါဒသာဟေတုကေတိ စ။\nယထာသမ္ဘဝယောဂေန၊ ပဉ္စဓာ တတ္ထ သင်္ဂဟော။\n\nကထံ?\nလောကုတ္တရေသု တာဝ အဋ္ဌသု မဂ္ဂဖလစိတ္တေသု ပဌမဇ္ဈာနိကေသု အညသမာနာ တေရသ စေတသိကာ၊ အပ္ပမညာဝဇ္ဇိတာ တေဝီသတိ သောဘဏစေတသိကာ စေတိ ဆတ္တိံသ ဓမ္မာ သင်္ဂဟံ ဂစ္ဆန္တိ။\nတထာ ဒုတိယဇ္ဈာနိကေသု ဝိတက္ကဝဇ္ဇာ ပဉ္စတိံသ။\nတတိယဇ္ဈာနိကေသု ဝိတက္ကဝိစာရဝဇ္ဇာ စတုတ္တိံသ။\nစတုတ္ထဇ္ဈာနိကေသု ဝိတက္ကဝိစာရပီတိဝဇ္ဇာ တေတ္တိံသ။\nပဉ္စမဇ္ဈာနိကေသုပိ ဥပေက္ခာသဟဂတေသု တေ ဧဝ တေတ္တိံသ စေတသိကာ သင်္ဂဟံ ဂစ္ဆန္တီတိ သဗ္ဗထာပိ အဋ္ဌသု လောကုတ္တရစိတ္တေသု ပဉ္စကဇ္ဈာနဝသေန ပဉ္စဓာ သင်္ဂဟော ဘဝတိ။\n\nဆတ္တိံသ ပဉ္စတိံသ စ၊ စတုတ္တိံသ ယထာက္ကမံ။\nတေတ္တိံသ ဒွယမိစ္စေဝံ၊ ပဉ္စဓာနုတ္တရေ ဌိတာ။\n\nမဟဂ္ဂတေသု ပန တီသု ပဌမဇ္ဈာနိကေသု တာဝ အညသမာနာ တေရသ စေတသိကာ၊ ဝိရတိတ္တယဝဇ္ဇိတာ ဒွါဝီသတိ သောဘဏစေတသိကာ စေတိ ပဉ္စတိံသ ဓမ္မာ သင်္ဂဟံ ဂစ္ဆန္တိ၊ ကရုဏာမုဒိတာ ပန ဧတ္ထ ပစ္စေကမေဝ ယောဇေတဗ္ဗာ။\nတထာ ဒုတိယဇ္ဈာနိကေသု ဝိတက္ကဝဇ္ဇာ စတုတ္တိံသ။\nတတိယဇ္ဈာနိကေသု ဝိတက္ကဝိစာရဝဇ္ဇာ တေတ္တိံသ။\nစတုတ္ထဇ္ဈာနိကေသု ဝိတက္ကဝိစာရပီတိဝဇ္ဇာ ဒွတ္တိံသ။\nပဉ္စမဇ္ဈာနိကေသု ပန ပန္နရသသု အရူပစိတ္တေသု စ အပ္ပမညာဝဇ္ဇိတာ တိံသ ဓမ္မာ သင်္ဂဟံ ဂစ္ဆန္တီတိ သဗ္ဗထာပိ သတ္တဝီသတိ မဟဂ္ဂတစိတ္တေသု ပဉ္စကဇ္ဈာနဝသေန ပဉ္စဓာ သင်္ဂဟော ဘဝတိ။\n\nပဉ္စတိံသ စတုတ္တိံသ၊ တေတ္တိံသ စ ယထာက္ကမံ။\nဒွတ္တိံသ စေဝ တိံသေတိ၊ ပဉ္စဓာဝ မဟဂ္ဂတေ။\n\nကာမာဝစရသောဘဏေသု ပန ကုသလေသု တာဝ ပဌမဒွယေ အညသမာနာ တေရသ စေတသိကာ၊ ပဉ္စဝီသတိ သောဘဏစေတသိကာ စေတိ အဋ္ဌတိံသ ဓမ္မာ သင်္ဂဟံ ဂစ္ဆန္တိ၊ အပ္ပမညာဝိရတိယော ပန ဧတ္ထ ပဉ္စပိ ပစ္စေကမေဝ ယောဇေတဗ္ဗာ။\nတထာ ဒုတိယဒွယေ ဉာဏဝဇ္ဇိတာ သတ္တတိံသ။\nတတိယဒွယေ ပညာသမ္ပယုတ္တေ ပီတိဝဇ္ဇိတာ သတ္တတိံသ။\nစတုတ္ထဒွယေ ဉာဏပီတိဝဇ္ဇိတာ ဆတ္တိံသ။\nကိရိယေသုပိ ဝိရတိဝဇ္ဇိတာ တထေဝ စတူသု ဒွယေသု စတုဓာ သင်္ဂဟံ ဂစ္ဆန္တိ။\nတထာ ဝိပါကေသု စ အပ္ပမညာဝိရတိဝဇ္ဇိတာ တထေဝ စတူသု ဒွယေသု စတုဓာ သင်္ဂဟံ ဂစ္ဆန္တီတိ သဗ္ဗထာပိ စတုဝီသတိ ကာမာဝစရသောဘဏစိတ္တေသု ဒွယဝသေန ဒွါဒသဓာ သင်္ဂဟော ဘဝတိ။\n\nအဋ္ဌတိံသ သတ္တတိံသ၊ ဒွယံ ဆတ္တိံသကံ သုဘေ။\nကိရိယေ သတ္တတိံသ ဒွေ၊ ဆတ္တိံသ ပဉ္စတိံသ စ။\nပါကေ ဆတ္တိံသ ပဉ္စတိံ-သ ဒွယံ စတုတိံသကံ။\nသဟေတုကာမာဝစရ-ပုညပါကကိရိယာ မတာ။\nန ဝိဇ္ဇန္တေတ္ထ ဝိရတီ၊ ကိရိယေသု စ မဟဂ္ဂတေ။\nအနုတ္တရေ အပ္ပမညာ၊ ကာမပါကေ ဒွယံ တထာ။\nအနုတ္တရေ ဈာနဓမ္မာ၊ အပ္ပမညာ စ မဇ္ဈိမေ။\nဝိရတီ ဉာဏပီတီ စ၊ ပရိတ္တေသု ဝိသေသကာ။\n\nအကုသလေသု ပန လောဘမူလေသု တာဝ ပဌမေ အသင်္ခါရိကေ အညသမာနာ တေရသ စေတသိကာ၊ အကုသလသာဓာရဏာ စတ္တာရော စေတိ သတ္တရသ လောဘဒိဋ္ဌီဟိ သဒ္ဓိံ ဧကူနဝီသတိ ဓမ္မာ သင်္ဂဟံ ဂစ္ဆန္တိ။\nတထာ ဒုတိယေ အသင်္ခါရိကေ လောဘမာနေဟိ သဒ္ဓိံ ဧကူနဝီသတိ။\nတတိယေ အသင်္ခါရိကေ တထေဝ ပီတိဝဇ္ဇိတာ လောဘဒိဋ္ဌီဟိ သဒ္ဓိံ အဋ္ဌာရသ။\nစတုတ္ထေ အသင်္ခါရိကေ တထေဝ လောဘမာနေဟိ သဒ္ဓိံ အဋ္ဌာရသ။\nပဉ္စမေ ပန ပဋိဃသမ္ပယုတ္တေ အသင်္ခါရိကေ ဒေါသော၊ ဣဿာ၊ မစ္ဆရိယံ၊ ကုက္ကုစ္စဉ္စေတိ စတူဟိ သဒ္ဓိံ ပီတိဝဇ္ဇိတာ တေ ဧဝ ဝီသတိ ဓမ္မာ သင်္ဂဟံ ဂစ္ဆန္တိ၊ ဣဿာ မစ္ဆရိယံ ကုက္ကုစ္စံ ပန ဧတ္ထ ပစ္စေကမေဝ ယောဇေတဗ္ဗာ။\nသသင်္ခါရိကေသုပိ ပဉ္စသု တထေဝ ထိနမိဒ္ဓေန သဒ္ဓိံ ဝဍ္ဎေတွာ သင်္ဂဟံ ဂစ္ဆန္တိ။\nဆန္ဒပီတိဝဇ္ဇိတာ ပန အညသမာနာ ဧကာဒသ၊ အကုသလသာဓာရဏာ စတ္တာရော စေတိ ပန္နရသ ဓမ္မာ ဥဒ္ဓစ္စသဟဂတေ သမ္ပယုဇ္ဇန္တိ။\nဝိစိကိစ္ဆာသဟဂတစိတ္တေ စ အဓိမောက္ခဝိရဟိတာ ဝိစိကိစ္ဆာသဟဂတာ တထေဝ ပန္နရသ ဓမ္မာ သမုပလဗ္ဘန္တီတိ သဗ္ဗထာပိ ဒွါဒသာကုသလစိတ္တုပ္ပါဒေသု ပစ္စေကံ ယောဇိယမာနာပိ ဂဏနဝသေန သတ္တဓာ သင်္ဂဟိတာ ဘဝန္တိ။\n\nဧကူနဝီသဋ္ဌာရသ၊ ဝီသေကဝီသ ဝီသတိ။\nဒွါဝီသ ပန္နရသေတိ၊ သတ္တဓာကုသလေ ဌိတာ။\nသာဓာရဏာ စ စတ္တာရော၊ သမာနာ စ ဒသာပရေ။\nစုဒ္ဒသေတေ ပဝုစ္စန္တိ၊ သဗ္ဗာကုသလယောဂိနော။\n\nအဟေတုကေသု ပန ဟသနစိတ္တေ တာဝ ဆန္ဒဝဇ္ဇိတာ အညသမာနာ ဒွါဒသ ဓမ္မာ သင်္ဂဟံ ဂစ္ဆန္တိ။\nတထာ ဝုဋ္ဌောစိတ္တေ ဆန္ဒပီတိဝဇ္ဇိတာ ဧကာဒသ။\nသုခသန္တီရဏေ ဆန္ဒဝီရိယဝဇ္ဇိတာ ဧကာဒသ။\nမနောဓာတုတ္တယာဟေတုကပဋိသန္ဓိယုဂဠေ ဆန္ဒဝီရိယပီတိဝဇ္ဇိတာ ဒသ။\nဒွိပဉ္စဝိညာဏေ ပကိဏ္ဏကဝဇ္ဇိတာ သဗ္ဗစိတ္တသာဓာရဏာ သတ္တေဝ စေတသိကာ သင်္ဂဟံ ဂစ္ဆန္တီတိ သဗ္ဗထာပိ အဋ္ဌာရသသု အဟေတုကစိတ္တုပ္ပါဒေသု ဂဏနဝသေန စတုဓာ သင်္ဂဟော ဘဝတိ။\n\nဒွါဒသေကာဒသ ဒသ၊ သတ္တ စာတိ စတုဗ္ဗိဓော။\nအဋ္ဌာရသာဟေတုကေသု၊ စိတ္တုပ္ပါဒေသု သင်္ဂဟော။\nအဟေတုကေသု သဗ္ဗတ္ထ၊ သတ္တ သေသာ ယထာရဟံ။\nဣတိ ဝိတ္ထာရတော ဝုတ္တော၊ တေတ္တိံသဝိဓသင်္ဂဟော။\n\nဣတ္ထံ စိတ္တာဝိယုတ္တာနံ၊ သမ္ပယောဂဉ္စ သင်္ဂဟံ။\nဉတွာ ဘေဒံ ယထာယောဂံ၊ စိတ္တေန သမမုဒ္ဒိသေ။\n\nဣတိ အဘိဓမ္မတ္ထသင်္ဂဟေ စေတသိကသင်္ဂဟဝိဘာဂေါ နာမ ဒုတိယော ပရိစ္ဆေဒေါ။",
+      "pali_roman": "Chattiṃsānuttare dhammā, pañcatiṃsa mahaggate;\nAṭṭhatiṃsā'pi labbhanti, kāmāvacarasobhaṇe;\nSattavīsaty'apuññamhi, dvādasāhetuketi ca;\nYathāsambhavayogena, pañcadhā tattha saṅgaho.\n\nKathaṃ?\nLokuttaresu tāva aṭṭhasu maggaphalacittesu paṭhamajjhānikesu aññasamānā terasa cetasikā, appamaññāvajjitā tevīsati sobhaṇacetasikā ceti chattiṃsa dhammā saṅgahaṃ gacchanti.\nTathā dutiyajjhānikesu vitakkavajjā pañcatiṃsa.\nTatiyajjhānikesu vitakkavicāravajjā catuttiṃsa.\nCatutthajjhānikesu vitakkavicārapītivajjā tettiṃsa.\nPañcamajjhānikesu'pi upekkhāsahagatesu te eva tettiṃsa cetasikā saṅgahaṃ gacchantī'ti sabbathā'pi aṭṭhasu lokuttaracittesu pañcakajjhānavasena pañcadhā saṅgaho bhavati.\n\nChattiṃsa pañcatiṃsa ca, catuttiṃsa yathākkamaṃ;\nTettiṃsa dvayam icc'evaṃ, pañcadhānuttare ṭhitā.\n\nMahaggatesu pana tīsu paṭhamajjhānikesu tāva aññasamānā terasa cetasikā, viratittayavajjitā dvāvīsati sobhaṇacetasikā ceti pañcatiṃsa dhammā saṅgahaṃ gacchanti, karuṇāmuditā pana ettha paccekam eva yojetabbā.\nTathā dutiyajjhānikesu vitakkavajjā catuttiṃsa.\nTatiyajjhānikesu vitakkavicāravajjā tettiṃsa.\nCatutthajjhānikesu vitakkavicārapītivajjā dvattiṃsa.\nPañcamajjhānikesu pana pannarasasu arūpacittesu ca appamaññāvajjitā tiṃsa dhammā saṅgahaṃ gacchantī'ti sabbathā'pi sattavīsati mahaggatacittesu pañcakajjhānavasena pañcadhā saṅgaho bhavati.\n\nPañcatiṃsa catuttiṃsa, tettiṃsa ca yathākkamaṃ;\nDvattiṃsa c'eva tiṃseti, pañcadhā'va mahaggate.\n\nKāmāvacarasobhaṇesu pana kusalesu tāva paṭhamadvaye aññasamānā terasa cetasikā, pañcavīsati sobhaṇacetasikā ceti aṭṭhatiṃsa dhammā saṅgahaṃ gacchanti, appamaññāviratiyo pana ettha pañca'pi paccekam eva yojetabbā.\nTathā dutiyadvaye ñāṇavajjitā sattatiṃsa.\nTatiyadvaye paññāsampayutte pītivajjitā sattatiṃsa.\nCatutthadvaye ñāṇapītivajjitā chattiṃsa.\nKiriyesu'pi virativajjitā tath'eva catūsu dvayesu catudhā saṅgaho gacchanti.\nTathā vipākesu ca appamaññāvirativajjitā tath'eva catūsu dvayesu catudhā saṅgahaṃ gacchantī'ti sabbathā'pi catuvīsati kāmāvacarasobhaṇacittesu dvayavasena dvādasadhā saṅgaho bhavati.\n\nAṭṭhatiṃsa sattatiṃsa, dvayaṃ chattiṃsakaṃ subhe;\nKiriye sattatiṃsa dve, chattiṃsa pañcatiṃsa ca;\nPāke chattiṃsa pañcatiṃ-sa dvayaṃ catutiṃsakaṃ;\nSahetukāmāvacara-puññapākakiriyā matā;\nNa vijjant'ettha viratī, kiriyesu ca mahaggate;\nAnuttare appamaññā, kāmapāke dvayaṃ tathā;\nAnuttare jhānadhammā, appamaññā ca majjhime;\nViratī ñāṇapītī ca, parittesu visesakā.\n\nAkusalesu pana lobhamūlesu tāva paṭhame asaṅkhārike aññasamānā terasa cetasikā, akusalasādhāraṇā cattāro ceti sattarasa lobhadiṭṭhīhi saddhiṃ ekūnavīsati dhammā saṅgahaṃ gacchanti.\nTathā dutiye asaṅkhārike lobhamānehi saddhiṃ ekūnavīsati.\nTatiye asaṅkhārike tath'eva pītivajjitā lobhadiṭṭhīhi saddhiṃ aṭṭhārasa.\nCatutthe asaṅkhārike tath'eva lobhamānehi saddhiṃ aṭṭhārasa.\nPañcame pana paṭighasampayutte asaṅkhārike doso, issā, macchariyaṃ, kukkuccañ ceti catūhi saddhiṃ pītivajjitā te eva vīsati dhammā saṅgahaṃ gacchanti, issā macchariyaṃ kukkuccaṃ pana ettha paccekam eva yojetabbā.\nSasaṅkhārikesu'pi pañcasu tath'eva thinamiddhena saddhiṃ vaḍḍhetvā saṅgahaṃ gacchanti.\nChandapītivajjitā pana aññasamānā ekādasa, akusalasādhāraṇā cattāro ceti pannarasa dhammā uddhaccasahagate sampayujjanti.\nVicikicchāsahagatacitte ca adhimokkhavirahitā vicikicchāsahagatā tath'eva pannarasa dhammā samupalabbhantī'ti sabbathā'pi dvādas'ākusalacittuppādesu paccekaṃ yojiyamānā'pi gaṇanavasena sattadhā saṅgahitā bhavanti.\n\nEkūnavīsaṭṭhārasa, vīsekavīsa vīsati;\nDvāvīsa pannaraseti, sattadhā'kusale ṭhitā;\nSādhāraṇā ca cattāro, samānā ca dasāpare;\nCuddasete pavuccanti, sabbākusalayogino.\n\nAhetukesu pana hasanacitte tāva chandavajjitā aññasamānā dvādasa dhammā saṅgahaṃ gacchanti.\nTathā vuṭṭhocitte chandapītivajjitā ekādasa.\nSukhasantīraṇe chandavīriyavajjitā ekādasa.\nManodhātuttayāhetukapaṭisandhiyugaḷe chandavīriyapītivajjitā dasa.\nDvipañcaviññāṇe pakiṇṇakavajjitā sabbacittasādhāraṇā satt'eva cetasikā saṅgahaṃ gacchantī'ti sabbathā'pi aṭṭhārasasu ahetukacittuppādesu gaṇanavasena catudhā saṅgaho bhavati.\n\nDvādasekādasa dasa, satta cāti catubbidho;\nAṭṭhārasāhetukesu, cittuppādesu saṅgaho;\nAhetukesu sabbattha, satta sesā yathārahaṃ;\nIti vitthārato vutto, tettiṃsavidhasaṅgaho.\n\nItthaṃ cittāviyuttānaṃ, sampayogañ ca saṅgahaṃ;\nÑatvā bhedaṃ yathāyogaṃ, cittena samam uddise.\n\nIti Abhidhammatthasaṅgahe Cetasikasaṅgahavibhāgo nāma dutiyo paricchedo."
+    }
+  ],
+  "structured_cetasika_list": {
+    "summary_counts": {
+      "total": 52,
+      "breakdown": {
+        "annasamanacetasika": 13,
+        "akusalacetasika": 14,
+        "sobhanacetasika": 25
+      }
+    },
+    "categories": [
+      {
+        "category_id": 1,
+        "pali_name": "Aññasamānacetasikā (13)",
+        "myanmar_name": "အညသမာန်းစေတသိက် ၁၃ ပါး",
+        "subcategories": [
+          {
+            "subcategory_id": "1.1",
+            "pali_name": "Sabbacittasādhāraṇacetasikā (7)",
+            "myanmar_name": "သဗ္ဗစိတ္တသာဓာရဏစေတသိက် ၇ ပါး",
+            "cetasikas": [
+              {
+                "id": 1,
+                "pali_roman": "Phasso",
+                "pali_myanmar": "ဖဿော",
+                "myanmar": "ဖဿစေတသိက်"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Vedanā",
+                "pali_myanmar": "ဝေဒနာ",
+                "myanmar": "ဝေဒနာစေတသိက်"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Saññā",
+                "pali_myanmar": "သညာ",
+                "myanmar": "သညာစေတသိက်"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Cetanā",
+                "pali_myanmar": "စေတနာ",
+                "myanmar": "စေတနာစေတသိက်"
+              },
+              {
+                "id": 5,
+                "pali_roman": "Ekaggatā",
+                "pali_myanmar": "ဧကဂ္ဂတာ",
+                "myanmar": "ဧကဂ္ဂတာစေတသိက်"
+              },
+              {
+                "id": 6,
+                "pali_roman": "Jīvitindriyaṃ",
+                "pali_myanmar": "ဇီဝိတိန္ဒြိယံ",
+                "myanmar": "ဇီဝိတိန္ဒြေစေတသိက်"
+              },
+              {
+                "id": 7,
+                "pali_roman": "Manasikāro",
+                "pali_myanmar": "မနသိကာရော",
+                "myanmar": "မနသိကာရစေတသိက်"
+              }
+            ]
+          },
+          {
+            "subcategory_id": "1.2",
+            "pali_name": "Pakiṇṇakacetasikā (6)",
+            "myanmar_name": "ပကိဏ်းစေတသိက် ၆ ပါး",
+            "cetasikas": [
+              {
+                "id": 8,
+                "pali_roman": "Vitakko",
+                "pali_myanmar": "ဝိတက္ကော",
+                "myanmar": "ဝိတက်စေတသိက်"
+              },
+              {
+                "id": 9,
+                "pali_roman": "Vicāro",
+                "pali_myanmar": "ဝိစာရော",
+                "myanmar": "ဝိစာရစေတသိက်"
+              },
+              {
+                "id": 10,
+                "pali_roman": "Adhimokkho",
+                "pali_myanmar": "အဓိမောက္ခော",
+                "myanmar": "အဓိမောက္ခစေတသိက်"
+              },
+              {
+                "id": 11,
+                "pali_roman": "Vīriyaṃ",
+                "pali_myanmar": "ဝီရိယံ",
+                "myanmar": "ဝီရိယစေတသိက်"
+              },
+              {
+                "id": 12,
+                "pali_roman": "Pīti",
+                "pali_myanmar": "ပီတိ",
+                "myanmar": "ပီတိစေတသိက်"
+              },
+              {
+                "id": 13,
+                "pali_roman": "Chando",
+                "pali_myanmar": "ဆန္ဒော",
+                "myanmar": "ဆန္ဒစေတသိက်"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category_id": 2,
+        "pali_name": "Akusalacetasikā (14)",
+        "myanmar_name": "အကုသိုလ်စေတသိက် ၁၄ ပါး",
+        "subcategories": [
+          {
+            "subcategory_id": "2.1",
+            "pali_name": "Sabbākusalasādhāraṇā (4)",
+            "myanmar_name": "မောစတုက်စေတသိက် ၄ ပါး (သဗ္ဗာကုသလသာဓာရဏ)",
+            "cetasikas": [
+              {
+                "id": 14,
+                "pali_roman": "Moho",
+                "pali_myanmar": "မောဟော",
+                "myanmar": "မောဟစေတသိက်"
+              },
+              {
+                "id": 15,
+                "pali_roman": "Ahirikaṃ",
+                "pali_myanmar": "အဟိရိကံ",
+                "myanmar": "အဟိရိကစေတသိက်"
+              },
+              {
+                "id": 16,
+                "pali_roman": "Anottappaṃ",
+                "pali_myanmar": "အနောတ္တပ္ပံ",
+                "myanmar": "အနောတ္တပ္ပစေတသိက်"
+              },
+              {
+                "id": 17,
+                "pali_roman": "Uddhaccaṃ",
+                "pali_myanmar": "ဥဒ္ဓစ္စံ",
+                "myanmar": "ဥဒ္ဓစ္စစေတသိက်"
+              }
+            ]
+          },
+          {
+            "subcategory_id": "2.2",
+            "pali_name": "Lobhatikaṃ (3)",
+            "myanmar_name": "လောတြိက်စေတသိက် ၃ ပါး",
+            "cetasikas": [
+              {
+                "id": 18,
+                "pali_roman": "Lobho",
+                "pali_myanmar": "လောဘော",
+                "myanmar": "လောဘစေတသိက်"
+              },
+              {
+                "id": 19,
+                "pali_roman": "Diṭṭhi",
+                "pali_myanmar": "ဒိဋ္ဌိ",
+                "myanmar": "ဒိဋ္ဌိစေတသိက်"
+              },
+              {
+                "id": 20,
+                "pali_roman": "Māno",
+                "pali_myanmar": "မာနော",
+                "myanmar": "မာနစေတသိက်"
+              }
+            ]
+          },
+          {
+            "subcategory_id": "2.3",
+            "pali_name": "Dosacatukkaṃ (4)",
+            "myanmar_name": "ဒေါစတုက်စေတသိက် ၄ ပါး",
+            "cetasikas": [
+              {
+                "id": 21,
+                "pali_roman": "Doso",
+                "pali_myanmar": "ဒေါသော",
+                "myanmar": "ဒေါသစေတသိက်"
+              },
+              {
+                "id": 22,
+                "pali_roman": "Issā",
+                "pali_myanmar": "ဣဿာ",
+                "myanmar": "ဣဿာစေတသိက်"
+              },
+              {
+                "id": 23,
+                "pali_roman": "Macchariyaṃ",
+                "pali_myanmar": "မစ္ဆရိယံ",
+                "myanmar": "မစ္ဆရိယစေတသိက်"
+              },
+              {
+                "id": 24,
+                "pali_roman": "Kukkuccaṃ",
+                "pali_myanmar": "ကုက္ကုစ္စံ",
+                "myanmar": "ကုက္ကုစ္စစေတသိက်"
+              }
+            ]
+          },
+          {
+            "subcategory_id": "2.4",
+            "pali_name": "Thidukaṃ & Vicikicchā (3)",
+            "myanmar_name": "ထီဒုက် ၂ ပါး နှင့် ဝိစိကိစ္ဆာ ၁ ပါး",
+            "cetasikas": [
+              {
+                "id": 25,
+                "pali_roman": "Thinaṃ",
+                "pali_myanmar": "ထိနံ",
+                "myanmar": "ထိနစေတသိက်"
+              },
+              {
+                "id": 26,
+                "pali_roman": "Middhaṃ",
+                "pali_myanmar": "မိဒ္ဓံ",
+                "myanmar": "မိဒ္ဓစေတသိက်"
+              },
+              {
+                "id": 27,
+                "pali_roman": "Vicikicchā",
+                "pali_myanmar": "ဝိစိကိစ္ဆာ",
+                "myanmar": "ဝိစိကိစ္ဆာစေတသိက်"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category_id": 3,
+        "pali_name": "Sobhaṇacetasikā (25)",
+        "myanmar_name": "သောဘဏစေတသိက် ၂၅ ပါး",
+        "subcategories": [
+          {
+            "subcategory_id": "3.1",
+            "pali_name": "Sobhaṇasādhāraṇā (19)",
+            "myanmar_name": "သောဘဏသာဓာရဏစေတသိက် ၁၉ ပါး",
+            "cetasikas": [
+              {
+                "id": 28,
+                "pali_roman": "Saddhā",
+                "pali_myanmar": "သဒ္ဓါ",
+                "myanmar": "သဒ္ဓါစေတသိက်"
+              },
+              {
+                "id": 29,
+                "pali_roman": "Sati",
+                "pali_myanmar": "သတိ",
+                "myanmar": "သတိစေတသိက်"
+              },
+              {
+                "id": 30,
+                "pali_roman": "Hirī",
+                "pali_myanmar": "ဟိရီ",
+                "myanmar": "ဟိရီစေတသိက်"
+              },
+              {
+                "id": 31,
+                "pali_roman": "Ottappaṃ",
+                "pali_myanmar": "ဩတ္တပ္ပံ",
+                "myanmar": "ဩတ္တပ္ပစေတသိက်"
+              },
+              {
+                "id": 32,
+                "pali_roman": "Alobho",
+                "pali_myanmar": "အလောဘော",
+                "myanmar": "အလောဘစေတသိက်"
+              },
+              {
+                "id": 33,
+                "pali_roman": "Adoso",
+                "pali_myanmar": "အဒေါသော",
+                "myanmar": "အဒေါသစေတသိက်"
+              },
+              {
+                "id": 34,
+                "pali_roman": "Tatramajjhattatā",
+                "pali_myanmar": "တတြမဇ္ဈတ္တတာ",
+                "myanmar": "တတြမဇ္ဈတ္တတာစေတသိက်"
+              },
+              {
+                "id": 35,
+                "pali_roman": "Kāyapassaddhi",
+                "pali_myanmar": "ကာယပဿဒ္ဓိ",
+                "myanmar": "ကာယပဿဒ္ဓိစေတသိက်"
+              },
+              {
+                "id": 36,
+                "pali_roman": "Cittapassaddhi",
+                "pali_myanmar": "စိတ္တပဿဒ္ဓိ",
+                "myanmar": "စိတ္တပဿဒ္ဓိစေတသိက်"
+              },
+              {
+                "id": 37,
+                "pali_roman": "Kāyalahutā",
+                "pali_myanmar": "ကာယလဟုတာ",
+                "myanmar": "ကာယလဟုတာစေတသိက်"
+              },
+              {
+                "id": 38,
+                "pali_roman": "Cittalahutā",
+                "pali_myanmar": "စိတ္တလဟုတာ",
+                "myanmar": "စိတ္တလဟုတာစေတသိက်"
+              },
+              {
+                "id": 39,
+                "pali_roman": "Kāyamudutā",
+                "pali_myanmar": "ကာယမုဒုတာ",
+                "myanmar": "ကာယမုဒုတာစေတသိက်"
+              },
+              {
+                "id": 40,
+                "pali_roman": "Cittamudutā",
+                "pali_myanmar": "စိတ္တမုဒုတာ",
+                "myanmar": "စိတ္တမုဒုတာစေတသိက်"
+              },
+              {
+                "id": 41,
+                "pali_roman": "Kāyakammaññatā",
+                "pali_myanmar": "ကာယကမ္မညတာ",
+                "myanmar": "ကာယကမ္မညတာစေတသိက်"
+              },
+              {
+                "id": 42,
+                "pali_roman": "Cittakammaññatā",
+                "pali_myanmar": "စိတ္တကမ္မညတာ",
+                "myanmar": "စိတ္တကမ္မညတာစေတသိက်"
+              },
+              {
+                "id": 43,
+                "pali_roman": "Kāyapāguññatā",
+                "pali_myanmar": "ကာယပါဂုညတာ",
+                "myanmar": "ကာယပါဂုညတာစေတသိက်"
+              },
+              {
+                "id": 44,
+                "pali_roman": "Cittapāguññatā",
+                "pali_myanmar": "စိတ္တပါဂုညတာ",
+                "myanmar": "စိတ္တပါဂုညတာစေတသိက်"
+              },
+              {
+                "id": 45,
+                "pali_roman": "Kāyujukatā",
+                "pali_myanmar": "ကာယုဇုကတာ",
+                "myanmar": "ကာယုဇုကတာစေတသိက်"
+              },
+              {
+                "id": 46,
+                "pali_roman": "Cittujukatā",
+                "pali_myanmar": "စိတ္တုဇုကတာ",
+                "myanmar": "စိတ္တုဇုကတာစေတသိက်"
+              }
+            ]
+          },
+          {
+            "subcategory_id": "3.2",
+            "pali_name": "Viratiyo (3)",
+            "myanmar_name": "ဝိရတီစေတသိက် ၃ ပါး",
+            "cetasikas": [
+              {
+                "id": 47,
+                "pali_roman": "Sammāvācā",
+                "pali_myanmar": "သမ္မာဝါစာ",
+                "myanmar": "သမ္မာဝါစာစေတသိက်"
+              },
+              {
+                "id": 48,
+                "pali_roman": "Sammākammanto",
+                "pali_myanmar": "သမ္မာကမ္မန္တော",
+                "myanmar": "သမ္မာကမ္မန္တစေတသိက်"
+              },
+              {
+                "id": 49,
+                "pali_roman": "Sammā-ājīvo",
+                "pali_myanmar": "သမ္မာအာဇီဝေါ",
+                "myanmar": "သမ္မာအာဇီဝစေတသိက်"
+              }
+            ]
+          },
+          {
+            "subcategory_id": "3.3",
+            "pali_name": "Appamaññāyo (2)",
+            "myanmar_name": "အပ္ပမညာစေတသိက် ၂ ပါး",
+            "cetasikas": [
+              {
+                "id": 50,
+                "pali_roman": "Karuṇā",
+                "pali_myanmar": "ကရုဏာ",
+                "myanmar": "ကရုဏာစေတသိက်"
+              },
+              {
+                "id": 51,
+                "pali_roman": "Muditā",
+                "pali_myanmar": "မုဒိတာ",
+                "myanmar": "မုဒိတာစေတသိက်"
+              }
+            ]
+          },
+          {
+            "subcategory_id": "3.4",
+            "pali_name": "Paññindriyaṃ (1)",
+            "myanmar_name": "ပညိန္ဒြေစေတသိက် ၁ ပါး",
+            "cetasikas": [
+              {
+                "id": 52,
+                "pali_roman": "Paññindriyaṃ (Amoho)",
+                "pali_myanmar": "ပညိန္ဒြိယံ (အမောဟော)",
+                "myanmar": "ပညိန္ဒြေစေတသိက်"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

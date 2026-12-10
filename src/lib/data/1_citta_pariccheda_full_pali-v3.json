@@ -1,0 +1,1111 @@
+{
+  "metadata": {
+    "treatise_pali_roman": "Abhidhammattha-saṅgaha",
+    "treatise_pali_myanmar": "အဘိဓမ္မတ္ထသင်္ဂဟ",
+    "chapter_number": 1,
+    "chapter_title_pali_roman": "Paṭhamo Paricchedo — Cittasaṅgahavibhāgo",
+    "chapter_title_pali_myanmar": "ပဌမော ပရိစ္ဆေဒေါ — စိတ္တသင်္ဂဟဝိဘာဂေါ",
+    "chapter_title_myanmar": "ပထမပိုင်း — စိတ်ပိုင်း (စိတ် ၈၉ ပါး / အကျယ် ၁၂၁ ပါး)",
+    "author": "Ācariya Anuruddha (အရှင်အနုရုဒ္ဓါထေရ်)"
+  },
+  "full_pali_text_sections": [
+    {
+      "section_id": "1.0_panama_and_uddesa",
+      "title_pali": "ပဏာမနှင့် ဥဒ္ဒေသ (Introductory Verses & Classification)",
+      "type": "gatha_and_cunniya",
+      "pali_myanmar": "နမော တဿ ဘဂဝတော အရဟတော သမ္မာသမ္ဗုဒ္ဓဿ။\n\nသမ္မာသမ္ဗုဒ္ဓမတုလံ၊ သသဒ္ဓမ္မဂဏုတ္တမံ။\nအဘိဝါဒိယ ဘာသိဿံ၊ အဘိဓမ္မတ္ထသင်္ဂဟံ။\n\nတတ္ထ ဝုတ္တာဘိဓမ္မတ္ထာ၊ စတုဓာ ပရမတ္ထတော။\nစိတ္တံ စေတသိကံ ရူပံ၊ နိဗ္ဗာနမိတိ သဗ္ဗထာ။\n\nတတ္ထ စိတ္တံ တာဝ စတုဗ္ဗိဓံ ဟောတိ — ကာမာဝစရံ၊ ရူပါဝစရံ၊ အရူပါဝစရံ၊ လောကုတ္တရဉ္စေတိ။",
+      "pali_roman": "Namo tassa bhagavato arahato sammāsambuddhassa.\n\nSammāsambuddham atulaṃ, sasaddhammagaṇuttamaṃ;\nAbhivādiya bhāsissaṃ, Abhidhammatthasaṅgahaṃ.\n\nTattha vutt'abhidhammatthā, catudhā paramatthato;\nCittaṃ cetasikaṃ rūpaṃ, nibbānam iti sabbathā.\n\nTattha cittaṃ tāva catubbidhaṃ hoti — Kāmāvacaraṃ, Rūpāvacaraṃ, Arūpāvacaraṃ, Lokuttarañ ceti."
+    },
+    {
+      "section_id": "1.1_akusala_cittani",
+      "title_pali": "အကုသလစိတ္တနိဒ္ဒေသော (အကုသိုလ်စိတ် ၁၂ ပါး)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "တတ္ထ ကတမံ ကာမာဝစရံ?\n\nသောမနဿသဟဂတံ ဒိဋ္ဌိဂတသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊\nသောမနဿသဟဂတံ ဒိဋ္ဌိဂတဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊\nဥပေက္ခာသဟဂတံ ဒိဋ္ဌိဂတသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊\nဥပေက္ခာသဟဂတံ ဒိဋ္ဌိဂတဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကန္တိ\nဣမာနိ အဋ္ဌပိ လောဘသဟဂတစိတ္တာနိ နာမ။\n\nဒေါမနဿသဟဂတံ ပဋိဃသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကန္တိ\nဣမာနိ ဒွေပိ ပဋိဃသမ္ပယုတ္တစိတ္တာနိ နာမ။\n\nဥပေက္ခာသဟဂတံ ဝိစိကိစ္ဆာသမ္ပယုတ္တံ ဧကံ၊\nဥပေက္ခာသဟဂတံ ဥဒ္ဓစ္စသမ္ပယုတ္တံ ဧကန္တိ\nဣမာနိ ဒွေပိ မောမူဟစိတ္တာနိ နာမ။\n\nဣစ္စေဝံ သဗ္ဗထာပိ ဒွါဒသာကုသလစိတ္တာနိ သမတ္တာနိ။\n\nအဋ္ဌဓာ လောဘမူလာနိ၊ ဒေါသမူလာနိ စ ဒွိဓာ။\nမောဟမူလာနိ စ ဒွေတိ၊ ဒွါဒသာကုသလာ သိယုံ။",
+      "pali_roman": "Tattha katamaṃ Kāmāvacaraṃ?\n\nSomanassasahagataṃ diṭṭhigatasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ;\nSomanassasahagataṃ diṭṭhigatavippayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ;\nUpekkhāsahagataṃ diṭṭhigatasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ;\nUpekkhāsahagataṃ diṭṭhigatavippayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekan ti\nimāni aṭṭha'pi lobhasahagatacittāni nāma.\n\nDomanassasahagataṃ paṭighasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekan ti\nimāni dve'pi paṭighasampayuttacittāni nāma.\n\nUpekkhāsahagataṃ vicikicchāsampayuttaṃ ekaṃ,\nUpekkhāsahagataṃ uddhaccasampayuttaṃ ekan ti\nimāni dve'pi momūhacittāni nāma.\n\nIccevaṃ sabbathā'pi dvādas'ākusalacittāni samattāni.\n\nAṭṭhadhā lobhamūlāni, dosamūlāni ca dvidhā;\nMohamūlāni ca dveti, dvādas'ākusalā siyuṃ."
+    },
+    {
+      "section_id": "1.2_ahetuka_cittani",
+      "title_pali": "အဟေတုကစိတ္တနိဒ္ဒေသော (အဟိတ်စိတ် ၁၈ ပါး)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "ဥပေက္ခာသဟဂတံ စက္ခုဝိညာဏံ၊ တထာ သောတဝိညာဏံ၊ ဃာနဝိညာဏံ၊ ဇိဝှါဝိညာဏံ၊ ဒုက္ခသဟဂတံ ကာယဝိညာဏံ၊ ဥပေက္ခာသဟဂတံ သမ္ပဋိစ္ဆနစိတ္တံ၊ ဥပေက္ခာသဟဂတံ သန္တီရဏစိတ္တဉ္စေတိ ဣမာနိ သတ္တပိ အကုသလဝိပါကစိတ္တာနိ နာမ။\n\nဥပေက္ခာသဟဂတံ ကုသလဝိပါကံ စက္ခုဝိညာဏံ၊ တထာ သောတဝိညာဏံ၊ ဃာနဝိညာဏံ၊ ဇိဝှါဝိညာဏံ၊ သုခသဟဂတံ ကာယဝိညာဏံ၊ ဥပေက္ခာသဟဂတံ သမ္ပဋိစ္ဆနစိတ္တံ၊ သောမနဿသဟဂတံ သန္တီရဏစိတ္တံ၊ ဥပေက္ခာသဟဂတံ သန္တီရဏစိတ္တဉ္စေတိ ဣမာနိ အဋ္ဌပိ ကုသလဝိပါကာဟေတုကစိတ္တာနိ နာမ။\n\nဥပေက္ခာသဟဂတံ ပဉ္စဒွါရာဝဇ္ဇနစိတ္တံ၊ တထာ မနောဒွါရာဝဇ္ဇနစိတ္တံ၊ သောမနဿသဟဂတံ ဟသိတုပ္ပါဒစိတ္တဉ္စေတိ ဣမာနိ တီဏိပိ အဟေတုကကိရိယစိတ္တာနိ နာမ။\n\nဣစ္စေဝံ သဗ္ဗထာပိ အဋ္ဌာရသာဟေတုကစိတ္တာနိ သမတ္တာနိ။\n\nသတ္တာကုသလပါကာနိ၊ ပုညပါကာနိ အဋ္ဌဓာ။\nကိရိယာစိတ္တာနိ တီဏီတိ၊ အဋ္ဌာရသ အဟေတုကာ။",
+      "pali_roman": "Upekkhāsahagataṃ cakkhuviññāṇaṃ, tathā sotaviññāṇaṃ, ghānaviññāṇaṃ, jivhāviññāṇaṃ, dukkhasahagataṃ kāyaviññāṇaṃ, upekkhāsahagataṃ sampaṭicchanacittaṃ, upekkhāsahagataṃ santīraṇacittañ ceti imāni satta'pi akusalavipākacittāni nāma.\n\nUpekkhāsahagataṃ kusalavipākaṃ cakkhuviññāṇaṃ, tathā sotaviññāṇaṃ, ghānaviññāṇaṃ, jivhāviññāṇaṃ, sukhasahagataṃ kāyaviññāṇaṃ, upekkhāsahagataṃ sampaṭicchanacittaṃ, somanassasahagataṃ santīraṇacittaṃ, upekkhāsahagataṃ santīraṇacittañ ceti imāni aṭṭha'pi kusalavipākāhetukacittāni nāma.\n\nUpekkhāsahagataṃ pañcadvārāvajjanacittaṃ, tathā manodvārāvajjanacittaṃ, somanassasahagataṃ hasituppādacittañ ceti imāni tīṇi'pi ahetukakiriyacittāni nāma.\n\nIccevaṃ sabbathā'pi aṭṭhāras'āhetukacittāni samattāni.\n\nSatt'ākusalapākāni, puññapākāni aṭṭhadhā;\nKiriyācittāni tīṇīti, aṭṭhārasa ahetukā."
+    },
+    {
+      "section_id": "1.3_kamasobhana_cittani",
+      "title_pali": "ကာမသောဘဏစိတ္တနိဒ္ဒေသော (ကာမသောဘဏစိတ် ၂၄ ပါး / ကာမာဝစရ ၅၄ ပါး နိဂုံး)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "ပါပါဟေတုကမုတ္တာနိ၊ သောဘဏာနီတိ ဝုစ္စရေ။\nဧကူနသဋ္ဌိ စိတ္တာနိ၊ အထေကနဝုတီပိ ဝါ။\n\nသောမနဿသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊\nသောမနဿသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊\nဥပေက္ခာသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊\nဥပေက္ခာသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကန္တိ\nဣမာနိ အဋ္ဌပိ သဟေတုကကာမာဝစရကုသလစိတ္တာနိ နာမ။\n\nသောမနဿသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊\nသောမနဿသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊\nဥပေက္ခာသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊\nဥပေက္ခာသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကန္တိ\nဣမာနိ အဋ္ဌပိ သဟေတုကကာမာဝစရဝိပါကစိတ္တာနိ နာမ။\n\nသောမနဿသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊\nသောမနဿသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊\nဥပေက္ခာသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊\nဥပေက္ခာသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကန္တိ\nဣမာနိ အဋ္ဌပိ သဟေတုကကာမာဝစရကိရိယစိတ္တာနိ နာမ။\n\nဣစ္စေဝံ သဗ္ဗထာပိ စတုဝီသတိ သဟေတုကကာမာဝစရကုသလဝိပါကကိရိယစိတ္တာနိ သမတ္တာနိ။\n\nဝေဒနာဉာဏသင်္ခါရ-ဘေဒေန စတုဝီသတိ။\nသဟေတုကာမာဝစရ-ပုညပါကကိရိယာ မတာ။\nကာမေ တေဝီသ ပါကာနိ၊ ပုညာပုညာနိ ဝီသတိ။\nဧကာဒသ ကိရိယာ စ၊ စတုပညာသ သဗ္ဗထာ။",
+      "pali_roman": "Pāpāhetukamuttāni, sobhaṇānīti vuccare;\nEkūnasaṭṭhi cittāni, ath'ekanavutīpi vā.\n\nSomanassasahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ;\nSomanassasahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ;\nUpekkhāsahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ;\nUpekkhāsahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekan ti\nimāni aṭṭha'pi sahetukakāmāvacarakusalacittāni nāma.\n\nSomanassasahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ;\nSomanassasahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ;\nUpekkhāsahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ;\nUpekkhāsahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekan ti\nimāni aṭṭha'pi sahetukakāmāvacaravipākacittāni nāma.\n\nSomanassasahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ;\nSomanassasahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ;\nUpekkhāsahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ;\nUpekkhāsahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekan ti\nimāni aṭṭha'pi sahetukakāmāvacarakiriyacittāni nāma.\n\nIccevaṃ sabbathā'pi catuvīsati sahetukakāmāvacarakusalavipākakiriyacittāni samattāni.\n\nVedanāñāṇasaṅkhāra-bhedena catuvīsati;\nSahetukāmāvacara-puññapākakiriyā matā.\nKāme teveesa pākāni, puññāpuññāni vīsati;\nEkādasa kiriyā ca, catupaññāsa sabbathā."
+    },
+    {
+      "section_id": "2.0_rupavacara_cittani",
+      "title_pali": "ရူပါဝစရစိတ္တနိဒ္ဒေသော (ရူပါဝစရစိတ် ၁၅ ပါး)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "တတ္ထ ကတမံ ရူပါဝစရံ?\n\nဝိတက္ကဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ပဌမဇ္ဈာနကုသလစိတ္တံ၊\nဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ဒုတိယဇ္ဈာနကုသလစိတ္တံ၊\nပီတိသုခေကဂ္ဂတာသဟိတံ တတိယဇ္ဈာနကုသလစိတ္တံ၊\nသုခေကဂ္ဂတာသဟိတံ စတုတ္ထဇ္ဈာနကုသလစိတ္တံ၊\nဥပေက္ခေကဂ္ဂတာသဟိတံ ပဉ္စမဇ္ဈာနကုသလစိတ္တဉ္စေတိ\nဣမာနိ ပဉ္စပိ ရူပါဝစရကုသလစိတ္တာနိ နာမ။\n\nဝိတက္ကဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ပဌမဇ္ဈာနဝိပါကစိတ္တံ၊\nဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ဒုတိယဇ္ဈာနဝိပါကစိတ္တံ၊\nပီတိသုခေကဂ္ဂတာသဟိတံ တတိယဇ္ဈာနဝိပါကစိတ္တံ၊\nသုခေကဂ္ဂတာသဟိတံ စတုတ္ထဇ္ဈာနဝိပါကစိတ္တံ၊\nဥပေက္ခေကဂ္ဂတာသဟိတံ ပဉ္စမဇ္ဈာနဝိပါကစိတ္တဉ္စေတိ\nဣမာနိ ပဉ္စပိ ရူပါဝစရဝိပါကစိတ္တာနိ နာမ။\n\nဝိတက္ကဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ပဌမဇ္ဈာနကိရိယစိတ္တံ၊\nဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ဒုတိယဇ္ဈာနကိရိယစိတ္တံ၊\nပီတိသုခေကဂ္ဂတာသဟိတံ တတိယဇ္ဈာနကိရိယစိတ္တံ၊\nသုခေကဂ္ဂတာသဟိတံ စတုတ္ထဇ္ဈာနကိရိယစိတ္တံ၊\nဥပေက္ခေကဂ္ဂတာသဟိတံ ပဉ္စမဇ္ဈာနကိရိယစိတ္တဉ္စေတိ\nဣမာနိ ပဉ္စပိ ရူပါဝစရကိရိယစိတ္တာနိ နာမ။\n\nဣစ္စေဝံ သဗ္ဗထာပိ ပန္နရသ ရူပါဝစရကုသလဝိပါကကိရိယစိတ္တာနိ သမတ္တာနိ။\n\nပဉ္စဓာ ဈာနဘေဒေန၊ ရူပါဝစရမာနသံ။\nပုညပါကကိရိယာဘေဒါ၊ တံ ပန္နရသဓာ ဘဝေ။",
+      "pali_roman": "Tattha katamaṃ Rūpāvacaraṃ?\n\nVitakka-vicāra-pīti-sukh'-ekaggatāsahitaṃ paṭhamajjhānakusalacittaṃ,\nVicāra-pīti-sukh'-ekaggatāsahitaṃ dutiyajjhānakusalacittaṃ,\nPīti-sukh'-ekaggatāsahitaṃ tatiyajjhānakusalacittaṃ,\nSukh'-ekaggatāsahitaṃ catutthajjhānakusalacittaṃ,\nUpekkh'-ekaggatāsahitaṃ pañcamajjhānakusalacittañ ceti\nimāni pañca'pi rūpāvacarakusalacittāni nāma.\n\nVitakka-vicāra-pīti-sukh'-ekaggatāsahitaṃ paṭhamajjhānavipākacittaṃ,\nVicāra-pīti-sukh'-ekaggatāsahitaṃ dutiyajjhānavipākacittaṃ,\nPīti-sukh'-ekaggatāsahitaṃ tatiyajjhānavipākacittaṃ,\nSukh'-ekaggatāsahitaṃ catutthajjhānavipākacittaṃ,\nUpekkh'-ekaggatāsahitaṃ pañcamajjhānavipākacittañ ceti\nimāni pañca'pi rūpāvacaravipākacittāni nāma.\n\nVitakka-vicāra-pīti-sukh'-ekaggatāsahitaṃ paṭhamajjhānakiriyacittaṃ,\nVicāra-pīti-sukh'-ekaggatāsahitaṃ dutiyajjhānakiriyacittaṃ,\nPīti-sukh'-ekaggatāsahitaṃ tatiyajjhānakiriyacittaṃ,\nSukh'-ekaggatāsahitaṃ catutthajjhānakiriyacittaṃ,\nUpekkh'-ekaggatāsahitaṃ pañcamajjhānakiriyacittañ ceti\nimāni pañca'pi rūpāvacarakiriyacittāni nāma.\n\nIccevaṃ sabbathā'pi pannarasa rūpāvacarakusalavipākakiriyacittāni samattāni.\n\nPañcadhā jhānabhedena, rūpāvacaramānasaṃ;\nPuññapākakiriyābhedā, taṃ pannarasadhā bhave."
+    },
+    {
+      "section_id": "3.0_arupavacara_cittani",
+      "title_pali": "အရူပါဝစရစိတ္တနိဒ္ဒေသော (အရူပါဝစရစိတ် ၁၂ ပါး)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "တတ္ထ ကတမံ အရူပါဝစရံ?\n\nအာကာသာနဉ္စာယတနကုသလစိတ္တံ၊ ဝိညာဏဉ္စာယတနကုသလစိတ္တံ၊ အာကိဉ္စညာယတနကုသလစိတ္တံ၊ နေဝသညာနာသညာယတနကုသလစိတ္တဉ္စေတိ ဣမာနိ စတ္တာရိပိ အရူပါဝစရကုသလစိတ္တာနိ နာမ။\n\nအာကာသာနဉ္စာယတနဝိပါကစိတ္တံ၊ ဝိညာဏဉ္စာယတနဝိပါကစိတ္တံ၊ အာကိဉ္စညာယတနဝိပါကစိတ္တံ၊ နေဝသညာနာသညာယတနဝိပါကစိတ္တဉ္စေတိ ဣမာနိ စတ္တာရိပိ အရူပါဝစရဝိပါကစိတ္တာနိ နာမ။\n\nအာကာသာနဉ္စာယတနကိရိယစိတ္တံ၊ ဝိညာဏဉ္စာယတနကိရိယစိတ္တံ၊ အာကိဉ္စညာယတနကိရိယစိတ္တံ၊ နေဝသညာနာသညာယတနကိရိယစိတ္တဉ္စေတိ ဣမာနိ စတ္တာရိပိ အရူပါဝစရကိရိယစိတ္တာနိ နာမ။\n\nဣစ္စေဝံ သဗ္ဗထာပိ ဒွါဒသာရူပါဝစရကုသလဝိပါကကိရိယစိတ္တာနိ သမတ္တာနိ။\n\nအာလမ္ဗဏပ္ပဘေဒေန၊ စတုဓာရုပ္ပမာနသံ။\nပုညပါကကိရိယာဘေဒါ၊ ပုန ဒွါဒသဓာ ဌိတံ။",
+      "pali_roman": "Tattha katamaṃ Arūpāvacaraṃ?\n\nĀkāsānañcāyatanakusalacittaṃ, viññāṇañcāyatanakusalacittaṃ, ākiñcaññāyatanakusalacittaṃ, nevasaññānāsaññāyatanakusalacittañ ceti imāni cattāri'pi arūpāvacarakusalacittāni nāma.\n\nĀkāsānañcāyatanavipākacittaṃ, viññāṇañcāyatanavipākacittaṃ, ākiñcaññāyatanavipākacittaṃ, nevasaññānāsaññāyatanavipākacittañ ceti imāni cattāri'pi arūpāvacaravipākacittāni nāma.\n\nĀkāsānañcāyatanakiriyacittaṃ, viññāṇañcāyatanakiriyacittaṃ, ākiñcaññāyatanakiriyacittaṃ, nevasaññānāsaññāyatanakiriyacittañ ceti imāni cattāri'pi arūpāvacarakiriyacittāni nāma.\n\nIccevaṃ sabbathā'pi dvādas'ārūpāvacarakusalavipākakiriyacittāni samattāni.\n\nĀlambaṇappabhedena, catudhā'ruppamānasaṃ;\nPuññapākakiriyābhedā, puna dvādasadhā ṭhitaṃ."
+    },
+    {
+      "section_id": "4.0_lokuttara_cittani_brief_and_detailed",
+      "title_pali": "လောကုတ္တရစိတ္တနိဒ္ဒေသော (လောကုတ္တရာစိတ် အကျဉ်း ၈ ပါး / အကျယ် ၄၀ ပါး)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "တတ္ထ ကတမံ လောကုတ္တရံ?\n\nသောတာပတ္တိမဂ္ဂစိတ္တံ၊ သကဒါဂါမိမဂ္ဂစိတ္တံ၊ အနာဂါမိမဂ္ဂစိတ္တံ၊ အရဟတ္တမဂ္ဂစိတ္တဉ္စေတိ ဣမာနိ စတ္တာရိပိ လောကုတ္တရကုသလစိတ္တာနိ နာမ။\n\nသောတာပတ္တိဖလစိတ္တံ၊ သကဒါဂါမိဖလစိတ္တံ၊ အနာဂါမိဖလစိတ္တံ၊ အရဟတ္တဖလစိတ္တဉ္စေတိ ဣမာနိ စတ္တာရိပိ လောကုတ္တရဝိပါကစိတ္တာနိ နာမ။\n\nဣစ္စေဝံ သဗ္ဗထာပိ အဋ္ဌ လောကုတ္တရကုသလဝိပါကစိတ္တာနိ သမတ္တာနိ။\n\nစတုမဂ္ဂပ္ပဘေဒေန၊ စတုဓာ ကုသလံ တထာ။\nပါကံ တဿ ဖလတ္တာတိ၊ အဋ္ဌဓာနုတ္တရံ မတံ။\n\nဒွါဒသာကုသလာနေဝံ၊ ကုသလာနေကဝီသတိ။\nဆတ္တိံသေဝ ဝိပါကာနိ၊ ကိရိယာစိတ္တာနိ ဝီသတိ။\nစတုပညာသဓာ ကာမေ၊ ရူပေ ပန္နရသီရယေ။\nစိတ္တာနိ ဒွါဒသာရုပ္ပေ၊ အဋ္ဌဓာနုတ္တရေ တထာ။\n\nဣတ္ထမေကူနနဝုတိပ္ပဘေဒံ ပန မာနသံ။\nဧကဝီသသတံ ဝါထ၊ ဝိဘဇန္တိ ဝိစက္ခဏာ။\n\nကထံ သတ္တဝိဓေန စိတ္တုပ္ပါဒေန ဧကဝီသသတံ စိတ္တံ ဟောတိ?\n\nဝိတက္ကဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ပဌမဇ္ဈာနသောတာပတ္တိမဂ္ဂစိတ္တံ၊\nဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ဒုတိယဇ္ဈာနသောတာပတ္တိမဂ္ဂစိတ္တံ၊\nပီတိသုခေကဂ္ဂတာသဟိတံ တတိယဇ္ဈာနသောတာပတ္တိမဂ္ဂစိတ္တံ၊\nသုခေကဂ္ဂတာသဟိတံ စတုတ္ထဇ္ဈာနသောတာပတ္တိမဂ္ဂစိတ္တံ၊\nဥပေက္ခေကဂ္ဂတာသဟိတံ ပဉ္စမဇ္ဈာနသောတာပတ္တိမဂ္ဂစိတ္တဉ္စေတိ\nဣမာနိ ပဉ္စပိ သောတာပတ္တိမဂ္ဂစိတ္တာနိ နာမ။\n\nတထာ သကဒါဂါမိမဂ္ဂ၊ အနာဂါမိမဂ္ဂ၊ အရဟတ္တမဂ္ဂစိတ္တဉ္စေတိ သမဝီသတိ မဂ္ဂစိတ္တာနိ။\nတထာ ဖလစိတ္တာနိ စေတိ သမစတ္တာလီသ လောကုတ္တရစိတ္တာနိ ဘဝန္တီတိ။\n\nဈာနင်္ဂယောဂဘေဒေန၊ ကတွာ ဧကေကမုတ္တရံ။\nသင်္ဂဟေတွာ ပကာသေန္တိ၊ စတ္တာလီသဝိဓံ ပိ စ။\nယထာ စ ရူပါဝစရံ၊ ဂယှတာနုတ္တရံ တထာ။\nပဌမာဒိဇ္ဈာနဘေဒေ၊ အာရုပ္ပဉ္စာပိ ပဉ္စမေ။\nဧကာဒသဝိဓံ တသ္မာ၊ ပဌမာဒိကမီရိတံ။\nဈာနမေကေကမန္တေ တု၊ တေဝီသတိဝိဓံ ဘဝေ။\nသတ္တတိံသဝိဓံ ပုညံ၊ ဒွိပညာသဝိဓံ တထာ။\nပါကမိစ္စာဟု စိတ္တာနိ၊ ဧကဝီသသတံ ဗုဓာ။\n\nဣတိ အဘိဓမ္မတ္ထသင်္ဂဟေ စိတ္တသင်္ဂဟဝိဘာဂေါ နာမ ပဌမော ပရိစ္ဆေဒေါ။",
+      "pali_roman": "Tattha katamaṃ Lokuttaraṃ?\n\nSotāpattimaggacittaṃ, sakadāgāmimaggacittaṃ, anāgāmimaggacittaṃ, arahattamaggacittañ ceti imāni cattāri'pi lokuttarakusalacittāni nāma.\n\nSotāpattiphalacittaṃ, sakadāgāmiphalacittaṃ, anāgāmiphalacittaṃ, arahattaphalacittañ ceti imāni cattāri'pi lokuttaravipākacittāni nāma.\n\nIccevaṃ sabbathā'pi aṭṭha lokuttarakusalavipākacittāni samattāni.\n\nCatumaggappabhedena, catudhā kusalaṃ tathā;\nPākaṃ tassa phalattāti, aṭṭhadhānuttaraṃ mataṃ.\n\nDvādas'ākusalān'evaṃ, kusalān'ekavīsati;\nChattiṃs'eva vipākāni, kiriyācittāni vīsati.\nCatupaññāsadhā kāme, rūpe pannarasīraye;\nCittāni dvādas'āruppe, aṭṭhadhānuttare tathā.\n\nIttham ekūnanavutippabhedaṃ pana mānasaṃ;\nEkavīsasataṃ vā'tha, vibhajanti vicakkhaṇā.\n\nKathaṃ sattavidhena cittuppādena ekavīsasataṃ cittaṃ hoti?\n\nVitakka-vicāra-pīti-sukh'-ekaggatāsahitaṃ paṭhamajjhānasotāpattimaggacittaṃ,\nVicāra-pīti-sukh'-ekaggatāsahitaṃ dutiyajjhānasotāpattimaggacittaṃ,\nPīti-sukh'-ekaggatāsahitaṃ tatiyajjhānasotāpattimaggacittaṃ,\nSukh'-ekaggatāsahitaṃ catutthajjhānasotāpattimaggacittaṃ,\nUpekkh'-ekaggatāsahitaṃ pañcamajjhānasotāpattimaggacittaṃ ceti\nimāni pañca'pi sotāpattimaggacittāni nāma.\n\nTathā sakadāgāmimagga, anāgāmimagga, arahattamaggacittañ ceti samavīsati maggacittāni.\nTathā phalacittāni ceti samacattālīsa lokuttaracittāni bhavantī ti.\n\nJhānaṅgayogabhedena, katvā ekekam uttaraṃ;\nSaṅgahetvā pakāsenti, cattālīsavidaṃ pi ca.\nYathā ca rūpāvacaraṃ, gayhatānuttaraṃ tathā;\nPaṭhamādijjhānabhede, āruppañ cāpi pañcame.\nEkādasavidhaṃ tasmā, paṭhamādikam īritaṃ;\nJhānam ekekam ante tu, tevēsatividhaṃ bhave.\nSattatiṃsavidhaṃ puññaṃ, dvipaññāsavidhaṃ tathā;\nPākam iccāhu cittāni, ekavīsasataṃ budhā.\n\nIti Abhidhammatthasaṅgahe Cittasaṅgahavibhāgo nāma paṭhamo paricchedo."
+    }
+  ],
+  "structured_citta_list": {
+    "summary_counts": {
+      "brief_total": 89,
+      "detailed_total": 121,
+      "breakdown_brief": {
+        "kamavacara": 54,
+        "rupavacara": 15,
+        "arupavacara": 12,
+        "lokuttara": 8
+      },
+      "breakdown_detailed": {
+        "kamavacara": 54,
+        "rupavacara": 15,
+        "arupavacara": 12,
+        "lokuttara": 40
+      }
+    },
+    "categories": [
+      {
+        "category_id": 1,
+        "pali_name": "Kāmāvacaracittāni (54)",
+        "myanmar_name": "ကာမာဝစရစိတ် ၅၄ ပါး",
+        "category_pali_cunniya": {
+          "pali_roman": "Tattha katamaṃ Kāmāvacaraṃ?",
+          "pali_myanmar_script": "တတ္ထ ကတမံ ကာမာဝစရံ?"
+        },
+        "subcategories": [
+          {
+            "subcategory_id": "1.1",
+            "pali_name": "Akusalacittāni (12)",
+            "myanmar_name": "အကုသိုလ်စိတ် ၁၂ ပါး",
+            "groups": [
+              {
+                "group_pali": "Lobhamūlacittāni (8)",
+                "group_myanmar": "လောဘမူစိတ် ၈ ပါး",
+                "pali_cunniya_reference": {
+                  "pali_roman": "Somanassasahagataṃ diṭṭhigatasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ; somanassasahagataṃ diṭṭhigatavippayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ; upekkhāsahagataṃ diṭṭhigatasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ; upekkhāsahagataṃ diṭṭhigatavippayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekan ti imāni aṭṭha'pi lobhasahagatacittāni nāma.",
+                  "pali_myanmar_script": "သောမနဿသဟဂတံ ဒိဋ္ဌိဂတသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊ သောမနဿသဟဂတံ ဒိဋ္ဌိဂတဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊ ဥပေက္ခာသဟဂတံ ဒိဋ္ဌိဂတသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊ ဥပေက္ခာသဟဂတံ ဒိဋ္ဌိဂတဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကန္တိ ဣမာနိ အဋ္ဌပိ လောဘသဟဂတစိတ္တာနိ နာမ။"
+                },
+                "cittas": [
+                  {
+                    "id": 1,
+                    "pali_roman": "Somanassasahagataṃ diṭṭhigatasampayuttaṃ asaṅkhārikam ekaṃ",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဒိဋ္ဌိဂတသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ",
+                    "myanmar": "သောမနဿသဟဂုတ် ဒိဋ္ဌိဂတသမ္ပယုတ် အသင်္ခါရိကစိတ်"
+                  },
+                  {
+                    "id": 2,
+                    "pali_roman": "Somanassasahagataṃ diṭṭhigatasampayuttaṃ sasaṅkhārikam ekaṃ",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဒိဋ္ဌိဂတသမ္ပယုတ္တံ သသင်္ခါရိကမေကံ",
+                    "myanmar": "သောမနဿသဟဂုတ် ဒိဋ္ဌိဂတသမ္ပယုတ် သသင်္ခါရိကစိတ်"
+                  },
+                  {
+                    "id": 3,
+                    "pali_roman": "Somanassasahagataṃ diṭṭhigatavippayuttaṃ asaṅkhārikam ekaṃ",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဒိဋ္ဌိဂတဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ",
+                    "myanmar": "သောမနဿသဟဂုတ် ဒိဋ္ဌိဂတဝိပ္ပယုတ် အသင်္ခါရိကစိတ်"
+                  },
+                  {
+                    "id": 4,
+                    "pali_roman": "Somanassasahagataṃ diṭṭhigatavippayuttaṃ sasaṅkhārikam ekaṃ",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဒိဋ္ဌိဂတဝိပ္ပယုတ္တံ သသင်္ခါရိကမေကံ",
+                    "myanmar": "သောမနဿသဟဂုတ် ဒိဋ္ဌိဂတဝိပ္ပယုတ် သသင်္ခါရိကစိတ်"
+                  },
+                  {
+                    "id": 5,
+                    "pali_roman": "Upekkhāsahagataṃ diṭṭhigatasampayuttaṃ asaṅkhārikam ekaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဒိဋ္ဌိဂတသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဒိဋ္ဌိဂတသမ္ပယုတ် အသင်္ခါရိကစိတ်"
+                  },
+                  {
+                    "id": 6,
+                    "pali_roman": "Upekkhāsahagataṃ diṭṭhigatasampayuttaṃ sasaṅkhārikam ekaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဒိဋ္ဌိဂတသမ္ပယုတ္တံ သသင်္ခါရိကမေကံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဒိဋ္ဌိဂတသမ္ပယုတ် သသင်္ခါရိကစိတ်"
+                  },
+                  {
+                    "id": 7,
+                    "pali_roman": "Upekkhāsahagataṃ diṭṭhigatavippayuttaṃ asaṅkhārikam ekaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဒိဋ္ဌိဂတဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဒိဋ္ဌိဂတဝိပ္ပယုတ် အသင်္ခါရိကစိတ်"
+                  },
+                  {
+                    "id": 8,
+                    "pali_roman": "Upekkhāsahagataṃ diṭṭhigatavippayuttaṃ sasaṅkhārikam ekaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဒိဋ္ဌိဂတဝိပ္ပယုတ္တံ သသင်္ခါရိကမေကံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဒိဋ္ဌိဂတဝိပ္ပယုတ် သသင်္ခါရိကစိတ်"
+                  }
+                ]
+              },
+              {
+                "group_pali": "Dosamūlacittāni (2)",
+                "group_myanmar": "ဒေါသမူစိတ် ၂ ပါး",
+                "pali_cunniya_reference": {
+                  "pali_roman": "Domanassasahagataṃ paṭighasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekan ti imāni dve'pi paṭighasampayuttacittāni nāma.",
+                  "pali_myanmar_script": "ဒေါမနဿသဟဂတံ ပဋိဃသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကန္တိ ဣမာနိ ဒွေပိ ပဋိဃသမ္ပယုတ္တစိတ္တာနိ နာမ။"
+                },
+                "cittas": [
+                  {
+                    "id": 9,
+                    "pali_roman": "Domanassasahagataṃ paṭighasampayuttaṃ asaṅkhārikam ekaṃ",
+                    "pali_myanmar": "ဒေါမနဿသဟဂတံ ပဋိဃသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ",
+                    "myanmar": "ဒေါမနဿသဟဂုတ် ပဋိဃသမ္ပယုတ် အသင်္ခါရိကစိတ်"
+                  },
+                  {
+                    "id": 10,
+                    "pali_roman": "Domanassasahagataṃ paṭighasampayuttaṃ sasaṅkhārikam ekaṃ",
+                    "pali_myanmar": "ဒေါမနဿသဟဂတံ ပဋိဃသမ္ပယုတ္တံ သသင်္ခါရိကမေကံ",
+                    "myanmar": "ဒေါမနဿသဟဂုတ် ပဋိဃသမ္ပယုတ် သသင်္ခါရိကစိတ်"
+                  }
+                ]
+              },
+              {
+                "group_pali": "Mohamūlacittāni (2)",
+                "group_myanmar": "မောဟမူစိတ် ၂ ပါး",
+                "pali_cunniya_reference": {
+                  "pali_roman": "Upekkhāsahagataṃ vicikicchāsampayuttaṃ ekaṃ, upekkhāsahagataṃ uddhaccasampayuttaṃ ekan ti imāni dve'pi momūhacittāni nāma. Iccevaṃ sabbathā'pi dvādas'ākusalacittāni samattāni.",
+                  "pali_myanmar_script": "ဥပေက္ခာသဟဂတံ ဝိစိကိစ္ဆာသမ္ပယုတ္တံ ဧကံ၊ ဥပေက္ခာသဟဂတံ ဥဒ္ဓစ္စသမ္ပယုတ္တံ ဧကန္တိ ဣမာနိ ဒွေပိ မောမူဟစိတ္တာနိ နာမ။ ဣစ္စေဝံ သဗ္ဗထာပိ ဒွါဒသာကုသလစိတ္တာနိ သမတ္တာနိ။"
+                },
+                "cittas": [
+                  {
+                    "id": 11,
+                    "pali_roman": "Upekkhāsahagataṃ vicikicchāsampayuttaṃ ekaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဝိစိကိစ္ဆာသမ္ပယုတ္တံ ဧကံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဝိစိကိစ္ဆာသမ္ပယုတ်စိတ်"
+                  },
+                  {
+                    "id": 12,
+                    "pali_roman": "Upekkhāsahagataṃ uddhaccasampayuttaṃ ekaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဥဒ္ဓစ္စသမ္ပယုတ္တံ ဧကံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဥဒ္ဓစ္စသမ္ပယုတ်စိတ်"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "subcategory_id": "1.2",
+            "pali_name": "Ahetukacittāni (18)",
+            "myanmar_name": "အဟိတ်စိတ် ၁၈ ပါး",
+            "groups": [
+              {
+                "group_pali": "Akusalavipākacittāni (7)",
+                "group_myanmar": "အကုသလဝိပါက်စိတ် ၇ ပါး",
+                "pali_cunniya_reference": {
+                  "pali_roman": "Upekkhāsahagataṃ cakkhuviññāṇaṃ, tathā sotaviññāṇaṃ, ghānaviññāṇaṃ, jivhāviññāṇaṃ, dukkhasahagataṃ kāyaviññāṇaṃ, upekkhāsahagataṃ sampaṭicchanacittaṃ, upekkhāsahagataṃ santīraṇacittañ ceti imāni satta'pi akusalavipākacittāni nāma.",
+                  "pali_myanmar_script": "ဥပေက္ခာသဟဂတံ စက္ခုဝိညာဏံ၊ တထာ သောတဝိညာဏံ၊ ဃာနဝိညာဏံ၊ ဇိဝှါဝိညာဏံ၊ ဒုက္ခသဟဂတံ ကာယဝိညာဏံ၊ ဥပေက္ခာသဟဂတံ သမ္ပဋိစ္ဆနစိတ္တံ၊ ဥပေက္ခာသဟဂတံ သန္တီရဏစိတ္တဉ္စေတိ ဣမာနိ သတ္တပိ အကုသလဝိပါကစိတ္တာနိ နာမ။"
+                },
+                "cittas": [
+                  {
+                    "id": 13,
+                    "pali_roman": "Upekkhāsahagataṃ cakkhuviññāṇaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ စက္ခုဝိညာဏံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် အကုသလဝိပါက် စက္ခုဝိညာဏ်စိတ်"
+                  },
+                  {
+                    "id": 14,
+                    "pali_roman": "Upekkhāsahagataṃ sotaviññāṇaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ သောတဝိညာဏံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် အကုသလဝိပါက် သောတဝိညာဏ်စိတ်"
+                  },
+                  {
+                    "id": 15,
+                    "pali_roman": "Upekkhāsahagataṃ ghānaviññāṇaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဃာနဝိညာဏံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် အကုသလဝိပါက် ဃာနဝိညာဏ်စိတ်"
+                  },
+                  {
+                    "id": 16,
+                    "pali_roman": "Upekkhāsahagataṃ jivhāviññāṇaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဇိဝှါဝိညာဏံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် အကုသလဝိပါက် ဇိဝှါဝိညာဏ်စိတ်"
+                  },
+                  {
+                    "id": 17,
+                    "pali_roman": "Dukkhasahagataṃ kāyaviññāṇaṃ",
+                    "pali_myanmar": "ဒုက္ခသဟဂတံ ကာယဝိညာဏံ",
+                    "myanmar": "ဒုက္ခသဟဂုတ် အကုသလဝိပါက် ကာယဝိညာဏ်စိတ်"
+                  },
+                  {
+                    "id": 18,
+                    "pali_roman": "Upekkhāsahagataṃ sampaṭicchanacittaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ သမ္ပဋိစ္ဆနစိတ္တံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် အကုသလဝိပါက် သမ္ပဋိစ္ဆိုင်းစိတ်"
+                  },
+                  {
+                    "id": 19,
+                    "pali_roman": "Upekkhāsahagataṃ santīraṇacittaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ သန္တီရဏစိတ္တံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် အကုသလဝိပါက် သန္တီရဏစိတ်"
+                  }
+                ]
+              },
+              {
+                "group_pali": "Kusalavipāka-ahetukacittāni (8)",
+                "group_myanmar": "ကုသလဝိပါက် အဟိတ်စိတ် ၈ ပါး",
+                "pali_cunniya_reference": {
+                  "pali_roman": "Upekkhāsahagataṃ kusalavipākaṃ cakkhuviññāṇaṃ, tathā sotaviññāṇaṃ, ghānaviññāṇaṃ, jivhāviññāṇaṃ, sukhasahagataṃ kāyaviññāṇaṃ, upekkhāsahagataṃ sampaṭicchanacittaṃ, somanassasahagataṃ santīraṇacittaṃ, upekkhāsahagataṃ santīraṇacittañ ceti imāni aṭṭha'pi kusalavipākāhetukacittāni nāma.",
+                  "pali_myanmar_script": "ဥပေက္ခာသဟဂတံ ကုသလဝိပါကံ စက္ခုဝိညာဏံ၊ တထာ သောတဝိညာဏံ၊ ဃာနဝိညာဏံ၊ ဇိဝှါဝိညာဏံ၊ သုခသဟဂတံ ကာယဝိညာဏံ၊ ဥပေက္ခာသဟဂတံ သမ္ပဋိစ္ဆနစိတ္တံ၊ သောမနဿသဟဂတံ သန္တီရဏစိတ္တံ၊ ဥပေက္ခာသဟဂတံ သန္တီရဏစိတ္တဉ္စေတိ ဣမာနိ အဋ္ဌပိ ကုသလဝိပါကာဟေတုကစိတ္တာနိ နာမ။"
+                },
+                "cittas": [
+                  {
+                    "id": 20,
+                    "pali_roman": "Upekkhāsahagataṃ kusalavipākaṃ cakkhuviññāṇaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ကုသလဝိပါကံ စက္ခုဝိညာဏံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ကုသလဝိပါက် စက္ခုဝိညာဏ်စိတ်"
+                  },
+                  {
+                    "id": 21,
+                    "pali_roman": "Upekkhāsahagataṃ kusalavipākaṃ sotaviññāṇaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ကုသလဝိပါကံ သောတဝိညာဏံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ကုသလဝိပါက် သောတဝိညာဏ်စိတ်"
+                  },
+                  {
+                    "id": 22,
+                    "pali_roman": "Upekkhāsahagataṃ kusalavipākaṃ ghānaviññāṇaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ကုသလဝိပါကံ ဃာနဝိညာဏံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ကုသလဝိပါက် ဃာနဝိညာဏ်စိတ်"
+                  },
+                  {
+                    "id": 23,
+                    "pali_roman": "Upekkhāsahagataṃ kusalavipākaṃ jivhāviññāṇaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ကုသလဝိပါကံ ဇိဝှါဝိညာဏံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ကုသလဝိပါက် ဇိဝှါဝိညာဏ်စိတ်"
+                  },
+                  {
+                    "id": 24,
+                    "pali_roman": "Sukhasahagataṃ kusalavipākaṃ kāyaviññāṇaṃ",
+                    "pali_myanmar": "သုခသဟဂတံ ကုသလဝိပါကံ ကာယဝိညာဏံ",
+                    "myanmar": "သုခသဟဂုတ် ကုသလဝိပါက် ကာယဝိညာဏ်စိတ်"
+                  },
+                  {
+                    "id": 25,
+                    "pali_roman": "Upekkhāsahagataṃ kusalavipākaṃ sampaṭicchanacittaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ကုသလဝိပါကံ သမ္ပဋိစ္ဆနစိတ္တံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ကုသလဝိပါက် သမ္ပဋိစ္ဆိုင်းစိတ်"
+                  },
+                  {
+                    "id": 26,
+                    "pali_roman": "Somanassasahagataṃ kusalavipākaṃ santīraṇacittaṃ",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ကုသလဝိပါကံ သန္တီရဏစိတ္တံ",
+                    "myanmar": "သောမနဿသဟဂုတ် ကုသလဝိပါက် သန္တီရဏစိတ်"
+                  },
+                  {
+                    "id": 27,
+                    "pali_roman": "Upekkhāsahagataṃ kusalavipākaṃ santīraṇacittaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ကုသလဝိပါကံ သန္တီရဏစိတ္တံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ကုသလဝိပါက် သန္တီရဏစိတ်"
+                  }
+                ]
+              },
+              {
+                "group_pali": "Ahetukakiriyacittāni (3)",
+                "group_myanmar": "အဟိတ်ကြိယာစိတ် ၃ ပါး",
+                "pali_cunniya_reference": {
+                  "pali_roman": "Upekkhāsahagataṃ pañcadvārāvajjanacittaṃ, tathā manodvārāvajjanacittaṃ, somanassasahagataṃ hasituppādacittañ ceti imāni tīṇi'pi ahetukakiriyacittāni nāma. Iccevaṃ sabbathā'pi aṭṭhāras'āhetukacittāni samattāni.",
+                  "pali_myanmar_script": "ဥပေက္ခာသဟဂတံ ပဉ္စဒွါရာဝဇ္ဇနစိတ္တံ၊ တထာ မနောဒွါရာဝဇ္ဇနစိတ္တံ၊ သောမနဿသဟဂတံ ဟသိတုပ္ပါဒစိတ္တဉ္စေတိ ဣမာနိ တီဏိပိ အဟေတုကကိရိယစိတ္တာနိ နာမ။ ဣစ္စေဝံ သဗ္ဗထာပိ အဋ္ဌာရသာဟေတုကစိတ္တာနိ သမတ္တာနိ။"
+                },
+                "cittas": [
+                  {
+                    "id": 28,
+                    "pali_roman": "Upekkhāsahagataṃ pañcadvārāvajjanacittaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ပဉ္စဒွါရာဝဇ္ဇနစိတ္တံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ပဉ္စဒွါရာဝဇ္ဇန်းစိတ်"
+                  },
+                  {
+                    "id": 29,
+                    "pali_roman": "Upekkhāsahagataṃ manodvārāvajjanacittaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ မနောဒွါရာဝဇ္ဇနစိတ္တံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် မနောဒွါရာဝဇ္ဇန်းစိတ်"
+                  },
+                  {
+                    "id": 30,
+                    "pali_roman": "Somanassasahagataṃ hasituppādacittaṃ",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဟသိတုပ္ပါဒစိတ္တံ",
+                    "myanmar": "သောမနဿသဟဂုတ် ဟသိတုပ္ပါဒ်စိတ်"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "subcategory_id": "1.3",
+            "pali_name": "Kāmasobhanacittāni (24)",
+            "myanmar_name": "ကာမသောဘဏစိတ် ၂၄ ပါး",
+            "groups": [
+              {
+                "group_pali": "Mahākusalacittāni (8)",
+                "group_myanmar": "မဟာကုသိုလ်စိတ် ၈ ပါး",
+                "pali_cunniya_reference": {
+                  "pali_roman": "Somanassasahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ; somanassasahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ; upekkhāsahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ; upekkhāsahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekan ti imāni aṭṭha'pi sahetukakāmāvacarakusalacittāni nāma.",
+                  "pali_myanmar_script": "သောမနဿသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊ သောမနဿသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊ ဥပေက္ခာသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ၊ ဥပေက္ခာသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကန္တိ ဣမာနိ အဋ္ဌပိ သဟေတုကကာမာဝစရကုသလစိတ္တာနိ နာမ။"
+                },
+                "cittas": [
+                  {
+                    "id": 31,
+                    "pali_roman": "Somanassasahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ",
+                    "myanmar": "သောမနဿသဟဂုတ် ဉာဏသမ္ပယုတ် အသင်္ခါရိက မဟာကုသိုလ်စိတ်"
+                  },
+                  {
+                    "id": 32,
+                    "pali_roman": "Somanassasahagataṃ ñāṇasampayuttaṃ sasaṅkhārikam ekaṃ",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဉာဏသမ္ပယုတ္တံ သသင်္ခါရိကမေကံ",
+                    "myanmar": "သောမနဿသဟဂုတ် ဉာဏသမ္ပယုတ် သသင်္ခါရိက မဟာကုသိုလ်စိတ်"
+                  },
+                  {
+                    "id": 33,
+                    "pali_roman": "Somanassasahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ",
+                    "myanmar": "သောမနဿသဟဂုတ် ဉာဏဝိပ္ပယုတ် အသင်္ခါရိက မဟာကုသိုလ်စိတ်"
+                  },
+                  {
+                    "id": 34,
+                    "pali_roman": "Somanassasahagataṃ ñāṇavippayuttaṃ sasaṅkhārikam ekaṃ",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ သသင်္ခါရိကမေကံ",
+                    "myanmar": "သောမနဿသဟဂုတ် ဉာဏဝိပ္ပယုတ် သသင်္ခါရိက မဟာကုသိုလ်စိတ်"
+                  },
+                  {
+                    "id": 35,
+                    "pali_roman": "Upekkhāsahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဉာဏသမ္ပယုတ် အသင်္ခါရိက မဟာကုသိုလ်စိတ်"
+                  },
+                  {
+                    "id": 36,
+                    "pali_roman": "Upekkhāsahagataṃ ñāṇasampayuttaṃ sasaṅkhārikam ekaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဉာဏသမ္ပယုတ္တံ သသင်္ခါရိကမေကံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဉာဏသမ္ပယုတ် သသင်္ခါရိက မဟာကုသိုလ်စိတ်"
+                  },
+                  {
+                    "id": 37,
+                    "pali_roman": "Upekkhāsahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဉာဏဝိပ္ပယုတ် အသင်္ခါရိက မဟာကုသိုလ်စိတ်"
+                  },
+                  {
+                    "id": 38,
+                    "pali_roman": "Upekkhāsahagataṃ ñāṇavippayuttaṃ sasaṅkhārikam ekaṃ",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ သသင်္ခါရိကမေကံ",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဉာဏဝိပ္ပယုတ် သသင်္ခါရိက မဟာကုသိုလ်စိတ်"
+                  }
+                ]
+              },
+              {
+                "group_pali": "Mahāvipākacittāni (8)",
+                "group_myanmar": "မဟာဝိပါက်စိတ် ၈ ပါး",
+                "pali_cunniya_reference": {
+                  "pali_roman": "Somanassasahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ... (pe)... upekkhāsahagataṃ ñāṇavippayuttaṃ sasaṅkhārikam ekan ti imāni aṭṭha'pi sahetukakāmāvacaravipākacittāni nāma.",
+                  "pali_myanmar_script": "သောမနဿသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ... (ပေ)... ဥပေက္ခာသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ သသင်္ခါရိကမေကန္တိ ဣမာနိ အဋ္ဌပိ သဟေတုကကာမာဝစရဝိပါကစိတ္တာနိ နာမ။"
+                },
+                "cittas": [
+                  {
+                    "id": 39,
+                    "pali_roman": "Somanassasahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ (vipākaṃ)",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ (ဝိပါကံ)",
+                    "myanmar": "သောမနဿသဟဂုတ် ဉာဏသမ္ပယုတ် အသင်္ခါရိက မဟာဝိပါက်စိတ်"
+                  },
+                  {
+                    "id": 40,
+                    "pali_roman": "Somanassasahagataṃ ñāṇasampayuttaṃ sasaṅkhārikam ekaṃ (vipākaṃ)",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဉာဏသမ္ပယုတ္တံ သသင်္ခါရိကမေကံ (ဝိပါကံ)",
+                    "myanmar": "သောမနဿသဟဂုတ် ဉာဏသမ္ပယုတ် သသင်္ခါရိက မဟာဝိပါက်စိတ်"
+                  },
+                  {
+                    "id": 41,
+                    "pali_roman": "Somanassasahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ (vipākaṃ)",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ (ဝိပါကံ)",
+                    "myanmar": "သောမနဿသဟဂုတ် ဉာဏဝိပ္ပယုတ် အသင်္ခါရိက မဟာဝိပါက်စိတ်"
+                  },
+                  {
+                    "id": 42,
+                    "pali_roman": "Somanassasahagataṃ ñāṇavippayuttaṃ sasaṅkhārikam ekaṃ (vipākaṃ)",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ သသင်္ခါရိကမေကံ (ဝိပါကံ)",
+                    "myanmar": "သောမနဿသဟဂုတ် ဉာဏဝိပ္ပယုတ် သသင်္ခါရိက မဟာဝိပါက်စိတ်"
+                  },
+                  {
+                    "id": 43,
+                    "pali_roman": "Upekkhāsahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ (vipākaṃ)",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ (ဝိပါကံ)",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဉာဏသမ္ပယုတ် အသင်္ခါရိက မဟာဝိပါက်စိတ်"
+                  },
+                  {
+                    "id": 44,
+                    "pali_roman": "Upekkhāsahagataṃ ñāṇasampayuttaṃ sasaṅkhārikam ekaṃ (vipākaṃ)",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဉာဏသမ္ပယုတ္တံ သသင်္ခါရိကမေကံ (ဝိပါကံ)",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဉာဏသမ္ပယုတ် သသင်္ခါရိက မဟာဝိပါက်စိတ်"
+                  },
+                  {
+                    "id": 45,
+                    "pali_roman": "Upekkhāsahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ (vipākaṃ)",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ (ဝိပါကံ)",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဉာဏဝိပ္ပယုတ် အသင်္ခါရိက မဟာဝိပါက်စိတ်"
+                  },
+                  {
+                    "id": 46,
+                    "pali_roman": "Upekkhāsahagataṃ ñāṇavippayuttaṃ sasaṅkhārikam ekaṃ (vipākaṃ)",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ သသင်္ခါရိကမေကံ (ဝိပါကံ)",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဉာဏဝိပ္ပယုတ် သသင်္ခါရိက မဟာဝိပါက်စိတ်"
+                  }
+                ]
+              },
+              {
+                "group_pali": "Mahākiriyacittāni (8)",
+                "group_myanmar": "မဟာကြိယာစိတ် ၈ ပါး",
+                "pali_cunniya_reference": {
+                  "pali_roman": "Somanassasahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ, sasaṅkhārikam ekaṃ... (pe)... upekkhāsahagataṃ ñāṇavippayuttaṃ sasaṅkhārikam ekan ti imāni aṭṭha'pi sahetukakāmāvacarakiriyacittāni nāma. Iccevaṃ sabbathā'pi catuvīsati sahetukakāmāvacarakusalavipākakiriyacittāni samattāni.",
+                  "pali_myanmar_script": "သောမနဿသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ၊ သသင်္ခါရိကမေကံ... (ပေ)... ဥပေက္ခာသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ သသင်္ခါရိကမေကန္တိ ဣမာနိ အဋ္ဌပိ သဟေတုကကာမာဝစရကိရိယစိတ္တာနိ နာမ။ ဣစ္စေဝံ သဗ္ဗထာပိ စတုဝီသတိ သဟေတုကကာမာဝစရကုသလဝိပါကကိရိယစိတ္တာနိ သမတ္တာနိ။"
+                },
+                "cittas": [
+                  {
+                    "id": 47,
+                    "pali_roman": "Somanassasahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ (kiriyaṃ)",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ (ကိရိယံ)",
+                    "myanmar": "သောမနဿသဟဂုတ် ဉာဏသမ္ပယုတ် အသင်္ခါရိက မဟာကြိယာစိတ်"
+                  },
+                  {
+                    "id": 48,
+                    "pali_roman": "Somanassasahagataṃ ñāṇasampayuttaṃ sasaṅkhārikam ekaṃ (kiriyaṃ)",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဉာဏသမ္ပယုတ္တံ သသင်္ခါရိကမေကံ (ကိရိယံ)",
+                    "myanmar": "သောမနဿသဟဂုတ် ဉာဏသမ္ပယုတ် သသင်္ခါရိက မဟာကြိယာစိတ်"
+                  },
+                  {
+                    "id": 49,
+                    "pali_roman": "Somanassasahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ (kiriyaṃ)",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ (ကိရိယံ)",
+                    "myanmar": "သောမနဿသဟဂုတ် ဉာဏဝိပ္ပယုတ် အသင်္ခါရိက မဟာကြိယာစိတ်"
+                  },
+                  {
+                    "id": 50,
+                    "pali_roman": "Somanassasahagataṃ ñāṇavippayuttaṃ sasaṅkhārikam ekaṃ (kiriyaṃ)",
+                    "pali_myanmar": "သောမနဿသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ သသင်္ခါရိကမေကံ (ကိရိယံ)",
+                    "myanmar": "သောမနဿသဟဂုတ် ဉာဏဝိပ္ပယုတ် သသင်္ခါရိက မဟာကြိယာစိတ်"
+                  },
+                  {
+                    "id": 51,
+                    "pali_roman": "Upekkhāsahagataṃ ñāṇasampayuttaṃ asaṅkhārikam ekaṃ (kiriyaṃ)",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဉာဏသမ္ပယုတ္တံ အသင်္ခါရိကမေကံ (ကိရိယံ)",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဉာဏသမ္ပယုတ် အသင်္ခါရိက မဟာကြိယာစိတ်"
+                  },
+                  {
+                    "id": 52,
+                    "pali_roman": "Upekkhāsahagataṃ ñāṇasampayuttaṃ sasaṅkhārikam ekaṃ (kiriyaṃ)",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဉာဏသမ္ပယုတ္တံ သသင်္ခါရိကမေကံ (ကိရိယံ)",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဉာဏသမ္ပယုတ် သသင်္ခါရိက မဟာကြိယာစိတ်"
+                  },
+                  {
+                    "id": 53,
+                    "pali_roman": "Upekkhāsahagataṃ ñāṇavippayuttaṃ asaṅkhārikam ekaṃ (kiriyaṃ)",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ အသင်္ခါရိကမေကံ (ကိရိယံ)",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဉာဏဝိပ္ပယုတ် အသင်္ခါရိက မဟာကြိယာစိတ်"
+                  },
+                  {
+                    "id": 54,
+                    "pali_roman": "Upekkhāsahagataṃ ñāṇavippayuttaṃ sasaṅkhārikam ekaṃ (kiriyaṃ)",
+                    "pali_myanmar": "ဥပေက္ခာသဟဂတံ ဉာဏဝိပ္ပယုတ္တံ သသင်္ခါရိကမေကံ (ကိရိယံ)",
+                    "myanmar": "ဥပေက္ခာသဟဂုတ် ဉာဏဝိပ္ပယုတ် သသင်္ခါရိက မဟာကြိယာစိတ်"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category_id": 2,
+        "pali_name": "Rūpāvacaracittāni (15)",
+        "myanmar_name": "ရူပါဝစရစိတ် ၁၅ ပါး",
+        "category_pali_cunniya": {
+          "pali_roman": "Tattha katamaṃ Rūpāvacaraṃ? Vitakka-vicāra-pīti-sukh'-ekaggatāsahitaṃ paṭhamajjhānakusalacittaṃ, vicāra-pīti-sukh'-ekaggatāsahitaṃ dutiyajjhānakusalacittaṃ, pīti-sukh'-ekaggatāsahitaṃ tatiyajjhānakusalacittaṃ, sukh'-ekaggatāsahitaṃ catutthajjhānakusalacittaṃ, upekkh'-ekaggatāsahitaṃ pañcamajjhānakusalacittañ ceti imāni pañca'pi rūpāvacarakusalacittāni nāma. Tathā vipākakiriyavasena pañca pañca katvā sabbathā'pi pannarasa rūpāvacarakusalavipākakiriyacittāni samattāni.",
+          "pali_myanmar_script": "တတ္ထ ကတမံ ရူပါဝစရံ? ဝိတက္ကဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ပဌမဇ္ဈာနကုသလစိတ္တံ၊ ဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ဒုတိယဇ္ဈာနကုသလစိတ္တံ၊ ပီတိသုခေကဂ္ဂတာသဟိတံ တတိယဇ္ဈာနကုသလစိတ္တံ၊ သုခေကဂ္ဂတာသဟိတံ စတုတ္ထဇ္ဈာနကုသလစိတ္တံ၊ ဥပေက္ခေကဂ္ဂတာသဟိတံ ပဉ္စမဇ္ဈာနကုသလစိတ္တဉ္စေတိ ဣမာနိ ပဉ္စပိ ရူပါဝစရကုသလစိတ္တာနိ နာမ။ တထာ ဝိပါကကိရိယဝသေန ပဉ္စ ပဉ္စ ကတွာ သဗ္ဗထာပိ ပန္နရသ ရူပါဝစရကုသလဝိပါကကိရိယစိတ္တာနိ သမတ္တာနိ။"
+        },
+        "subcategories": [
+          {
+            "subcategory_id": "2.1",
+            "pali_name": "Rūpāvacarakusalacittāni (5)",
+            "myanmar_name": "ရူပါဝစရကုသိုလ်စိတ် ၅ ပါး",
+            "cittas": [
+              {
+                "id": 55,
+                "pali_roman": "Vitakka-vicāra-pīti-sukh'-ekaggatāsahitaṃ paṭhamajjhānakusalacittaṃ",
+                "pali_myanmar": "ဝိတက္ကဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ပဌမဇ္ဈာနကုသလစိတ္တံ",
+                "myanmar": "ဝိတက်၊ ဝိစာရ၊ ပီတိ၊ သုခ၊ ဧကဂ္ဂတာနှင့်ယှဉ်သော ပထမဈာန်ကုသိုလ်စိတ်"
+              },
+              {
+                "id": 56,
+                "pali_roman": "Vicāra-pīti-sukh'-ekaggatāsahitaṃ dutiyajjhānakusalacittaṃ",
+                "pali_myanmar": "ဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ဒုတိယဇ္ဈာနကုသလစိတ္တံ",
+                "myanmar": "ဝိစာရ၊ ပီတိ၊ သုခ၊ ဧကဂ္ဂတာနှင့်ယှဉ်သော ဒုတိယဈာန်ကုသိုလ်စိတ်"
+              },
+              {
+                "id": 57,
+                "pali_roman": "Pīti-sukh'-ekaggatāsahitaṃ tatiyajjhānakusalacittaṃ",
+                "pali_myanmar": "ပီတိသုခေကဂ္ဂတာသဟိတံ တတိယဇ္ဈာနကုသလစိတ္တံ",
+                "myanmar": "ပီတိ၊ သုခ၊ ဧကဂ္ဂတာနှင့်ယှဉ်သော တတိယဈာန်ကုသိုလ်စိတ်"
+              },
+              {
+                "id": 58,
+                "pali_roman": "Sukh'-ekaggatāsahitaṃ catutthajjhānakusalacittaṃ",
+                "pali_myanmar": "သုခေကဂ္ဂတာသဟိတံ စတုတ္ထဇ္ဈာနကုသလစိတ္တံ",
+                "myanmar": "သုခ၊ ဧကဂ္ဂတာနှင့်ယှဉ်သော စတုတ္ထဈာန်ကုသိုလ်စိတ်"
+              },
+              {
+                "id": 59,
+                "pali_roman": "Upekkh'-ekaggatāsahitaṃ pañcamajjhānakusalacittaṃ",
+                "pali_myanmar": "ဥပေက္ခေကဂ္ဂတာသဟိတံ ပဉ္စမဇ္ဈာနကုသလစိတ္တံ",
+                "myanmar": "ဥပေက္ခာ၊ ဧကဂ္ဂတာနှင့်ယှဉ်သော ပဉ္စမဈာန်ကုသိုလ်စိတ်"
+              }
+            ]
+          },
+          {
+            "subcategory_id": "2.2",
+            "pali_name": "Rūpāvacaravipākacittāni (5)",
+            "myanmar_name": "ရူပါဝစရဝိပါက်စိတ် ၅ ပါး",
+            "cittas": [
+              {
+                "id": 60,
+                "pali_roman": "Vitakka-vicāra-pīti-sukh'-ekaggatāsahitaṃ paṭhamajjhānavipākacittaṃ",
+                "pali_myanmar": "ဝိတက္ကဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ပဌမဇ္ဈာနဝိပါကစိတ္တံ",
+                "myanmar": "ပထမဈာန်ဝိပါက်စိတ်"
+              },
+              {
+                "id": 61,
+                "pali_roman": "Vicāra-pīti-sukh'-ekaggatāsahitaṃ dutiyajjhānavipākacittaṃ",
+                "pali_myanmar": "ဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ဒုတိယဇ္ဈာနဝိပါကစိတ္တံ",
+                "myanmar": "ဒုတိယဈာန်ဝိပါက်စိတ်"
+              },
+              {
+                "id": 62,
+                "pali_roman": "Pīti-sukh'-ekaggatāsahitaṃ tatiyajjhānavipākacittaṃ",
+                "pali_myanmar": "ပီတိသုခေကဂ္ဂတာသဟိတံ တတိယဇ္ဈာနဝိပါကစိတ္တံ",
+                "myanmar": "တတိယဈာန်ဝိပါက်စိတ်"
+              },
+              {
+                "id": 63,
+                "pali_roman": "Sukh'-ekaggatāsahitaṃ catutthajjhānavipākacittaṃ",
+                "pali_myanmar": "သုခေကဂ္ဂတာသဟိတံ စတုတ္ထဇ္ဈာနဝိပါကစိတ္တံ",
+                "myanmar": "စတုတ္ထဈာန်ဝိပါက်စိတ်"
+              },
+              {
+                "id": 64,
+                "pali_roman": "Upekkh'-ekaggatāsahitaṃ pañcamajjhānavipākacittaṃ",
+                "pali_myanmar": "ဥပေက္ခေကဂ္ဂတာသဟိတံ ပဉ္စမဇ္ဈာနဝိပါကစိတ္တံ",
+                "myanmar": "ပဉ္စမဈာန်ဝိပါက်စိတ်"
+              }
+            ]
+          },
+          {
+            "subcategory_id": "2.3",
+            "pali_name": "Rūpāvacarakiriyacittāni (5)",
+            "myanmar_name": "ရူပါဝစရကြိယာစိတ် ၅ ပါး",
+            "cittas": [
+              {
+                "id": 65,
+                "pali_roman": "Vitakka-vicāra-pīti-sukh'-ekaggatāsahitaṃ paṭhamajjhānakiriyacittaṃ",
+                "pali_myanmar": "ဝိတက္ကဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ပဌမဇ္ဈာနကိရိယစိတ္တံ",
+                "myanmar": "ပထမဈာန်ကြိယာစိတ်"
+              },
+              {
+                "id": 66,
+                "pali_roman": "Vicāra-pīti-sukh'-ekaggatāsahitaṃ dutiyajjhānakiriyacittaṃ",
+                "pali_myanmar": "ဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ဒုတိယဇ္ဈာနကိရိယစိတ္တံ",
+                "myanmar": "ဒုတိယဈာန်ကြိယာစိတ်"
+              },
+              {
+                "id": 67,
+                "pali_roman": "Pīti-sukh'-ekaggatāsahitaṃ tatiyajjhānakiriyacittaṃ",
+                "pali_myanmar": "ပီတိသုခေကဂ္ဂတာသဟိတံ တတိယဇ္ဈာနကိရိယစိတ္တံ",
+                "myanmar": "တတိယဈာန်ကြိယာစိတ်"
+              },
+              {
+                "id": 68,
+                "pali_roman": "Sukh'-ekaggatāsahitaṃ catutthajjhānakiriyacittaṃ",
+                "pali_myanmar": "သုခေကဂ္ဂတာသဟိတံ စတုတ္ထဇ္ဈာနကိရိယစိတ္တံ",
+                "myanmar": "စတုတ္ထဈာန်ကြိယာစိတ်"
+              },
+              {
+                "id": 69,
+                "pali_roman": "Upekkh'-ekaggatāsahitaṃ pañcamajjhānakiriyacittaṃ",
+                "pali_myanmar": "ဥပေက္ခေကဂ္ဂတာသဟိတံ ပဉ္စမဇ္ဈာနကိရိယစိတ္တံ",
+                "myanmar": "ပဉ္စမဈာန်ကြိယာစိတ်"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category_id": 3,
+        "pali_name": "Arūpāvacaracittāni (12)",
+        "myanmar_name": "အရူပါဝစရစိတ် ၁၂ ပါး",
+        "category_pali_cunniya": {
+          "pali_roman": "Tattha katamaṃ Arūpāvacaraṃ? Ākāsānañcāyatanakusalacittaṃ, viññāṇañcāyatanakusalacittaṃ, ākiñcaññāyatanakusalacittaṃ, nevasaññānāsaññāyatanakusalacittañ ceti imāni cattāri'pi arūpāvacarakusalacittāni nāma. Tathā vipākakiriyavasena cattāri cattāri katvā sabbathā'pi dvādas'ārūpāvacarakusalavipākakiriyacittāni samattāni.",
+          "pali_myanmar_script": "တတ္ထ ကတမံ အရူပါဝစရံ? အာကာသာနဉ္စာယတနကုသလစိတ္တံ၊ ဝိညာဏဉ္စာယတနကုသလစိတ္တံ၊ အာကိဉ္စညာယတနကုသလစိတ္တံ၊ နေဝသညာနာသညာယတနကုသလစိတ္တဉ္စေတိ ဣမာနိ စတ္တာရိပိ အရူပါဝစရကုသလစိတ္တာနိ နာမ။ တထာ ဝိပါကကိရိယဝသေန စတ္တာရိ စတ္တာရိ ကတွာ သဗ္ဗထာပိ ဒွါဒသာရူပါဝစရကုသလဝိပါကကိရိယစိတ္တာနိ သမတ္တာနိ။"
+        },
+        "subcategories": [
+          {
+            "subcategory_id": "3.1",
+            "pali_name": "Arūpāvacarakusalacittāni (4)",
+            "myanmar_name": "အရူပါဝစရကုသိုလ်စိတ် ၄ ပါး",
+            "cittas": [
+              {
+                "id": 70,
+                "pali_roman": "Ākāsānañcāyatanakusalacittaṃ",
+                "pali_myanmar": "အာကာသာနဉ္စာယတနကုသလစိတ္တံ",
+                "myanmar": "အာကာသာနဉ္စာယတနကုသိုလ်စိတ်"
+              },
+              {
+                "id": 71,
+                "pali_roman": "Viññāṇañcāyatanakusalacittaṃ",
+                "pali_myanmar": "ဝိညာဏဉ္စာယတနကုသလစိတ္တံ",
+                "myanmar": "ဝိညာဏဉ္စာယတနကုသိုလ်စိတ်"
+              },
+              {
+                "id": 72,
+                "pali_roman": "Ākiñcaññāyatanakusalacittaṃ",
+                "pali_myanmar": "အာကိဉ္စညာယတနကုသလစိတ္တံ",
+                "myanmar": "အာကိဉ္စညာယတနကုသိုလ်စိတ်"
+              },
+              {
+                "id": 73,
+                "pali_roman": "Nevasaññānāsaññāyatanakusalacittaṃ",
+                "pali_myanmar": "နေဝသညာနာသညာယတနကုသလစိတ္တံ",
+                "myanmar": "နေဝသညာနာသညာယတနကုသိုလ်စိတ်"
+              }
+            ]
+          },
+          {
+            "subcategory_id": "3.2",
+            "pali_name": "Arūpāvacaravipākacittāni (4)",
+            "myanmar_name": "အရူပါဝစရဝိပါက်စိတ် ၄ ပါး",
+            "cittas": [
+              {
+                "id": 74,
+                "pali_roman": "Ākāsānañcāyatanavipākacittaṃ",
+                "pali_myanmar": "အာကာသာနဉ္စာယတနဝိပါကစိတ္တံ",
+                "myanmar": "အာကာသာနဉ္စာယတနဝိပါက်စိတ်"
+              },
+              {
+                "id": 75,
+                "pali_roman": "Viññāṇañcāyatanavipākacittaṃ",
+                "pali_myanmar": "ဝိညာဏဉ္စာယတနဝိပါကစိတ္တံ",
+                "myanmar": "ဝိညာဏဉ္စာယတနဝိပါက်စိတ်"
+              },
+              {
+                "id": 76,
+                "pali_roman": "Ākiñcaññāyatanavipākacittaṃ",
+                "pali_myanmar": "အာကိဉ္စညာယတနဝိပါကစိတ္တံ",
+                "myanmar": "အာကိဉ္စညာယတနဝိပါက်စိတ်"
+              },
+              {
+                "id": 77,
+                "pali_roman": "Nevasaññānāsaññāyatanavipākacittaṃ",
+                "pali_myanmar": "နေဝသညာနာသညာယတနဝိပါကစိတ္တံ",
+                "myanmar": "နေဝသညာနာသညာယတနဝိပါက်စိတ်"
+              }
+            ]
+          },
+          {
+            "subcategory_id": "3.3",
+            "pali_name": "Arūpāvacarakiriyacittāni (4)",
+            "myanmar_name": "အရူပါဝစရကြိယာစိတ် ၄ ပါး",
+            "cittas": [
+              {
+                "id": 78,
+                "pali_roman": "Ākāsānañcāyatanakiriyacittaṃ",
+                "pali_myanmar": "အာကာသာနဉ္စာယတနကိရိယစိတ္တံ",
+                "myanmar": "အာကာသာနဉ္စာယတနကြိယာစိတ်"
+              },
+              {
+                "id": 79,
+                "pali_roman": "Viññāṇañcāyatanakiriyacittaṃ",
+                "pali_myanmar": "ဝိညာဏဉ္စာယတနကိရိယစိတ္တံ",
+                "myanmar": "ဝိညာဏဉ္စာယတနကြိယာစိတ်"
+              },
+              {
+                "id": 80,
+                "pali_roman": "Ākiñcaññāyatanakiriyacittaṃ",
+                "pali_myanmar": "အာကိဉ္စညာယတနကိရိယစိတ္တံ",
+                "myanmar": "အာကိဉ္စညာယတနကြိယာစိတ်"
+              },
+              {
+                "id": 81,
+                "pali_roman": "Nevasaññānāsaññāyatanakiriyacittaṃ",
+                "pali_myanmar": "နေဝသညာနာသညာယတနကိရိယစိတ္တံ",
+                "myanmar": "နေဝသညာနာသညာယတနကြိယာစိတ်"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category_id": 4,
+        "pali_name": "Lokuttaracittāni (8 brief / 40 detailed)",
+        "myanmar_name": "လောကုတ္တရာစိတ် (အကျဉ်း ၈ ပါး / အကျယ် ၄၀ ပါး)",
+        "category_pali_cunniya_brief": {
+          "pali_roman": "Tattha katamaṃ Lokuttaraṃ? Sotāpattimaggacittaṃ, sakadāgāmimaggacittaṃ, anāgāmimaggacittaṃ, arahattamaggacittañ ceti imāni cattāri'pi lokuttarakusalacittāni nāma. Sotāpattiphalacittaṃ, sakadāgāmiphalacittaṃ, anāgāmiphalacittaṃ, arahattaphalacittañ ceti imāni cattāri'pi lokuttaravipākacittāni nāma. Iccevaṃ sabbathā'pi aṭṭha lokuttarakusalavipākacittāni samattāni.",
+          "pali_myanmar_script": "တတ္ထ ကတမံ လောကုတ္တရံ? သောတာပတ္တိမဂ္ဂစိတ္တံ၊ သကဒါဂါမိမဂ္ဂစိတ္တံ၊ အနာဂါမိမဂ္ဂစိတ္တံ၊ အရဟတ္တမဂ္ဂစိတ္တဉ္စေတိ ဣမာနိ စတ္တာရိပိ လောကုတ္တရကုသလစိတ္တာနိ နာမ။ သောတာပတ္တိဖလစိတ္တံ၊ သကဒါဂါမိဖလစိတ္တံ၊ အနာဂါမိဖလစိတ္တံ၊ အရဟတ္တဖလစိတ္တဉ္စေတိ ဣမာနိ စတ္တာရိပိ လောကုတ္တရဝိပါကစိတ္တာနိ နာမ။ ဣစ္စေဝံ သဗ္ဗထာပိ အဋ္ဌ လောကုတ္တရကုသလဝိပါကစိတ္တာနိ သမတ္တာနိ။"
+        },
+        "category_pali_cunniya_detailed_40": {
+          "pali_roman": "Kathaṃ sattavidhena cittuppādena ekavīsasataṃ cittaṃ hoti? Vitakka-vicāra-pīti-sukh'-ekaggatāsahitaṃ paṭhamajjhānasotāpattimaggacittaṃ... (pe)... Evaṃ sabbathā'pi cattālīsa lokuttaracittāni bhavantī ti.",
+          "pali_myanmar_script": "ကထံ သတ္တဝိဓေန စိတ္တုပ္ပါဒေန ဧကဝီသသတံ စိတ္တံ ဟောတိ? ဝိတက္ကဝိစာရပီတိသုခေကဂ္ဂတာသဟိတံ ပဌမဇ္ဈာနသောတာပတ္တိမဂ္ဂစိတ္တံ... (ပေ)... ဧဝံ သဗ္ဗထာပိ စတ္တာလီသ လောကုတ္တရစိတ္တာနိ ဘဝန္တီတိ။"
+        },
+        "brief_8": {
+          "maggacittani_4": [
+            {
+              "id": 82,
+              "pali_roman": "Sotāpattimaggacittaṃ",
+              "pali_myanmar": "သောတာပတ္တိမဂ္ဂစိတ္တံ",
+              "myanmar": "သောတာပတ္တိမဂ်စိတ်"
+            },
+            {
+              "id": 83,
+              "pali_roman": "Sakadāgāmimaggacittaṃ",
+              "pali_myanmar": "သကဒါဂါမိမဂ္ဂစိတ္တံ",
+              "myanmar": "သကဒါဂါမိမဂ်စိတ်"
+            },
+            {
+              "id": 84,
+              "pali_roman": "Anāgāmimaggacittaṃ",
+              "pali_myanmar": "အနာဂါမိမဂ္ဂစိတ္တံ",
+              "myanmar": "အနာဂါမိမဂ်စိတ်"
+            },
+            {
+              "id": 85,
+              "pali_roman": "Arahattamaggacittaṃ",
+              "pali_myanmar": "အရဟတ္တမဂ္ဂစိတ္တံ",
+              "myanmar": "အရဟတ္တမဂ်စိတ်"
+            }
+          ],
+          "phalacittani_4": [
+            {
+              "id": 86,
+              "pali_roman": "Sotāpattiphalacittaṃ",
+              "pali_myanmar": "သောတာပတ္တိဖလစိတ္တံ",
+              "myanmar": "သောတာပတ္တိဖိုလ်စိတ်"
+            },
+            {
+              "id": 87,
+              "pali_roman": "Sakadāgāmiphalacittaṃ",
+              "pali_myanmar": "သကဒါဂါမိဖလစိတ္တံ",
+              "myanmar": "သကဒါဂါမိဖိုလ်စိတ်"
+            },
+            {
+              "id": 88,
+              "pali_roman": "Anāgāmiphalacittaṃ",
+              "pali_myanmar": "အနာဂါမိဖလစိတ္တံ",
+              "myanmar": "အနာဂါမိဖိုလ်စိတ်"
+            },
+            {
+              "id": 89,
+              "pali_roman": "Arahattaphalacittaṃ",
+              "pali_myanmar": "အရဟတ္တဖလစိတ္တံ",
+              "myanmar": "အရဟတ္တဖိုလ်စိတ်"
+            }
+          ]
+        },
+        "detailed_40_by_jhana": [
+          {
+            "group_pali": "Sotāpattimaggacittāni (5)",
+            "group_myanmar": "သောတာပတ္တိမဂ်စိတ် ၅ ပါး",
+            "cittas": [
+              {
+                "id_121": 82,
+                "pali_roman": "Paṭhamajjhānasotāpattimaggacittaṃ",
+                "pali_myanmar": "ပဌမဇ္ဈာနသောတာပတ္တိမဂ္ဂစိတ္တံ",
+                "myanmar": "ပထမဈာန် သောတာပတ္တိမဂ်စိတ်"
+              },
+              {
+                "id_121": 83,
+                "pali_roman": "Dutiyajjhānasotāpattimaggacittaṃ",
+                "pali_myanmar": "ဒုတိယဇ္ဈာနသောတာပတ္တိမဂ္ဂစိတ္တံ",
+                "myanmar": "ဒုတိယဈာန် သောတာပတ္တိမဂ်စိတ်"
+              },
+              {
+                "id_121": 84,
+                "pali_roman": "Tatiyajjhānasotāpattimaggacittaṃ",
+                "pali_myanmar": "တတိယဇ္ဈာနသောတာပတ္တိမဂ္ဂစိတ္တံ",
+                "myanmar": "တတိယဈာန် သောတာပတ္တိမဂ်စိတ်"
+              },
+              {
+                "id_121": 85,
+                "pali_roman": "Catutthajjhānasotāpattimaggacittaṃ",
+                "pali_myanmar": "စတုတ္ထဇ္ဈာနသောတာပတ္တိမဂ္ဂစိတ္တံ",
+                "myanmar": "စတုတ္ထဈာန် သောတာပတ္တိမဂ်စိတ်"
+              },
+              {
+                "id_121": 86,
+                "pali_roman": "Pañcamajjhānasotāpattimaggacittaṃ",
+                "pali_myanmar": "ပဉ္စမဇ္ဈာနသောတာပတ္တိမဂ္ဂစိတ္တံ",
+                "myanmar": "ပဉ္စမဈာန် သောတာပတ္တိမဂ်စိတ်"
+              }
+            ]
+          },
+          {
+            "group_pali": "Sakadāgāmimaggacittāni (5)",
+            "group_myanmar": "သကဒါဂါမိမဂ်စိတ် ၅ ပါး",
+            "cittas": [
+              {
+                "id_121": 87,
+                "pali_roman": "Paṭhamajjhānasakadāgāmimaggacittaṃ",
+                "pali_myanmar": "ပဌမဇ္ဈာနသကဒါဂါမိမဂ္ဂစိတ္တံ",
+                "myanmar": "ပထမဈာန် သကဒါဂါမိမဂ်စိတ်"
+              },
+              {
+                "id_121": 88,
+                "pali_roman": "Dutiyajjhānasakadāgāmimaggacittaṃ",
+                "pali_myanmar": "ဒုတိယဇ္ဈာနသကဒါဂါမိမဂ္ဂစိတ္တံ",
+                "myanmar": "ဒုတိယဈာန် သကဒါဂါမိမဂ်စိတ်"
+              },
+              {
+                "id_121": 89,
+                "pali_roman": "Tatiyajjhānasakadāgāmimaggacittaṃ",
+                "pali_myanmar": "တတိယဇ္ဈာနသကဒါဂါမိမဂ္ဂစိတ္တံ",
+                "myanmar": "တတိယဈာန် သကဒါဂါမိမဂ်စိတ်"
+              },
+              {
+                "id_121": 90,
+                "pali_roman": "Catutthajjhānasakadāgāmimaggacittaṃ",
+                "pali_myanmar": "စတုတ္ထဇ္ဈာနသကဒါဂါမိမဂ္ဂစိတ္တံ",
+                "myanmar": "စတုတ္ထဈာန် သကဒါဂါမိမဂ်စိတ်"
+              },
+              {
+                "id_121": 91,
+                "pali_roman": "Pañcamajjhānasakadāgāmimaggacittaṃ",
+                "pali_myanmar": "ပဉ္စမဇ္ဈာနသကဒါဂါမိမဂ္ဂစိတ္တံ",
+                "myanmar": "ပဉ္စမဈာန် သကဒါဂါမိမဂ်စိတ်"
+              }
+            ]
+          },
+          {
+            "group_pali": "Anāgāmimaggacittāni (5)",
+            "group_myanmar": "အနာဂါမိမဂ်စိတ် ၅ ပါး",
+            "cittas": [
+              {
+                "id_121": 92,
+                "pali_roman": "Paṭhamajjhāna-anāgāmimaggacittaṃ",
+                "pali_myanmar": "ပဌမဇ္ဈာနအနာဂါမိမဂ္ဂစိတ္တံ",
+                "myanmar": "ပထမဈာန် အနာဂါမိမဂ်စိတ်"
+              },
+              {
+                "id_121": 93,
+                "pali_roman": "Dutiyajjhāna-anāgāmimaggacittaṃ",
+                "pali_myanmar": "ဒုတိယဇ္ဈာနအနာဂါမိမဂ္ဂစိတ္တံ",
+                "myanmar": "ဒုတိယဈာန် အနာဂါမိမဂ်စိတ်"
+              },
+              {
+                "id_121": 94,
+                "pali_roman": "Tatiyajjhāna-anāgāmimaggacittaṃ",
+                "pali_myanmar": "တတိယဇ္ဈာနအနာဂါမိမဂ္ဂစိတ္တံ",
+                "myanmar": "တတိယဈာန် အနာဂါမိမဂ်စိတ်"
+              },
+              {
+                "id_121": 95,
+                "pali_roman": "Catutthajjhāna-anāgāmimaggacittaṃ",
+                "pali_myanmar": "စတုတ္ထဇ္ဈာနအနာဂါမိမဂ္ဂစိတ္တံ",
+                "myanmar": "စတုတ္ထဈာန် အနာဂါမိမဂ်စိတ်"
+              },
+              {
+                "id_121": 96,
+                "pali_roman": "Pañcamajjhāna-anāgāmimaggacittaṃ",
+                "pali_myanmar": "ပဉ္စမဇ္ဈာနအနာဂါမိမဂ္ဂစိတ္တံ",
+                "myanmar": "ပဉ္စမဈာန် အနာဂါမိမဂ်စိတ်"
+              }
+            ]
+          },
+          {
+            "group_pali": "Arahattamaggacittāni (5)",
+            "group_myanmar": "အရဟတ္တမဂ်စိတ် ၅ ပါး",
+            "cittas": [
+              {
+                "id_121": 97,
+                "pali_roman": "Paṭhamajjhāna-arahattamaggacittaṃ",
+                "pali_myanmar": "ပဌမဇ္ဈာနအရဟတ္တမဂ္ဂစိတ္တံ",
+                "myanmar": "ပထမဈာန် အရဟတ္တမဂ်စိတ်"
+              },
+              {
+                "id_121": 98,
+                "pali_roman": "Dutiyajjhāna-arahattamaggacittaṃ",
+                "pali_myanmar": "ဒုတိယဇ္ဈာနအရဟတ္တမဂ္ဂစိတ္တံ",
+                "myanmar": "ဒုတိယဈာန် အရဟတ္တမဂ်စိတ်"
+              },
+              {
+                "id_121": 99,
+                "pali_roman": "Tatiyajjhāna-arahattamaggacittaṃ",
+                "pali_myanmar": "တတိယဇ္ဈာနအရဟတ္တမဂ္ဂစိတ္တံ",
+                "myanmar": "တတိယဈာန် အရဟတ္တမဂ်စိတ်"
+              },
+              {
+                "id_121": 100,
+                "pali_roman": "Catutthajjhāna-arahattamaggacittaṃ",
+                "pali_myanmar": "စတုတ္ထဇ္ဈာနအရဟတ္တမဂ္ဂစိတ္တံ",
+                "myanmar": "စတုတ္ထဈာန် အရဟတ္တမဂ်စိတ်"
+              },
+              {
+                "id_121": 101,
+                "pali_roman": "Pañcamajjhāna-arahattamaggacittaṃ",
+                "pali_myanmar": "ပဉ္စမဇ္ဈာနအရဟတ္တမဂ္ဂစိတ္တံ",
+                "myanmar": "ပဉ္စမဈာန် အရဟတ္တမဂ်စိတ်"
+              }
+            ]
+          },
+          {
+            "group_pali": "Sotāpattiphalacittāni (5)",
+            "group_myanmar": "သောတာပတ္တိဖိုလ်စိတ် ၅ ပါး",
+            "cittas": [
+              {
+                "id_121": 102,
+                "pali_roman": "Paṭhamajjhānasotāpattiphalacittaṃ",
+                "pali_myanmar": "ပဌမဇ္ဈာနသောတာပတ္တိဖလစိတ္တံ",
+                "myanmar": "ပထမဈာန် သောတာပတ္တိဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 103,
+                "pali_roman": "Dutiyajjhānasotāpattiphalacittaṃ",
+                "pali_myanmar": "ဒုတိယဇ္ဈာနသောတာပတ္တိဖလစိတ္တံ",
+                "myanmar": "ဒုတိယဈာန် သောတာပတ္တိဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 104,
+                "pali_roman": "Tatiyajjhānasotāpattiphalacittaṃ",
+                "pali_myanmar": "တတိယဇ္ဈာနသောတာပတ္တိဖလစိတ္တံ",
+                "myanmar": "တတိယဈာန် သောတာပတ္တိဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 105,
+                "pali_roman": "Catutthajjhānasotāpattiphalacittaṃ",
+                "pali_myanmar": "စတုတ္ထဇ္ဈာနသောတာပတ္တိဖလစိတ္တံ",
+                "myanmar": "စတုတ္ထဈာန် သောတာပတ္တိဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 106,
+                "pali_roman": "Pañcamajjhānasotāpattiphalacittaṃ",
+                "pali_myanmar": "ပဉ္စမဇ္ဈာနသောတာပတ္တိဖလစိတ္တံ",
+                "myanmar": "ပဉ္စမဈာန် သောတာပတ္တိဖိုလ်စိတ်"
+              }
+            ]
+          },
+          {
+            "group_pali": "Sakadāgāmiphalacittāni (5)",
+            "group_myanmar": "သကဒါဂါမိဖိုလ်စိတ် ၅ ပါး",
+            "cittas": [
+              {
+                "id_121": 107,
+                "pali_roman": "Paṭhamajjhānasakadāgāmiphalacittaṃ",
+                "pali_myanmar": "ပဌမဇ္ဈာနသကဒါဂါမိဖလစိတ္တံ",
+                "myanmar": "ပထမဈာန် သကဒါဂါမိဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 108,
+                "pali_roman": "Dutiyajjhānasakadāgāmiphalacittaṃ",
+                "pali_myanmar": "ဒုတိယဇ္ဈာနသကဒါဂါမိဖလစိတ္တံ",
+                "myanmar": "ဒုတိယဈာန် သကဒါဂါမိဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 109,
+                "pali_roman": "Tatiyajjhānasakadāgāmiphalacittaṃ",
+                "pali_myanmar": "တတိယဇ္ဈာနသကဒါဂါမိဖလစိတ္တံ",
+                "myanmar": "တတိယဈာန် သကဒါဂါမိဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 110,
+                "pali_roman": "Catutthajjhānasakadāgāmiphalacittaṃ",
+                "pali_myanmar": "စတုတ္ထဇ္ဈာနသကဒါဂါမိဖလစိတ္တံ",
+                "myanmar": "စတုတ္ထဈာန် သကဒါဂါမိဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 111,
+                "pali_roman": "Pañcamajjhānasakadāgāmiphalacittaṃ",
+                "pali_myanmar": "ပဉ္စမဇ္ဈာနသကဒါဂါမိဖလစိတ္တံ",
+                "myanmar": "ပဉ္စမဈာန် သကဒါဂါမိဖိုလ်စိတ်"
+              }
+            ]
+          },
+          {
+            "group_pali": "Anāgāmiphalacittāni (5)",
+            "group_myanmar": "အနာဂါမိဖိုလ်စိတ် ၅ ပါး",
+            "cittas": [
+              {
+                "id_121": 112,
+                "pali_roman": "Paṭhamajjhāna-anāgāmiphalacittaṃ",
+                "pali_myanmar": "ပဌမဇ္ဈာနအနာဂါမိဖလစိတ္တံ",
+                "myanmar": "ပထမဈာန် အနာဂါမိဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 113,
+                "pali_roman": "Dutiyajjhāna-anāgāmiphalacittaṃ",
+                "pali_myanmar": "ဒုတိယဇ္ဈာနအနာဂါမိဖလစိတ္တံ",
+                "myanmar": "ဒုတိယဈာန် အနာဂါမိဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 114,
+                "pali_roman": "Tatiyajjhāna-anāgāmiphalacittaṃ",
+                "pali_myanmar": "တတိယဇ္ဈာနအနာဂါမိဖလစိတ္တံ",
+                "myanmar": "တတိယဈာန် အနာဂါမိဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 115,
+                "pali_roman": "Catutthajjhāna-anāgāmiphalacittaṃ",
+                "pali_myanmar": "စတုတ္ထဇ္ဈာနအနာဂါမိဖလစိတ္တံ",
+                "myanmar": "စတုတ္ထဈာန် အနာဂါမိဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 116,
+                "pali_roman": "Pañcamajjhāna-anāgāmiphalacittaṃ",
+                "pali_myanmar": "ပဉ္စမဇ္ဈာနအနာဂါမိဖလစိတ္တံ",
+                "myanmar": "ပဉ္စမဈာန် အနာဂါမိဖိုလ်စိတ်"
+              }
+            ]
+          },
+          {
+            "group_pali": "Arahattaphalacittāni (5)",
+            "group_myanmar": "အရဟတ္တဖိုလ်စိတ် ၅ ပါး",
+            "cittas": [
+              {
+                "id_121": 117,
+                "pali_roman": "Paṭhamajjhāna-arahattaphalacittaṃ",
+                "pali_myanmar": "ပဌမဇ္ဈာနအရဟတ္တဖလစိတ္တံ",
+                "myanmar": "ပထမဈာန် အရဟတ္တဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 118,
+                "pali_roman": "Dutiyajjhāna-arahattaphalacittaṃ",
+                "pali_myanmar": "ဒုတိယဇ္ဈာနအရဟတ္တဖလစိတ္တံ",
+                "myanmar": "ဒုတိယဈာန် အရဟတ္တဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 119,
+                "pali_roman": "Tatiyajjhāna-arahattaphalacittaṃ",
+                "pali_myanmar": "တတိယဇ္ဈာနအရဟတ္တဖလစိတ္တံ",
+                "myanmar": "တတိယဈာန် အရဟတ္တဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 120,
+                "pali_roman": "Catutthajjhāna-arahattaphalacittaṃ",
+                "pali_myanmar": "စတုတ္ထဇ္ဈာနအရဟတ္တဖလစိတ္တံ",
+                "myanmar": "စတုတ္ထဈာန် အရဟတ္တဖိုလ်စိတ်"
+              },
+              {
+                "id_121": 121,
+                "pali_roman": "Pañcamajjhāna-arahattaphalacittaṃ",
+                "pali_myanmar": "ပဉ္စမဇ္ဈာနအရဟတ္တဖလစိတ္တံ",
+                "myanmar": "ပဉ္စမဈာန် အရဟတ္တဖိုလ်စိတ်"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "metadata": {
+    "treatise_pali_roman": "Abhidhammattha-saṅgaha",
+    "treatise_pali_myanmar": "အဘိဓမ္မတ္ထသင်္ဂဟ",
+    "chapter_number": 6,
+    "chapter_title_pali_roman": "Chaṭṭho Paricchedo — Rūpasaṅgahavibhāgo",
+    "chapter_title_pali_myanmar": "ဆဋ္ဌော ပရိစ္ဆေဒေါ — ရူပသင်္ဂဟဝိဘာဂေါ",
+    "chapter_title_myanmar": "ဆဋ္ဌမပိုင်း — ရုပ်ပိုင်း (ရုပ် ၂၈ ပါး၊ ရုပ်ကလာပ်၊ ရုပ်ဖြစ်ပုံ၊ နိဗ္ဗာန်)",
+    "author": "Ācariya Anuruddha (အရှင်အနုရုဒ္ဓါထေရ်)"
+  },
+  "full_pali_text_sections": [
+    {
+      "section_id": "6.0_uddesa",
+      "title_pali": "ရူပသင်္ဂဟ ဥဒ္ဒေသဂါထာ (Introductory Overview)",
+      "type": "gatha",
+      "pali_myanmar": "စိတ္တစေတသိကာ ဓမ္မာ၊ ဝုတ္တာ တေ ဘူမိပုဂ္ဂလာ။\nရူပံ ဒါနိ ပရိစ္ဆေဒေ၊ သမာသေန ဝိဘာဝယေ။",
+      "pali_roman": "Cittacetasikā dhammā, vuttā te bhūmipuggalā;\nRūpaṃ dāni paricchede, samāsena vibhāvaye."
+    },
+    {
+      "section_id": "6.1_rupasamuddesa",
+      "title_pali": "ရုပ်သမုဒ္ဒေသ (ရုပ် ၂၈ ပါး အကျဉ်းချုပ်)",
+      "type": "cunniya",
+      "pali_myanmar": "တတ္ထ ရူပသင်္ဂဟေ ရူပံ တာဝ စတုဗ္ဗိဓံ ဟောတိ။ ကထံ။ ဘူတာ၊ ဥပါဒါယ ရူပန္တိ ဘူတာ ပန တာဝ ပဌဝီဓာတု၊ အာပေါဓာတု၊ တေဇောဓာတု၊ ဝါယောဓာတု စေတိ စတဿော ဟောန္တိ။ ဥပါဒါယ ရူပံ ပန စက္ခု၊ သောတံ၊ ဃာနံ၊ ဇိဝှါ၊ ကာယော၊ ရူပံ၊ သဒ္ဒေါ၊ ဂန္ဓော၊ ရသော၊ ဣတ္ထိဘာဝေါ၊ ပုမဘာဝေါ၊ ဟဒယဝတ္ထု၊ ဇီဝိတိန္ဒြိယံ၊ အာဟာရော စေတိ စုဒ္ဒသ ပရိစ္ဆေဒရူပံ အာကာသဓာတု၊ ဝိညတ္တိရူပံ ကာယဝိညတ္တိ၊ ဝစီဝိညတ္တိ၊ ဝိကာရရူပံ ရူပဿ လဟုတာ၊ မုဒုတာ၊ ကမ္မညတာ၊ လက္ခဏရူပံ ရူပဿ ဥပစယော၊ သန္တတိ၊ ဇရတာ၊ အနိစ္စတာ၊ အာပေါဓာတုဝဇ္ဇိတော ဖောဋ္ဌဗ္ဗော စေတိ ဧကာဒသ စေတိ သဗ္ဗာပိ အဋ္ဌဝီသတိ ရူပဓမ္မာ ဟောန္တိ။",
+      "pali_roman": "Tattha rūpasaṅgahe rūpaṃ tāva catubbidhaṃ hoti. Kathaṃ. Bhūtā, upādāya rūpan ti bhūtā pana tāva paṭhavīdhātu, āpodhātu, tejo-dhātu, vāyodhātu ceti catasso honti. Upādāya rūpaṃ pana cakkhu, sotaṃ, ghānaṃ, jivhā, kāyo, rūpaṃ, saddo, gandho, raso, itthibhāvo, pumbhāvo, hadayavatthu, jīvitindriyaṃ, āhāro ceti cuddasaparicchedarūpaṃ ākāsadhātu, viññattirūpaṃ kāyaviññatti, vacīviññatti, vikārarūpaṃ rūpassa lahutā, mudutā, kammaññatā, lakkhaṇarūpaṃ rūpassa upacayo, santati, jaratā, aniccatā, āpodhātuvajjito phoṭṭhabbo ceti ekādasa ceti sabbāpi aṭṭhavīsati rūpadhammā honti."
+    },
+    {
+      "section_id": "6.2_rupavibhaga",
+      "title_pali": "ရုပ်ဝိဘာဂ (နိပ္ဖန္နရုပ်၊ အနိပ္ဖန္နရုပ် စသည် ခွဲပုံ)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "သဗ္ဗာပိ ပနေတာ အဋ္ဌဝီသတိ ရူပဓမ္မာ သဘာဝလက္ခဏာဒိဝသေန တာဝ အတ္တနော သဘာဝေန နိပ္ဖန္နာ နိပ္ဖန္နာတိ ဝုစ္စန္တိ။ ဣတရေ အနိပ္ဖန္နာ။ တထာ ရူပရူပဝသေန၊ အဇ္ဈတ္တိကဗာဟိရဝသေန၊ ဝတ္ထုအဝတ္ထုဝသေန၊ ဒွါရအဒွါရဝသေန၊ ဣန္ဒြိယအနိန္ဒြိယဝသေန၊ ဩဠာရိကသုခုမဝသေန၊ ဥပ္ပန္နအနုပ္ပန္နဝသေန၊ သမ္ပယုတ္တဝိပ္ပယုတ္တဝသေန စ ဝိဘာဝေတဗ္ဗာ။\n\nတတ္ထ ဘူတစတုက္ကံ ပသာဒပဉ္စကံ ဝိသယစတုက္ကံ ဟဒယံ ဇီဝိတံ အာဟာရော စေတိ အဋ္ဌာရသ ရူပါနိ သဘာဝလက္ခဏနိပ္ဖန္နာနိ နာမ။ တာနိ စ သလက္ခဏတော ရူပရူပာနိ။\n\nပသာဒပဉ္စကံ ဟဒယဉ္စေတိ ဆ ရူပါနိ အဇ္ဈတ္တိကာနိ နာမ။ ဣတရာနိ ဒွါဝီသတိ ဗာဟိရာနိ။\n\nပသာဒပဉ္စကံ ဟဒယဉ္စေတိ ဆ ရူပါနိ ဝတ္ထုရူပါနိ နာမ။ ဣတရာနိ အဝတ္ထုရူပါနိ။\n\nကာယဝိညတ္တိ ဝစီဝိညတ္တိ စေတိ ဒွေ ဒွါရရူပါနိ နာမ။ ဣတရာနိ အဒွါရရူပါနိ။\n\nပသာဒပဉ္စကံ ဇီဝိတံ ဣတ္ထိဘာဝေါ ပုမဘာဝေါ စေတိ အဋ္ဌ ဣန္ဒြိယရူပါနိ နာမ။ ဣတရာနိ အနိန္ဒြိယရူပါနိ။\n\nဘူတစတုက္ကံ ပသာဒပဉ္စကံ ဝိသယစတုက္ကဉ္စေတိ တေရသ ရူပါနိ ဩဠာရိကာနိ နာမ သန္တိကေ သပ္ပဋိဃာနိ။\n\nဣတရာနိ ပန ပဉ္စဒသ ရူပါနိ သုခုမာနိ နာမ ဒူရေ အပ္ပဋိဃာနိ။\n\nကမ္မဇာနိ စိတ္တဇာနိ စ ဥတုဇာနိ အာဟာရဇာနိ စေတိ စတုဗ္ဗိဓာ ရူပသမုဋ္ဌာနာ ဝေဒိတဗ္ဗာ။\n\nတတ္ထ ကမ္မဇာနိ အဋ္ဌာရသ ရူပါနိ။ စိတ္တဇာနိ ပန္နရသ ရူပါနိ။ ဥတုဇာနိ တေရသ ရူပါနိ။ အာဟာရဇာနိ ဒွါဒသ ရူပါနိ။\n\nသဘာဝတော အဋ္ဌာရသ၊ အဇ္ဈတ္တိကာ ဆ ဝတ္ထုကာ။\nဒွေ ဒွါရိကာနိ အဋ္ဌေဝ၊ ဣန္ဒြိယာနိ ပကာသိတာ။\n\nဩဠာရိကာနိ တေရသ၊ သုခုမာနိ စ ပဉ္စဒသ။\nကမ္မစိတ္တုတုအာဟာရ-သမုဋ္ဌာနာ ယထာက္ကမံ။\n\nအဋ္ဌာရသ စ ပန္နရသ၊ တေရသ ဒွါဒသေဝ စ။\nရူပက္ကမော အယံ ဝုတ္တော၊ သမာသေန ယထာရဟံ။",
+      "pali_roman": "Sabbāpi pan'etā aṭṭhavīsati rūpadhammā sabhāvalakkhaṇādivasena tāva attano sabhāvena nipphannā nipphannā'ti vuccanti. Itare anipphannā. Tathā rūparūpavasena, ajjhattikabāhiravasena, vatthuavatthuvasena, dvāraadvāravasena, indriyaanindriyasavasena, oḷārikasukhumavasena, uppannānuppannavasena, sampayuttavippayuttavasena ca vibhāvetabbā.\n\nTattha bhūtacatukkaṃ pasādapañcakaṃ visayacatukkaṃ hadayaṃ jīvitaṃ āhāro ceti aṭṭhārasa rūpāni sabhāvalakkhaṇanipphannāni nāma. Tāni ca salakkhaṇato rūparūpāni.\n\nPasādapañcakaṃ hadayañ ceti cha rūpāni ajjhattikāni nāma. Itarāni dvāvīsati bāhirāni.\n\nPasādapañcakaṃ hadayañ ceti cha rūpāni vatthurūpāni nāma. Itarāni avatthurūpāni.\n\nKāyaviññatti vacīviññatti ceti dve dvārarūpāni nāma. Itarāni advārarūpāni.\n\nPasādapañcakaṃ jīvitaṃ itthibhāvo pumbhāvo ceti aṭṭha indriyarūpāni nāma. Itarāni anindriyarūpāni.\n\nBhūtacatukkaṃ pasādapañcakaṃ visayacatukkañ ceti terasarūpāni oḷārikāni nāma santike sappaṭighāni.\n\nItarāni pana pañcadasarūpāni sukhumāni nāma dūre appaṭighāni.\n\nKammajāni cittajāni ca utujāni āhārajāni ceti catubbidhā rūpasamutṭhānā veditabbā.\n\nTattha kammajāni aṭṭhārasa rūpāni. Cittajāni pannarasa rūpāni. Utujāni terasarūpāni. Āhārajāni dvādasarūpāni.\n\nSabhāvato aṭṭhārasa, ajjhattikā cha vatthukā;\nDve dvārikāni aṭṭh'eva, indriyāni pakāsitā.\n\nOḷārikāni teras'a, sukhumāni ca pañcadasa;\nKammacittutuāhāra-samutṭhānā yathākkamaṃ.\n\nAṭṭhārasa ca pannarasa, teras'a dvādas'eva ca;\nRūpakkamo ayaṃ vutto, samāsena yathārahaṃ."
+    },
+    {
+      "section_id": "6.3_rupakalapasangaho",
+      "title_pali": "ရုပ်ကလာပ်သင်္ဂဟ (ရုပ်ကလာပ် ၂၁ ခု)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "ရူပကလာပသင်္ဂဟေ ပန သဗ္ဗာနိပိ ရူပါနိ ကလာပဝသေန ဧကဝီသတိ ကလာပါ ဟောန္တိ။\n\nတတ္ထ သုဒ္ဓဋ္ဌကကလာပေါ၊ စက္ခုဒသကော၊ သောတဒသကော၊ ဃာနဒသကော၊ ဇိဝှါဒသကော၊ ကာယဒသကော၊ ဟဒယဝတ္ထုဒသကော၊ ဣတ္ထိဘာဝဒသကော၊ ပုမဘာဝဒသကော စေတိ နဝ ကမ္မဇကလာပါ နာမ။\n\nစိတ္တသမုဋ္ဌာနာ ပန သုဒ္ဓဋ္ဌကော၊ ကာယဝိညတ္တိနဝကော၊ ဝစီဝိညတ္တိဒသကော၊ လဟုတာဒိဧကာဒသကော စေတိ ဆ စိတ္တဇကလာပါ နာမ။\n\nဥတုသမုဋ္ဌာနာ ပန သုဒ္ဓဋ္ဌကော၊ သဒ္ဒနဝကော၊ လဟုတာဒိဧကာဒသကော၊ သဒ္ဒလဟုတာဒိဒွါဒသကော စေတိ စတ္တာရော ဥတုဇကလာပါ နာမ။\n\nအာဟာရသမုဋ္ဌာနာ ပန သုဒ္ဓဋ္ဌကော၊ လဟုတာဒိဧကာဒသကော စေတိ ဒွေ အာဟာရဇကလာပါ နာမ။\n\nဧတ္တာဝတာ ကမ္မဇာ နဝ၊ စိတ္တဇာ ဆ၊ ဥတုဇာ စတ္တာရော၊ အာဟာရဇာ ဒွေ စေတိ ဧကဝီသတိ ကလာပါ ဟောန္တိ။\n\nနဝ ကမ္မဇကလာပါ၊ ဆ စိတ္တဇာ ဝိဘာဝယေ။\nစတ္တာရော ဥတုဇာ ဝုတ္တာ၊ ဒွေ ကလာပါ အာဟာရဇာ။\nဧကဝီသတိ ကလာပါ တေ၊ ရူပကလာပသင်္ဂဟေ။",
+      "pali_roman": "Rūpakālāpasṅgahe pana sabbānipi rūpāni kalāpavasena ekavīsati kalāpā honti.\n\nTattha suddhaṭṭhakakalāpo, cakkhu-dasako, sota-dasako, ghāna-dasako, jivhā-dasako, kāya-dasako, hadayavatthu-dasako, itthibhāva-dasako, pumbhāva-dasako ceti nava kammajakalāpā nāma.\n\nCittasamuṭṭhānā pana suddhaṭṭhako, kāyaviññattinavako, vacīviññattidasako, lahutādi-ekādasako ceti cha cittajakalāpā nāma.\n\nUtusamuṭṭhānā pana suddhaṭṭhako, saddanavako, lahutādi-ekādasako, saddalahutādi-dvādasako ceti cattāro utujakalāpā nāma.\n\nĀhārasamuṭṭhānā pana suddhaṭṭhako, lahutādi-ekādasako ceti dve āhārajakalāpā nāma.\n\nEttāvatā kammajā nava, cittajā cha, utujā cattāro, āhārajā dve ceti ekavīsati kalāpā honti.\n\nNava kammajakalāpā, cha cittajā vibhāvaye;\nCattāro utujā vuttā, dve kalāpā āhārajā.\nEkavīsati kalāpā te, rūpakalāpasaṅgahe."
+    },
+    {
+      "section_id": "6.4_rupapavattikkamo",
+      "title_pali": "ရုပ်ပဝတ္တိက္ကမ (ဘုံအလိုက် ရုပ်ကလာပ် ဖြစ်ပုံ)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "ရူပပဝတ္တိက္ကမေ ပန ကာမလောကေ တာဝ ပဋိသန္ဓိကာလေ ကာယဒသက ဘာဝဒသက ဝတ္ထုဒသကာနိ တီဏိ ကလာပါနိ ဥပ္ပဇ္ဇန္တိ။ ပဝတ္တိကာလေ စ သဗ္ဗာနိပိ ကမ္မဇာနိ စိတ္တဇာနိ ဥတုဇာနိ အာဟာရဇာနိ စ ယထာရဟံ ပဝတ္တန္တိ။\n\nရူပလောကေ ပန ပဋိသန္ဓိကာလေ စက္ခုဒသက သောတဒသက ဝတ္ထုဒသကာနိ တီဏိ ကလာပါနိ ဥပ္ပဇ္ဇန္တိ။ ပဝတ္တိကာလေ စ ကမ္မဇစိတ္တဇဥတုဇာနိ ယထာရဟံ ပဝတ္တန္တိ။ အသညသတ္တာနံ ပန ပဋိသန္ဓိကာလေ ဇီဝိတနဝကမေဝ ဥပ္ပဇ္ဇတိ။ ပဝတ္တိကာလေ စ ဥတုဇာနေဝ ပဝတ္တန္တိ။\n\nအရူပလောကေ ပန ရူပမေဝ နတ္ထိ။\n\nပဋိသန္ဓိယံ တီဏိ ကာမေ၊ ရူပေ တီဏိ စ ကလာပါ။\nဇီဝိတနဝကမေကံ၊ အသညေ ပဝတ္တိံ ဗြူဟေ။\nစုဒ္ဒသ ကမ္မဇာ ရူပေ၊ ကာမေ ပန စုဒ္ဒသေဝ။\nအသညေ ဧကံ လဗ္ဘတိ၊ စိတ္တာဟာရာ န ရူပိနော။",
+      "pali_roman": "Rūpapavattikkame pana kāmaloke tāva paṭisandhikāle kāyadasaka-bhāvadasaka-vatthudasakāni tīṇi kalāpāni uppajjanti. Pavattikāle ca sabbānipi kammajāni cittajāni utujāni āhārajāni ca yathārahaṃ pavattanti.\n\nRūpaloke pana paṭisandhikāle cakkhudasaka-sotadasaka-vatthudasakāni tīṇi kalāpāni uppajjanti. Pavattikāle ca kammajacittajautujāni yathārahaṃ pavattanti. Asaññasattānaṃ pana paṭisandhikāle jīvit navakam eva uppajjati. Pavattikāle ca utujāneva pavattanti.\n\nArūpaloke pana rūpam eva natthi.\n\nPaṭisandhiyam tīṇi kāme, rūpe tīṇi ca kalāpā;\nJīvit navakamekaṃ, asaññe pavattiṃ brūhe.\nCuddasa kammajā rūpe, kāme pana cuddaseva;\nAsaññe ekaṃ labbhati, cittāhārā na rūpino."
+    },
+    {
+      "section_id": "6.5_nibbana",
+      "title_pali": "နိဗ္ဗာန် (နိဗ္ဗာနသင်္ဂဟ နှင့် ဆဋ္ဌပရိစ္ဆေဒ နိဂုံး)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "နိဗ္ဗာနံ ပန လောကုတ္တရသင်္ခါတံ စတုဗ္ဗိဓမဂ္ဂညာဏေန သစ္ဆိကာတဗ္ဗံ မဂ္ဂဖလာနံ အာလမ္ဗဏဘူတံ ဝါနတော နိက္ခန္တတ္တာ နိဗ္ဗာနန္တိ ဝုစ္စတိ။ တဉ္စ သဘာဝတော ဧကဝိဓမ္မပိ သဥပါဒိသေသနိဗ္ဗာနဓာတု၊ အနုပါဒိသေသနိဗ္ဗာနဓာတု စေတိ ကာရဏပရိယာယဝသေန ဒုဗ္ဗိဓံ ဟောတိ။ သုညတံ၊ အနိမိတ္တံ၊ အပ္ပဏိဟိတဉ္စေတိ အာကာရပရိယာယဝသေန တိဗ္ဗိဓံ ဟောတိ။\n\nနိဗ္ဗာနံ ဧကဓမ္မမ္ပိ၊ သောဠသာဓိပဒီပိတံ။\nဝိဘာဝယေထ ပညာဝါ၊ ယထာသဘာဝတော သဒါ။\n\nဣတိ အဘိဓမ္မတ္ထသင်္ဂဟေ ရူပသင်္ဂဟဝိဘာဂေါ နာမ ဆဋ္ဌော ပရိစ္ဆေဒေါ။",
+      "pali_roman": "Nibbānaṃ pana lokuttarasaṅkhātaṃ catubbidhamaggañāṇena sacchikātabbaṃ maggaphalānaṃ ālambaṇabhūtaṃ vānato nikkhanattā nibbānanti vuccati. Tañ ca sabhāvato ekavidhammapi saupādisesanibbānadhātu, anupādisesanibbānadhātu ceti kāraṇapariyāyavasena dubbidhaṃ hoti. Suññataṃ, animittaṃ, appaṇihitañ ceti ākārapariyāyavasena tibbidhaṃ hoti.\n\nNibbānaṃ ekadhammam pi, soḷasādhipadīpitaṃ;\nVibhāvayetha paññāvā, yathāsabhāvato sadā.\n\nIti Abhidhammatthasaṅgahe Rūpasaṅgahavibhāgo nāma chaṭṭho paricchedo."
+    }
+  ],
+  "structured_rupa_categories": {
+    "1_bhuta_4": {
+      "pali_name": "Bhūtarūpāni (4)",
+      "myanmar_name": "မဟာဘုတ်ရုပ် ၄ ပါး",
+      "items": [
+        {
+          "id": 1,
+          "pali_roman": "Paṭhavīdhātu",
+          "pali_myanmar": "ပဌဝီဓာတု"
+        },
+        {
+          "id": 2,
+          "pali_roman": "Āpodhātu",
+          "pali_myanmar": "အာပေါဓာတု"
+        },
+        {
+          "id": 3,
+          "pali_roman": "Tejodhātu",
+          "pali_myanmar": "တေဇောဓာတု"
+        },
+        {
+          "id": 4,
+          "pali_roman": "Vāyodhātu",
+          "pali_myanmar": "ဝါယောဓာတု"
+        }
+      ]
+    },
+    "2_upadaya_rupa_24": {
+      "pali_name": "Upādāya Rūpāni (24)",
+      "myanmar_name": "ဥပါဒါရုပ် ၂၄ ပါး",
+      "pasada_5": [
+        {
+          "id": 5,
+          "pali_roman": "Cakkhu",
+          "pali_myanmar": "စက္ခု"
+        },
+        {
+          "id": 6,
+          "pali_roman": "Sotaṃ",
+          "pali_myanmar": "သောတံ"
+        },
+        {
+          "id": 7,
+          "pali_roman": "Ghānaṃ",
+          "pali_myanmar": "ဃာနံ"
+        },
+        {
+          "id": 8,
+          "pali_roman": "Jivhā",
+          "pali_myanmar": "ဇိဝှါ"
+        },
+        {
+          "id": 9,
+          "pali_roman": "Kāyo",
+          "pali_myanmar": "ကာယော"
+        }
+      ],
+      "visaya_4": [
+        {
+          "id": 10,
+          "pali_roman": "Rūpaṃ",
+          "pali_myanmar": "ရူပံ"
+        },
+        {
+          "id": 11,
+          "pali_roman": "Saddo",
+          "pali_myanmar": "သဒ္ဒေါ"
+        },
+        {
+          "id": 12,
+          "pali_roman": "Gandho",
+          "pali_myanmar": "ဂန္ဓော"
+        },
+        {
+          "id": 13,
+          "pali_roman": "Raso",
+          "pali_myanmar": "ရသော"
+        },
+        {
+          "id": 28,
+          "pali_roman": "Phoṭṭhabbo (āpodhātuvajjito)",
+          "pali_myanmar": "ဖောဋ္ဌဗ္ဗော (အာပေါဓာတုဝဇ္ဇိတော)"
+        }
+      ],
+      "bhava_2": [
+        {
+          "id": 14,
+          "pali_roman": "Itthibhāvo",
+          "pali_myanmar": "ဣတ္ထိဘာဝေါ"
+        },
+        {
+          "id": 15,
+          "pali_roman": "Pumbhāvo",
+          "pali_myanmar": "ပုမဘာဝေါ"
+        }
+      ],
+      "hadaya_1": [
+        {
+          "id": 16,
+          "pali_roman": "Hadayavatthu",
+          "pali_myanmar": "ဟဒယဝတ္ထု"
+        }
+      ],
+      "jivita_1": [
+        {
+          "id": 17,
+          "pali_roman": "Jīvitindriyaṃ",
+          "pali_myanmar": "ဇီဝိတိန္ဒြိယံ"
+        }
+      ],
+      "ahara_1": [
+        {
+          "id": 18,
+          "pali_roman": "Āhāro",
+          "pali_myanmar": "အာဟာရော"
+        }
+      ],
+      "pariccheda_1": [
+        {
+          "id": 19,
+          "pali_roman": "Ākāsadhātu",
+          "pali_myanmar": "အာကာသဓာတု"
+        }
+      ],
+      "viññatti_2": [
+        {
+          "id": 20,
+          "pali_roman": "Kāyaviññatti",
+          "pali_myanmar": "ကာယဝိညတ္တိ"
+        },
+        {
+          "id": 21,
+          "pali_roman": "Vacīviññatti",
+          "pali_myanmar": "ဝစီဝိညတ္တိ"
+        }
+      ],
+      "vikara_3": [
+        {
+          "id": 22,
+          "pali_roman": "Rūpassa lahutā",
+          "pali_myanmar": "ရူပဿ လဟုတာ"
+        },
+        {
+          "id": 23,
+          "pali_roman": "Rūpassa mudutā",
+          "pali_myanmar": "ရူပဿ မုဒုတာ"
+        },
+        {
+          "id": 24,
+          "pali_roman": "Rūpassa kammaññatā",
+          "pali_myanmar": "ရူပဿ ကမ္မညတာ"
+        }
+      ],
+      "lakkhaṇa_4": [
+        {
+          "id": 25,
+          "pali_roman": "Rūpassa upacayo",
+          "pali_myanmar": "ရူပဿ ဥပစယော"
+        },
+        {
+          "id": 26,
+          "pali_roman": "Rūpassa santati",
+          "pali_myanmar": "ရူပဿ သန္တတိ"
+        },
+        {
+          "id": 27,
+          "pali_roman": "Rūpassa jaratā",
+          "pali_myanmar": "ရူပဿ ဇရတာ"
+        },
+        {
+          "id": 28,
+          "pali_roman": "Rūpassa aniccatā",
+          "pali_myanmar": "ရူပဿ အနိစ္စတာ"
+        }
+      ]
+    },
+    "3_rupa_classifications": {
+      "nipphanna_18": 18,
+      "ajjhattika_6": 6,
+      "bahira_22": 22,
+      "vatthu_6": 6,
+      "dvara_2": 2,
+      "indriya_8": 8,
+      "olarika_13": 13,
+      "sukhuma_15": 15,
+      "samutthana_counts": {
+        "kammaja": 18,
+        "cittaja": 15,
+        "utuja": 13,
+        "aharaja": 12
+      }
+    },
+    "4_rupakalapa_21": {
+      "kammaja_9": [
+        "Suddhāṭṭhakakalāpo",
+        "Cakkhu-dasako",
+        "Sota-dasako",
+        "Ghāna-dasako",
+        "Jivhā-dasako",
+        "Kāya-dasako",
+        "Hadayavatthu-dasako",
+        "Itthibhāva-dasako",
+        "Pumbhāva-dasako"
+      ],
+      "cittaja_6": [
+        "Suddhāṭṭhako",
+        "Kāyaviññattinavako",
+        "Vacīviññattidasako",
+        "Lahutādi-ekādasako"
+      ],
+      "utuja_4": [
+        "Suddhāṭṭhako",
+        "Saddanavako",
+        "Lahutādi-ekādasako",
+        "Saddalahutādi-dvādasako"
+      ],
+      "aharaja_2": [
+        "Suddhāṭṭhako",
+        "Lahutādi-ekādasako"
+      ],
+      "total_kalapas": 21
+    }
+  }
+}

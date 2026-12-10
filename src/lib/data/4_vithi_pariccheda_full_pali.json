@@ -1,0 +1,216 @@
+{
+  "metadata": {
+    "treatise_pali_roman": "Abhidhammattha-saṅgaha",
+    "treatise_pali_myanmar": "အဘိဓမ္မတ္ထသင်္ဂဟ",
+    "chapter_number": 4,
+    "chapter_title_pali_roman": "Catuttho Paricchedo — Vīthisaṅgahavibhāgo",
+    "chapter_title_pali_myanmar": "စတုတ္ထော ပရိစ္ဆေဒေါ — ဝီထိသင်္ဂဟဝိဘာဂေါ",
+    "chapter_title_myanmar": "စတုတ္ထပိုင်း — ဝီထိပိုင်း (စိတ်ဖြစ်စဉ် အစဉ်အတန်း)",
+    "author": "Ācariya Anuruddha (အရှင်အနုရုဒ္ဓါထေရ်)"
+  },
+  "full_pali_text_sections": [
+    {
+      "section_id": "4.0_uddesa",
+      "title_pali": "ဝီထိသင်္ဂဟ ဥဒ္ဒေသဂါထာ (Introductory Overview)",
+      "type": "gatha",
+      "pali_myanmar": "စိတ္တုပ္ပါဒါနမိစ္စေဝံ၊ ကတွာ သင်္ဂဟမုတ္တရံ။\nဘူမိပုဂ္ဂလဘေဒေန၊ ပုဗ္ဗာပရနိယာမိတံ။\nပဝတ္တိသင်္ဂဟံ နာမ၊ ပဋိသန္ဓိပဝတ္တိယံ။\nပဝက္ခာမိ သမာသေန၊ ယထာသမ္ဘဝတော ကထံ။",
+      "pali_roman": "Cittuppādānam iccevaṃ, katvā saṅgaham uttaraṃ;\nBhūmipuggalabhedena, pubbāparaniyāmitaṃ.\nPavattisaṅgahaṃ nāma, paṭisandhipavattiyaṃ;\nPavakkhāmi samāsena, yathāsambhavato kathaṃ."
+    },
+    {
+      "section_id": "4.1_chachakka",
+      "title_pali": "ဆဆက္က ဥဒ္ဒေသ (၆ ပါး အစု ၆ စု)",
+      "type": "cunniya",
+      "pali_myanmar": "တတ္ထ ဝီထိသင်္ဂဟေ တာဝ ဆ ဝတ္ထူနိ၊ ဆ ဒွါရာနိ၊ ဆ အာလမ္ဗဏာနိ၊ ဆ ဝိညာဏာနိ၊ ဆ ဝီထိယော၊ ဆဒွိဓာ ဝိသယပ္ပဝတ္တိ စေတိ ဝီထိသင်္ဂဟေ ဆ ဆက္ကာနိ ဝေဒိတဗ္ဗာနိ။\n\nဝိသယပ္ပဝတ္တိ ပန တိဝိဓာ ဝေဒိတဗ္ဗာ — ပဉ္စဒွါရေ အတိမဟန္တံ၊ မဟန္တံ၊ ပရိတ္တံ၊ အတိပရိတ္တဉ္စေတိ။ မနောဒွါရေ ပန ဝိဘူတံ၊ အဝိဘူတဉ္စေတိ။",
+      "pali_roman": "Tattha vīthisaṅgahe tāva cha vatthūni, cha dvārāni, cha ālambaṇāni, cha viññāṇāni, cha vīthiyo, chadhā visayappavatti ceti vīthisaṅgahe cha chakkāni veditabbāni.\n\nVisayappavatti pana tividhā veditabbā — pañcadvāre atimahantaṃ, mahantaṃ, parittaṃ, atiparittañ ceti. Manodvāre pana vibhūtaṃ, avibhūtañ ceti."
+    },
+    {
+      "section_id": "4.2_pancadvaravithi",
+      "title_pali": "ပဉ္စဒွါရဝီထိ အပြား (အာရုံ ၄ မျိုး ဝီထိဖြစ်စဉ်)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "ကထံ။ ဥပ္ပါဒဋ္ဌိတိဘင်္ဂဝသေန ခဏတ္တယံ ဧကစိတ္တက္ခဏံ နာမ။ တာနိ ပန သတ္တရသ စိတ္တက္ခဏာနိ ရူပဓမ္မာနမာယု။ ဧကစိတ္တက္ခဏာတီတာနိ ဝါ ဗဟုစိတ္တက္ခဏာတီတာနိ ဝါ ဌိတိပ္ပတ္တာနေဝ ပဉ္စာလမ္ဗဏာနိ ပဉ္စဒွါရေ အာပါထမာဂစ္ဆန္တိ။ တသ္မာ ယဒိ ဧကစိတ္တက္ခဏာတီတကံ ရူပါရမ္မဏံ စက္ခုဿ အာပါထမာဂစ္ဆတိ၊ တတော ဒွိက္ခတ္တုံ ဘဝင်္ဂေ စလိတေ ဘဝင်္ဂသောတံ ဝေါစ္ဆိန္ဒိတွာ တမေဝ ရူပါရမ္မဏံ အာဝဇ္ဇန္တံ ပဉ္စဒွါရာဝဇ္ဇနစိတ္တံ ဥပ္ပဇ္ဇိတွာ နိရုဇ္ဈတိ။ တတော တဿာနန္တရံ တမေဝ ရူပံ ပဿန္တံ စက္ခုဝိညာဏံ၊ သမ္ပဋိစ္ဆန္တံ သမ္ပဋိစ္ဆနစိတ္တံ၊ သန္တီရယမာနံ သန္တီရဏစိတ္တံ၊ ဝဝတ္ထပေန္တံ ဝေါဋ္ဌဗ္ဗနစိတ္တဉ္စေတိ ယထာက္ကမံ ဥပ္ပဇ္ဇိတွာ နိရုဇ္ဈန္တိ။ တတော ပရံ ဧကူနတိံသ ကာမာဝစရဇဝနေသု ယံ ကိဉ္စိ လဒ္ဓပစ္စယံ ယေဘုယျေန သတ္တက္ခတ္တုံ ဇဝတိ။ ဇဝနာနုဗန္ဓာနိ စ ဒွေ တဒါရမ္မဏပါကာနိ ယထာရဟံ ပဝတ္တန္တိ။ တတော ပရံ ဘဝင်္ဂပါတော။\n\nဧတ္တာဝတာ စုဒ္ဒသ ဝီထိစိတ္တုပ္ပါဒါ၊ ဒွေ ဘဝင်္ဂစလနာနိ၊ ပုဗ္ဗေဝါတီတကမေကစိတ္တက္ခဏန္တိ ကတွာ သတ္တရသ စိတ္တက္ခဏာနိ ပရိပူရေန္တိ။ တတော ပရံ နိရုဇ္ဈတိ။ အာလမ္ဗဏမေတံ အတိမဟန္တံ နာမ ဂေါစရံ။\n\nယာဝ တဒါရမ္မဏုပ္ပါဒါ ပန အပ္ပဟောန္တံ အတီတကံ အာပါထမာဂတံ ဂေါစရံ မဟန္တံ နာမ။ တတ္ထ ဇဝနာဝသာနေ ဘဝင်္ဂပါတောဝ ဟောတိ၊ နတ္ထိ တဒါရမ္မဏုပ္ပါဒေါ။\n\nယာဝ ဇဝနုပ္ပါဒါပိ အပ္ပဟောန္တံ အတီတကံ အာပါထမာဂတံ ဂေါစရံ ပရိတ္တံ နာမ။ တတ္ထ ဇဝနမ္ပိ အနုပ္ပဇ္ဇိတွာ ဒွတ္တိက္ခတ္တုံ ဝေါဋ္ဌဗ္ဗနမေဝ ပဝတ္တတိ။ တတော ပရံ ဘဝင်္ဂပါတောဝ ဟောတိ။\n\nယာဝ ဝေါဋ္ဌဗ္ဗနုပ္ပါဒါ စ ပန အပ္ပဟောန္တံ အတီတကံ အာပါထမာဂတံ နိရောဓာသန္နံ ဂေါစရံ အတိပရိတ္တံ နာမ။ တတ္ထ ဘဝင်္ဂစလနမေဝ ဟောတိ၊ နတ္ထိ ဝီထိစိတ္တုပ္ပါဒေါ။\n\nဣစ္စေဝံ စက္ခုဒွါရေ၊ တထာ သောတဒွါရာဒီသု စေတိ သဗ္ဗထာပိ ပဉ္စဒွါရေ တဒါရမ္မဏ-ဇဝန-ဝေါဋ္ဌဗ္ဗန-မောဃဝါရဝသေန စတုဒ္ဓါ ဝိသယပ္ပဝတ္တိ ဝေဒိတဗ္ဗာ။\n\nဝီထိစိတ္တာနိ သတ္တေဝ၊ စိတ္တုပ္ပါဒါ စတုဒ္ဒသ။\nစတုပညာသ ဝိတ္ထာရာ၊ ပဉ္စဒွါရေ ယထာရဟံ။",
+      "pali_roman": "Kathaṃ. Uppādaṭṭhitibhaṅgavasena khaṇattayaṃ ekacittakkhaṇaṃ nāma. Tāni pana sattarasa cittakkhaṇāni rūpadhammānam āyu. Ekacittakkhaṇātītāni vā bahucittakkhaṇātītāni vā ṭhitippattān'eva pañcālambaṇāni pañcadvāre āpātham āgacchanti. Tasmā yadi ekacittakkhaṇātītakaṃ rūpārammaṇaṃ cakkhussa āpātham āgacchati, tato dvikkhattuṃ bhavaṅge calite bhavaṅgasotaṃ vocchinditvā tam eva rūpārammaṇaṃ āvajjantaṃ pañcadvārāvajjanacittaṃ uppajjitvā nirujjhati. Tato tassānantaraṃ tam eva rūpaṃ passantaṃ cakkhuviññāṇaṃ, sampaṭicchantaṃ sampaṭicchanacittaṃ, santīrayamānaṃ santīraṇacittaṃ, vavatthapentaṃ voṭṭhabbanacittañ ceti yathākkamaṃ uppajjitvā nirujjhanti. Tato paraṃ ekūnatiṃsa kāmāvacarajavanesu yaṃ kiñci laddhapaccayaṃ yebhuyyena sattakkhattuṃ javati. Javanānubandhāni ca dve tadārammaṇapākāni yathārahaṃ pavattanti. Tato paraṃ bhavaṅgapāto.\n\nEttāvatā cuddasa vīthicittuppādā, dve bhavaṅgacalanāni, pubbevātītakam ekacittakkhaṇan ti katvā sattarasa cittakkhaṇāni paripūrenti. Tato paraṃ nirujjhati. Ālambaṇam etaṃ atimahantaṃ nāma gocaraṃ.\n\nYāva tadārammaṇuppādā pana appahontaṃ atītakaṃ āpātham āgataṃ gocaraṃ mahantaṃ nāma. Tattha javanāvasāne bhavaṅgapāto'va hoti, natthi tadārammaṇuppādo.\n\nYāva javanuppādā'pi appahontaṃ atītakaṃ āpātham āgataṃ gocaraṃ parittaṃ nāma. Tattha javanam pi anuppajjitvā dvattikkhattuṃ voṭṭhabbanam eva pavattati. Tato paraṃ bhavaṅgapāto'va hoti.\n\nYāva voṭṭhabbanuppādā ca pana appahontaṃ atītakaṃ āpātham āgataṃ nirodhāsannaṃ gocaraṃ atiparittaṃ nāma. Tattha bhavaṅgacalanam eva hoti, natthi vīthicittuppādo.\n\nIccevaṃ cakkhudvāre, tathā sotadvārādīsu ceti sabbathā'pi pañcadvāre tadārammaṇa-javana-voṭṭhabbana-moghavāravasena catuddhā visayappavatti veditabbā.\n\nVīthicittāni satt'eva, cittuppādā cuddasa;\nCatupaññāsa vitthārā, pañcadvāre yathārahaṃ."
+    },
+    {
+      "section_id": "4.3_parittamanodvaravithi",
+      "title_pali": "ကာမာဝစရ မနောဒွါရဝီထိ (ဝိဘူတာရုံ၊ အဝိဘူတာရုံ)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "မနောဒွါရေ ပန ယဒိ ဝိဘူတမာလမ္ဗဏံ အာပါထမာဂစ္ဆတိ၊ တတော ပရံ ဘဝင်္ဂစလနမနောဒွါရာဝဇ္ဇနဇဝနာဝသာနေ တဒါရမ္မဏပါကာနိ ပဝတ္တန္တိ။ တတော ပရံ ဘဝင်္ဂပါတော။\n\nအဝိဘူတေ ပနာလမ္ဗဏေ ဇဝနာဝသာနေ ဘဝင်္ဂပါတောဝ ဟောတိ၊ နတ္ထိ တဒါရမ္မဏုပ္ပါဒေါတိ။\n\nဝီထိစိတ္တာနိ တီဏေဝ၊ စိတ္တုပ္ပါဒါ ဒသေရိတာ။\nဝိတ္ထာရေန ပနေတ္ထေက-စတ္တာလီသ ဝိဘာဝယေ။",
+      "pali_roman": "Manodvāre pana yadi vibhūtam ālambaṇaṃ āpātham āgacchati, tato paraṃ bhavaṅgacalanamanodvārāvajjanajavanāvasāne tadārammaṇapākāni pavattanti. Tato paraṃ bhavaṅgapāto.\n\nAvibhūte panālambaṇe javanāvasāne bhavaṅgapāto'va hoti, natthi tadārammaṇuppādo'ti.\n\nVīthicittāni tīṇ'eva, cittuppādā das'eritā;\nVitthārena pan'etth'eka-cattālīsa vibhāvaye."
+    },
+    {
+      "section_id": "4.4_appanamanodvaravithi",
+      "title_pali": "အပ္ပနာဇော မနောဒွါရဝီထိ (ဈာန်၊ မဂ်၊ ဖိုလ်၊ အဘိညာဉ်)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "အပ္ပနာဝီထိယံ ပန ဝိဘူတာဝိဘူတဘေဒေါ နတ္ထိ။ တထာ တဒါရမ္မဏုပ္ပါဒေါ စ။ တတ္ထ ဟိ ဉာဏသမ္ပယုတ္တကာမာဝစရဇဝနာနံ အဋ္ဌန္နမညတရသ္မိံ ပရိကမ္မောပစာရာနုလောမဂေါတြဘုနာမေန စတုက္ခတ္တုံ တိက္ခတ္တုံ ဝါ ယထာက္ကမံ ဥပ္ပဇ္ဇိတွာ နိရုဒ္ဓေ တဿာနန္တရမေဝ ယထာရဟံ စတုတ္ထံ ပဉ္စမံ ဝါ ဆဗ္ဗီသတိ မဟဂ္ဂတလောကုတ္တရဇဝနေသု ယံ ကိဉ္စိ ဇဝနံ အပ္ပနာဝီထိမောတရတိ။ တတော ပရံ အပ္ပနာဝသာနေ ဘဝင်္ဂပါတောဝ ဟောတိ။\n\nတတ္ထ သောမနဿသဟဂတဇဝနာနန္တရံ အပ္ပနာပိ သောမနဿသဟဂတာဝ ပါဋိကင်္ခိတဗ္ဗာ။ ဥပေက္ခာသဟဂတဇဝနာနန္တရံ ဥပေက္ခာသဟဂတာဝ။ တတ္ထာပိ ကုသလဇဝနာနန္တရံ ကုသလဇဝနဉ္စေဝ ဟေဋ္ဌိမဉ္စ ဖလတ္တယမပ္ပေတိ။ ကိရိယဇဝနာနန္တရံ ကိရိယဇဝနံ အရဟတ္တဖလဉ္စာတိ။\n\nဒွတ္တိံသ သုခပုညမှာ၊ ဒွါဒသောပေက္ခကာ ပရံ။\nသုခိတကိရိယတော အဋ္ဌ၊ ဆ သမ္ဘောန္တိ ဥပေက္ခကာ။\nပုထုဇ္ဇနာန သေက္ခာနံ၊ ကာမပုညတိဟေတုတော။\nတိဟေတုကာမကိရိယတော၊ ဝီတရာဂါနမပ္ပနာ။",
+      "pali_roman": "Appanāvīthiyaṃ pana vibhūtāvibhūtabhedo natthi. Tathā tadārammaṇuppādo ca. Tattha hi ñāṇasampayuttakāmāvacarajavanānaṃ aṭṭhannam aññatarasmiṃ parikammopacārānulomagotrabhunāmena catukkhattuṃ tikkhattuṃ vā yathākkamaṃ uppajjitvā niruddhe tassānantaram eva yathārahaṃ catutthaṃ pañcamaṃ vā chabbīsati mahaggatalokuttarajavanesu yaṃ kiñci javanaṃ appanāvīthim otarati. Tato paraṃ appanāvasāne bhavaṅgapāto'va hoti.\n\nTattha somanassasahagatajavanānantaraṃ appanā'pi somanassasahagatā'va pāṭikaṅkhitabbā. Upekkhāsahagatajavanānantaraṃ upekkhāsahagatā'va. Tatthā'pi kusalajavanānantaraṃ kusalajavanañ c'eva heṭṭhimañ ca phalattayam appeti. Kiriyajavanānantaraṃ kiriyajavanaṃ arahattaphalañ cā'ti.\n\nDvattiṃsa sukhapuññamhā, dvādasopekkhakā paraṃ;\nSukhitakiriyato aṭṭha, cha sambhonti upekkhakā.\nPuthujjanāna sekkhānaṃ, kāmapuññatihetuto;\nTihetukāmakiriyato, vītarāgānam appanā."
+    },
+    {
+      "section_id": "4.5_tadaarammananiyama",
+      "title_pali": "တဒါရမ္မဏ နိယမ (တဒါရုံကျခြင်း အမြဲစည်းကမ်း)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "တတ္ထ သဗ္ဗထာပိ အနိဋ္ဌေ အာရမ္မဏေ အကုသလဝိပါကာနေဝ ပဉ္စဝိညာဏသမ္ပဋိစ္ဆနသန္တီရဏတဒါရမ္မဏာနိ၊ ဣဋ္ဌေ ကုသလဝိပါကာနိ၊ အတိဣဋ္ဌေ ပန သောမနဿသဟဂတာနေဝ သန္တီရဏတဒါရမ္မဏာနိ။\n\nတတ္ထာပိ သောမနဿသဟဂတကိရိယဇဝနာဝသာနေ သောမနဿသဟဂတာနေဝ တဒါရမ္မဏာနိ ဘဝန္တိ။ ဥပေက္ခာသဟဂတကိရိယဇဝနာဝသာနေ ဥပေက္ခာသဟဂတာနေဝ ဟောန္တိ။ ဒေါမနဿသဟဂတဇဝနာဝသာနေ စ ပန တဒါရမ္မဏာနိ စေဝ ဘဝင်္ဂါနိ စ ဥပေက္ခာသဟဂတာနေဝ ဘဝန္တိ။ တသ္မာ ယဒိ သောမနဿပဋိသန္ဓိကဿ ဒေါမနဿသဟဂတဇဝနာဝသာနေ တဒါရမ္မဏသမ္ဘဝေါ နတ္ထိ၊ တဒါ ယံ ကိဉ္စိ ပရိစိတပုဗ္ဗံ ပရိတ္တာရမ္မဏမာရဗ္ဘ ဥပေက္ခာသဟဂတသန္တီရဏမုပ္ပဇ္ဇတိ။ တဿာနန္တရံ ဘဝင်္ဂပါတောဝ ဟောတီတိပိ ဝဒန္တိ အာစရိယာ။ တထာ ကာမာဝစရဇဝနာဝသာနေ ကာမာဝစရသတ္တာနံ ကာမာဝစရဓမ္မေသွေဝ အာရမ္မဏဘူတေသု တဒါရမ္မဏံ ဣစ္ဆန္တီတိ။\n\nကာမေ ဇဝနသတ္တာလမ္ဗဏာနံ နိယမေ သတိ။\nဝိဘူတေ'တိမဟန္တေ စ၊ တဒါရမ္မဏမီရိတံ။",
+      "pali_roman": "Tattha sabbathā'pi aniṭṭhe ārammaṇe akusalavipākān'eva pañcaviññāṇasampaṭicchanasantīraṇatadārammaṇāni, iṭṭhe kusalavipākāni, atiiṭṭhe pana somanassasahagatān'eva santīraṇatadārammaṇāni.\n\nTatthā'pi somanassasahagatakiriyajavanāvasāne somanassasahagatān'eva tadārammaṇāni bhavanti. Upekkhāsahagatakiriyajavanāvasāne upekkhāsahagatān'eva honti. Domanassasahagatajavanāvasāne ca pana tadārammaṇāni c'eva bhavaṅgāni ca upekkhāsahagatān'eva bhavanti. Tasmā yadi somanassapaṭisandhikassa domanassasahagatajavanāvasāne tadārammaṇasambhavo natthi, tadā yaṃ kiñci paricitapubbaṃ parittārammaṇam ārabbha upekkhāsahagatasantīraṇam uppajjati. Tassānantaraṃ bhavaṅgapāto'va hotī'ti'pi vadanti ācariyā. Tathā kāmāvacarajavanāvasāne kāmāvacarasattānaṃ kāmāvacaradhammesv'eva ārammaṇabhūtesu tadārammaṇaṃ icchantī'ti.\n\nKāme javanasattālambaṇānaṃ niyame sati;\nVibhūte'timahante ca, tadārammaṇam īritaṃ."
+    },
+    {
+      "section_id": "4.6_javananiyama",
+      "title_pali": "ဇဝန နိယမ (ဇောစောခြင်း အမြဲစည်းကမ်း)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "ဇဝနေသု စ ပရိတ္တဇဝနဝီထိယံ ကာမာဝစရဇဝနာနိ သတ္တက္ခတ္တုံ ဆက္ခတ္တုံ ဝါ ဇဝန္တိ။ မန္ဒပ္ပဝတ္တိယံ ပန မရဏကာလာဒီသု ပဉ္စက္ခတ္တုမေဝ။ ဘဂဝတော ပန ယမကပါဋိဟာရိယကာလာဒီသု လဟုကပ္ပဝတ္တိယံ စတ္တာရိ ပဉ္စ ဝါ ပစ္စဝေက္ခဏစိတ္တာနိ ဘဝန္တီတိပိ ဝဒန္တိ။\n\nအာဒိကမ္မိကဿ ပန ဈာနာဘိညာဝသေန မဟဂ္ဂတဇဝနံ ဧကဝါရမေဝ ဇဝတိ။ တတော ပရံ ဘဝင်္ဂပါတော။ သမာပတ္တိဝီထိယံ ပန အသင်္ချေယျမ္ပိ ဇဝတိ။\n\nမဂ္ဂဝီထိယံ မဂ္ဂစိတ္တံ ဧကဝါရမေဝ ဇဝတိ။ တတော ပရံ တဒနုဝတ္တကာနိ ဒွေ တီဏိ ဖလစိတ္တာနိ ယထာရဟံ ဥပ္ပဇ္ဇန္တိ။ တတော ပရံ ဘဝင်္ဂပါတော။\n\nဖလသမာပတ္တိသမယေ ပန ယထာရဟံ အသင်္ချေယျမ္ပိ ဖလစိတ္တံ ဇဝတိ။ နိရောဓသမာပတ္တိသမယေ ဒွိက္ခတ္တုံ နေဝသညာနာသညာယတနဇဝနံ ဇဝတိ။ တတော ပရံ နိရောဓံ ဖုသတိ။ ဝုဋ္ဌာနကာလေ စ အနာဂါမိဖလံ ဝါ အရဟတ္တဖလံ ဝါ ယထာရဟမေကဝါရံ ဥပ္ပဇ္ဇိတွာ နိရုဒ္ဓေ ဘဝင်္ဂပါတောဝ ဟောတီတိ။\n\nသတ္တက္ခတ္တုံ ပရိတ္တာနိ၊ မဂ္ဂါဘိညာ သကိံ မတာ။\nအဝသေသာနိ လဗ္ဘန္တိ၊ ဇဝနာနိ ဗဟူနိပိ။",
+      "pali_roman": "Javanesu ca parittajavanavīthiyaṃ kāmāvacarajavanāni sattakkhattuṃ chakkhattuṃ vā javanti. Mandappavattiyaṃ pana maraṇakālādīsu pañcakkhattum eva. Bhagavato pana yamakapāṭihāriyakālādīsu lahukappavattiyaṃ cattāri pañca vā paccavekkhaṇacittāni bhavantī'ti'pi vadanti.\n\nĀdikammikassa pana jhānābhiññāvasena mahaggatajavanaṃ ekavāram eva javati. Tato paraṃ bhavaṅgapāto. Samāpattivīthiyaṃ pana asaṅkhyeyyam pi javati.\n\nMaggavīthiyaṃ maggacittaṃ ekavāram eva javati. Tato paraṃ tadanuvattakāni dve tīṇi phalacittāni yathārahaṃ uppajjanti. Tato paraṃ bhavaṅgapāto.\n\nPhalasamāpattisamaye pana yathārahaṃ asaṅkhyeyyam pi phalacittaṃ javati. Nirodhasamāpattisamaye dvikkhattuṃ nevasaññānāsaññāyatanajavanaṃ javati. Tato paraṃ nirodhaṃ phusati. Vuṭṭhānakāle ca anāgāmiphalaṃ vā arahattaphalaṃ vā yathāraham ekavāraṃ uppajjitvā niruddhe bhavaṅgapāto'va hotī'ti.\n\nSattakkhattuṃ parittāni, maggābhiññā sakiṃ matā;\nAvasesāni labbhanti, javanāni bahūni'pi."
+    },
+    {
+      "section_id": "4.7_puggalabheda",
+      "title_pali": "ပုဂ္ဂလဘေဒ (ပုဂ္ဂိုလ် ၁၂ ယောက်အလိုက် စိတ်ဖြစ်ပုံ)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "ဒုဂ္ဂတျဟေတုကာနံ ပန ဧက္ခေတ္တ ကိရိယဇဝနာနိ စေဝ အပ္ပနာဇဝနာနိ စ န လဗ္ဘန္တိ။ တထာ ဉာဏသမ္ပယုတ္တဝိပါကာနိ စ။ သုဂတျဟေတုကာနံ ပန ဉာဏသမ္ပယုတ္တကုသလာနိ စ ဒုလ္လဘာနိ။ ဒွိဟေတုကာနမ္ပိ အဟေတုကကိရိယဇဝနာနိ လဗ္ဘန္တိ။\n\nတိဟေတုကေသု စ ပန ခီဏာသဝါနံ ကုသလာကုသလဇဝနာနိ န လဗ္ဘန္တိ။ တထာ သေက္ခပုထုဇ္ဇနာနံ ကိရိယဇဝနာနိ။ ဒိဋ္ဌိဂတသမ္ပယုတ္တဝိစိကိစ္ဆာဇဝနာနိ စ သေက္ခာနံ န လဗ္ဘန္တိ။ အနာဂါမီနံ ပန ပဋိဃဇဝနာနိ စ။ လောကုတ္တရဇဝနာနိ စ ယထာရဟံ အရိယာနမေဝ သမ္ဘဝန္တီတိ။\n\nအသေက္ခာနံ စတုစတ္တာလီသ၊ သေက္ခာနမုဒ္ဒိသေ။\nဆပညာသာဝသေသာနံ၊ စတုပညာသ သမ္ဘဝါ။",
+      "pali_roman": "Duggatyahetukānaṃ pana ettha kiriyajavanāni c'eva appanājavanāni ca na labbhanti. Tathā ñāṇasampayuttavipākāni ca. Sugatyahetukānaṃ pana ñāṇasampayuttakusalāni ca dullabhāni. Dvihetukānam pi ahetukakiriyajavanāni labbhanti.\n\nTihetukesu ca pana khīṇāsavānaṃ kusalākusalajavanāni na labbhanti. Tathā sekkhaputhujjanānaṃ kiriyajavanāni. Diṭṭhigatasampayuttavicikicchājavanāni ca sekkhānaṃ na labbhanti. Anāgāmīnaṃ pana paṭighajavanāni ca. Lokuttarajavanāni ca yathārahaṃ ariyānam eva sambhavantī'ti.\n\nAsekkhānaṃ catucattālīsa, sekkhānam uddise;\nChapaññāsāvasesānaṃ, catupaññāsa sambhavā."
+    },
+    {
+      "section_id": "4.8_bhumibheda",
+      "title_pali": "ဘူမိဘေဒ (ဘုံအလိုက် စိတ်ဖြစ်ပုံနှင့် နိဂုံး)",
+      "type": "cunniya_and_gatha",
+      "pali_myanmar": "ဘူမီသု စ ပန ကာမဘူမိယံ သဗ္ဗာနိပိ ဝီထိစိတ္တာနိ ယထာရဟမုပလဗ္ဘန္တိ။\n\nရူပဘူမိယံ ပန ဒေါမနဿဇဝနတဒါရမ္မဏဝဇ္ဇိတာနိ။\n\nအရူပဘူမိယံ ပန ပဌမမဂ္ဂရူပါဝစရဟသိတုပ္ပါဒဟေဋ္ဌိမာရုပ္ပဝဇ္ဇိတာနိ စ လဗ္ဘန္တိ။\n\nသဗ္ဗတ္ထာပိ စ တံ တံ ပသာဒရဟိတာနံ တံ တံ ဒွါရိကဝီထိစိတ္တာနိ န လဗ္ဘန္တေဝ။ အသညသတ္တာနံ ပန သဗ္ဗထာပိ စိတ္တပ္ပဝတ္တိ နတ္ထေဝါတိ။\n\nအသီတိ ဝီထိစိတ္တာနိ၊ ကာမေ ရူပေ ယထာရဟံ။\nစတုသဋ္ဌိ တထာရူပေ၊ ဒွေစတ္တာလီသ လဗ္ဘရေ။\nဣစ္စေဝံ ဆဒွါရိကစိတ္တပ္ပဝတ္တိ ယထာသမ္ဘဝံ ဘဝင်္ဂန္တရိတာ ယာဝတာယုကမဗ္ဗောစ္ဆိန္နာ ပဝတ္တတိ။\n\nဣတိ အဘိဓမ္မတ္ထသင်္ဂဟေ ဝီထိသင်္ဂဟဝိဘာဂေါ နာမ စတုတ္ထော ပရိစ္ဆေဒေါ။",
+      "pali_roman": "Bhūmīsu ca pana kāmabhūmiyaṃ sabbāni'pi vīthicittāni yathāraham upalabbhanti.\n\nRūpabhūmiyaṃ pana domanassajavanatadārammaṇavajjitāni.\n\nArūpabhūmiyaṃ pana paṭhamamaggarūpāvacarahasituppādaheṭṭhimāruppavajjitāni ca labbhanti.\n\nSabbatthā'pi ca taṃ taṃ pasādarahitānaṃ taṃ taṃ dvārikavīthicittāni na labbhant'eva. Asaññasattānaṃ pana sabbathā'pi cittappavatti natth'evā'ti.\n\nAsīti vīthicittāni, kāme rūpe yathārahaṃ;\nCatusaṭṭhi tathā'ruppe, dvecattālīsa labbhare.\nIccevaṃ chadvārikacittappavatti yathāsambhavaṃ bhavaṅgantaritā yāvatāyukam abbocchinnā pavattati.\n\nIti Abhidhammatthasaṅgahe Vīthisaṅgahavibhāgo nāma catuttho paricchedo."
+    }
+  ],
+  "structured_vithi_categories": {
+    "1_cha_chakka": {
+      "pali_name": "Cha Chakkāni (6 Groups of 6)",
+      "myanmar_name": "ဆဆက္က (၆ ပါးစု ၆ စု)",
+      "groups": [
+        {
+          "id": 1,
+          "pali_roman": "Cha vatthūni",
+          "pali_myanmar": "ဆ ဝတ္ထူနိ",
+          "myanmar_name": "ဝတ္ထု ၆ ပါး"
+        },
+        {
+          "id": 2,
+          "pali_roman": "Cha dvārāni",
+          "pali_myanmar": "ဆ ဒွါရာနိ",
+          "myanmar_name": "ဒွါရ ၆ ပါး"
+        },
+        {
+          "id": 3,
+          "pali_roman": "Cha ālambaṇāni",
+          "pali_myanmar": "ဆ အာလမ္ဗဏာနိ",
+          "myanmar_name": "အာရုံ ၆ ပါး"
+        },
+        {
+          "id": 4,
+          "pali_roman": "Cha viññāṇāni",
+          "pali_myanmar": "ဆ ဝိညာဏာနိ",
+          "myanmar_name": "ဝိညာဏ် ၆ ပါး"
+        },
+        {
+          "id": 5,
+          "pali_roman": "Cha vīthiyo",
+          "pali_myanmar": "ဆ ဝီထိယော",
+          "myanmar_name": "ဝီထိ ၆ ပါး"
+        },
+        {
+          "id": 6,
+          "pali_roman": "Chadhā visayappavatti",
+          "pali_myanmar": "ဆဒွိဓာ ဝိသယပ္ပဝတ္တိ",
+          "myanmar_name": "ဝိသယပ္ပဝတ္တိ ၆ ပါး"
+        }
+      ]
+    },
+    "2_visayappavatti_6": {
+      "pali_name": "Visayappavatti (6)",
+      "myanmar_name": "အာရုံထင်ခြင်း (ဝိသယပ္ပဝတ္တိ) ၆ ပါး",
+      "pancadvara_4": [
+        {
+          "id": 1,
+          "pali_roman": "Atimahantaṃ",
+          "pali_myanmar": "အတိမဟန္တံ",
+          "vara_name": "တဒါရမ္မဏဝါရ"
+        },
+        {
+          "id": 2,
+          "pali_roman": "Mahantaṃ",
+          "pali_myanmar": "မဟန္တံ",
+          "vara_name": "ဇဝနဝါရ"
+        },
+        {
+          "id": 3,
+          "pali_roman": "Parittaṃ",
+          "pali_myanmar": "ပရိတ္တံ",
+          "vara_name": "ဝေါဋ္ဌဗ္ဗနဝါရ"
+        },
+        {
+          "id": 4,
+          "pali_roman": "Atiparittaṃ",
+          "pali_myanmar": "အတိပရိတ္တံ",
+          "vara_name": "မောဃဝါရ"
+        }
+      ],
+      "manodvara_2": [
+        {
+          "id": 5,
+          "pali_roman": "Vibhūtaṃ",
+          "pali_myanmar": "ဝိဘူတံ",
+          "myanmar_name": "ထင်ရှားသောအာရုံ"
+        },
+        {
+          "id": 6,
+          "pali_roman": "Avibhūtaṃ",
+          "pali_myanmar": "အဝိဘူတံ",
+          "myanmar_name": "မထင်ရှားသောအာရုံ"
+        }
+      ]
+    },
+    "3_vithi_citta_counts": {
+      "pancadvara": {
+        "vithi_cittas": 7,
+        "cittuppadas": 14,
+        "vitthara_cittas": 54
+      },
+      "paritta_manodvara": {
+        "vithi_cittas": 3,
+        "cittuppadas": 10,
+        "vitthara_cittas": 41
+      },
+      "appana_manodvara": {
+        "from_somanassa_kusala": 32,
+        "from_upekkha_kusala": 12,
+        "from_somanassa_kiriya": 8,
+        "from_upekkha_kiriya": 6
+      }
+    },
+    "4_puggala_vithi_citta_counts": [
+      {
+        "pali_roman": "Asekkhā (Arahats)",
+        "pali_myanmar": "အသေက္ခာနံ (ရဟန္တာပုဂ္ဂိုလ်)",
+        "citta_count": 44
+      },
+      {
+        "pali_roman": "Sekkhā (3 Lower Ariyas)",
+        "pali_myanmar": "သေက္ခာနံ (အောက်ဖလဋ္ဌာန် ၃ ယောက်)",
+        "citta_count": 56
+      },
+      {
+        "pali_roman": "Avasesā (Puthujjanas)",
+        "pali_myanmar": "အဝသေသာနံ (ပုထုဇဉ်ပုဂ္ဂိုလ်)",
+        "citta_count": 54
+      }
+    ],
+    "5_bhumi_vithi_citta_counts": [
+      {
+        "pali_roman": "Kāmabhūmi",
+        "pali_myanmar": "ကာမဘူမိ",
+        "citta_count": 80
+      },
+      {
+        "pali_roman": "Rūpabhūmi",
+        "pali_myanmar": "ရူပဘူမိ",
+        "citta_count": 64
+      },
+      {
+        "pali_roman": "Arūpabhūmi",
+        "pali_myanmar": "အရူပဘူမိ",
+        "citta_count": 42
+      }
+    ]
+  }
+}

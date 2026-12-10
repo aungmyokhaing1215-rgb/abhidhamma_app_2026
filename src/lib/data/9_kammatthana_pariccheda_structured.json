@@ -1,0 +1,697 @@
+{
+  "metadata": {
+    "treatise_pali_roman": "Abhidhammattha-saṅgaha",
+    "treatise_pali_myanmar": "အဘိဓမ္မတ္ထသင်္ဂဟ",
+    "chapter_number": 9,
+    "chapter_title_pali_roman": "Navamo Paricchedo — Kammaṭṭhānasaṅgahavibhāgo",
+    "chapter_title_pali_myanmar": "နဝမော ပရိစ္ဆေဒေါ — ကမ္မဋ္ဌာနသင်္ဂဟဝိဘာဂေါ",
+    "chapter_title_myanmar": "နဝမပိုင်း — ကမ္မဋ္ဌာန်းပိုင်း (သမထကမ္မဋ္ဌာန်း ၄၀ နှင့် ဝိပဿနာကမ္မဋ္ဌာန်း)",
+    "author": "Ācariya Anuruddha (အရှင်အနုရုဒ္ဓါထေရ်)",
+    "content_mode": "structured_outline_and_taxonomy"
+  },
+  "section_summaries": [
+    {
+      "section_id": "9.0_uddesa",
+      "title_myanmar": "ကမ္မဋ္ဌာန်းပိုင်း ဥဒ္ဒေသ (သမထ နှင့် ဝိပဿနာ ၂ မျိုး)",
+      "title_pali_roman": "Kammaṭṭhānasaṅgaha Uddesa",
+      "summary_myanmar": "ဘာဝနာလုပ်ငန်းကို သမထဘာဝနာ (Samatha) နှင့် ဝိပဿနာဘာဝနာ (Vipassanā) ဟူ၍ နှစ်မျိုးခွဲခြား ညွှန်းဆိုသော အပိုင်းဖြစ်သည်။"
+    },
+    {
+      "section_id": "9.1_samathakammatthanam",
+      "title_myanmar": "သမထကမ္မဋ္ဌာန်း (ကမ္မဋ္ဌာန်း ၄၀၊ စရိုက် ၆ ပါး၊ ဘာဝနာ ၃ ပါး၊ နိမိတ် ၃ ပါး)",
+      "title_pali_roman": "Samathakammaṭṭhānaṃ",
+      "summary_myanmar": "ကသိုဏ်း ၁၀၊ အသုဘ ၁၀၊ အနုဿတိ ၁၀၊ အပ္ပမညာ ၄၊ သညာ ၁၊ ဝဝတ္ထာန် ၁၊ အာရုပ္ပ ၄ ဟူသော သမထကမ္မဋ္ဌာန်း ၄၀ နှင့် စရိုက် ၆ ပါးအလိုက် လျော်ကန်သော ကမ္မဋ္ဌာန်းများ၊ ဘာဝနာ ၃ ပါး၊ နိမိတ် ၃ ပါး နှင့် အဘိညာဉ် ၅ ပါးတို့ကို ဖွဲ့စည်းပြသော အပိုင်းဖြစ်သည်။"
+    },
+    {
+      "section_id": "9.2_vipassanakammatthanam",
+      "title_myanmar": "ဝိပဿနာကမ္မဋ္ဌာန်း (ဝိသုဒ္ဓိ ၇ ပါး၊ လက္ခဏာ ၃ ပါး၊ ဝိပဿနာဉာဏ် ၁၀ ပါး)",
+      "title_pali_roman": "Vipassanākammaṭṭhānaṃ",
+      "summary_myanmar": "သီလဝိသုဒ္ဓိမှ ဉာဏဒဿနဝိသုဒ္ဓိတိုင်အောင် ဝိသုဒ္ဓိ ၇ ပါး၊ လက္ခဏာရေး ၃ ပါး၊ အနုပဿနာ ၃ ပါး၊ ဝိပဿနာဉာဏ် ၁၀ ပါး နှင့် ဝိမောက္ခ ၃ ပါး၊ ဝိမောက္ခမုခ ၃ ပါးတို့ကို အစဉ်အတိုင်း ဖော်ပြသော အပိုင်းဖြစ်သည်။"
+    },
+    {
+      "section_id": "9.3_ariyapuggalabhedo",
+      "title_myanmar": "အရိယပုဂ္ဂိုလ်အပြား နှင့် နိဂုံး",
+      "title_pali_roman": "Ariyapuggalabhedo & Nigamanaṃ",
+      "summary_myanmar": "လောကုတ္တရာမဂ်ဖိုလ်ကို မျက်မှောက်ပြုပြီးသော အရိယပုဂ္ဂိုလ် ၄ ယောက် (မဂ္ဂဋ္ဌာန် ၄၊ ဖလဋ္ဌာန် ၄ ပေါင်း ၈ ယောက်) နှင့် သမာပတ်ဝင်စားပုံတို့ကို ဖော်ပြ၍ အဘိဓမ္မတ္ထသင်္ဂဟကျမ်းကြီးကို နိဂုံးချုပ်သော အပိုင်းဖြစ်သည်။"
+    }
+  ],
+  "structured_kammatthana_list": {
+    "summary_counts": {
+      "bhavana_types_count": 2,
+      "samatha_kammatthana_total": 40,
+      "cariya_count": 6,
+      "visuddhi_count": 7,
+      "vipassana_nana_count": 10,
+      "ariyapuggala_count": 8
+    },
+    "categories": [
+      {
+        "category_id": 1,
+        "pali_name": "Samathakammaṭṭhānaṃ (40)",
+        "myanmar_name": "သမထကမ္မဋ္ဌာန်း ၄၀",
+        "groups": [
+          {
+            "group_id": "1.1",
+            "pali_roman": "Dasa Kasiṇāni (10)",
+            "myanmar_name": "ကသိုဏ်း ၁၀ ပါး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Pathavīkasiṇaṃ",
+                "pali_myanmar": "ပထဝီကသိဏံ",
+                "myanmar": "ပထဝီကသိုဏ်း (မြေ)"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Āpokasiṇaṃ",
+                "pali_myanmar": "အာပေါကသိဏံ",
+                "myanmar": "အာပေါကသိုဏ်း (ရေ)"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Tejokasiṇaṃ",
+                "pali_myanmar": "တေဇောကသိဏံ",
+                "myanmar": "တေဇောကသိုဏ်း (မီး)"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Vāyokasiṇaṃ",
+                "pali_myanmar": "ဝါယောကသိဏံ",
+                "myanmar": "ဝါယောကသိုဏ်း (လေ)"
+              },
+              {
+                "id": 5,
+                "pali_roman": "Nīlakasiṇaṃ",
+                "pali_myanmar": "နီလကသိဏံ",
+                "myanmar": "နီလကသိုဏ်း (အညို)"
+              },
+              {
+                "id": 6,
+                "pali_roman": "Pītakasiṇaṃ",
+                "pali_myanmar": "ပီတကသိဏံ",
+                "myanmar": "ပီတကသိုဏ်း (အဝါ)"
+              },
+              {
+                "id": 7,
+                "pali_roman": "Lohitakasiṇaṃ",
+                "pali_myanmar": "လောဟိတကသိဏံ",
+                "myanmar": "လောဟိတကသိုဏ်း (အနီ)"
+              },
+              {
+                "id": 8,
+                "pali_roman": "Odātakasiṇaṃ",
+                "pali_myanmar": "ဩဒါတကသိဏံ",
+                "myanmar": "ဩဒါတကသိုဏ်း (အဖြူ)"
+              },
+              {
+                "id": 9,
+                "pali_roman": "Ākāsakasiṇaṃ",
+                "pali_myanmar": "အာကာသကသိဏံ",
+                "myanmar": "အာကာသကသိုဏ်း (ကောင်းကင်)"
+              },
+              {
+                "id": 10,
+                "pali_roman": "Ālokakasiṇaṃ",
+                "pali_myanmar": "အာလောကကသိဏံ",
+                "myanmar": "အာလောကကသိုဏ်း (အလင်းရောင်)"
+              }
+            ]
+          },
+          {
+            "group_id": "1.2",
+            "pali_roman": "Dasa Asubhā (10)",
+            "myanmar_name": "အသုဘ ၁၀ ပါး",
+            "items": [
+              {
+                "id": 11,
+                "pali_roman": "Uddhumātakaṃ",
+                "pali_myanmar": "ဥဒ္ဓုမာတကံ",
+                "myanmar": "ဥဒ္ဓုမာတက (ဖူးရောင်ပုပ်ပွနေသော အလောင်း)"
+              },
+              {
+                "id": 12,
+                "pali_roman": "Vinīlakaṃ",
+                "pali_myanmar": "ဝိနီလကံ",
+                "myanmar": "ဝိနီလက (ညိုမည်းနေသော အလောင်း)"
+              },
+              {
+                "id": 13,
+                "pali_roman": "Vipubbakaṃ",
+                "pali_myanmar": "ဝိပုဗ္ဗကံ",
+                "myanmar": "ဝိပုဗ္ဗက (ပြည်ယိုစီးနေသော အလောင်း)"
+              },
+              {
+                "id": 14,
+                "pali_roman": "Vicchiddakaṃ",
+                "pali_myanmar": "ဝိစ္ဆိဒ္ဒကံ",
+                "myanmar": "ဝိစ္ဆိဒ္ဒက (နှစ်ပိုင်းပြတ်နေသော အလောင်း)"
+              },
+              {
+                "id": 15,
+                "pali_roman": "Vikkhāyitakaṃ",
+                "pali_myanmar": "ဝိက္ခာယိတကံ",
+                "myanmar": "ဝိက္ခာယိတက (ခွေးစသည် ကိုက်ခဲစားသောက်ထားသော အလောင်း)"
+              },
+              {
+                "id": 16,
+                "pali_roman": "Vikkhittakaṃ",
+                "pali_myanmar": "ဝိက္ခိတ္တကံ",
+                "myanmar": "ဝိက္ခိတ္တက (ခြေလက်အစိတ်စိတ် ကြဲပြန့်နေသော အလောင်း)"
+              },
+              {
+                "id": 17,
+                "pali_roman": "Hatavikkhittakaṃ",
+                "pali_myanmar": "ဟတဝိက္ခိတ္တကံ",
+                "myanmar": "ဟတဝိက္ခိတ္တက (ဓားလှံဖြင့် ခုတ်ဖြတ်ကြဲပြန့်ထားသော အလောင်း)"
+              },
+              {
+                "id": 18,
+                "pali_roman": "Lohitakaṃ",
+                "pali_myanmar": "လောဟိတကံ",
+                "myanmar": "လောဟိတက (သွေးအလိမ်းလိမ်း စီးယိုနေသော အလောင်း)"
+              },
+              {
+                "id": 19,
+                "pali_roman": "Puḷuvakaṃ",
+                "pali_myanmar": "ပုဠုဝကံ",
+                "myanmar": "ပုဠုဝက (ပိုးလောက်ပြည့်နေသော အလောင်း)"
+              },
+              {
+                "id": 20,
+                "pali_roman": "Aṭṭhikaṃ",
+                "pali_myanmar": "အဋ္ဌိကံ",
+                "myanmar": "အဋ္ဌိက (အရိုးစု)"
+              }
+            ]
+          },
+          {
+            "group_id": "1.3",
+            "pali_roman": "Dasa Anussatiyo (10)",
+            "myanmar_name": "အနုဿတိ ၁၀ ပါး",
+            "items": [
+              {
+                "id": 21,
+                "pali_roman": "Buddhānussati",
+                "pali_myanmar": "ဗုဒ္ဓါနုဿတိ",
+                "myanmar": "ဗုဒ္ဓါနုဿတိ (ဘုရားဂုဏ်တော် အောက်မေ့ခြင်း)"
+              },
+              {
+                "id": 22,
+                "pali_roman": "Dhammānussati",
+                "pali_myanmar": "ဓမ္မာနုဿတိ",
+                "myanmar": "ဓမ္မာနုဿတိ (တရားဂုဏ်တော် အောက်မေ့ခြင်း)"
+              },
+              {
+                "id": 23,
+                "pali_roman": "Saṅghānussati",
+                "pali_myanmar": "သံဃာနုဿတိ",
+                "myanmar": "သံဃာနုဿတိ (သံဃာ့ဂုဏ်တော် အောက်မေ့ခြင်း)"
+              },
+              {
+                "id": 24,
+                "pali_roman": "Sīlānussati",
+                "pali_myanmar": "သီလာနုဿတိ",
+                "myanmar": "သီလာနုဿတိ (မိမိသီလကို အောက်မေ့ခြင်း)"
+              },
+              {
+                "id": 25,
+                "pali_roman": "Cāgānussati",
+                "pali_myanmar": "စာဂါနုဿတိ",
+                "myanmar": "စာဂါနုဿတိ (မိမိစွန့်ကြဲမှုကို အောက်မေ့ခြင်း)"
+              },
+              {
+                "id": 26,
+                "pali_roman": "Devatānussati",
+                "pali_myanmar": "ဒေဝတာနုဿတိ",
+                "myanmar": "ဒေဝတာနုဿတိ (နတ်တို့ကို သက်သေထား၍ သဒ္ဓါစသည်ကို အောက်မေ့ခြင်း)"
+              },
+              {
+                "id": 27,
+                "pali_roman": "Upasamānussati",
+                "pali_myanmar": "ဥပသမာနုဿတိ",
+                "myanmar": "ဥပသမာနုဿတိ (နိဗ္ဗာန်၏ ငြိမ်းအေးမှုဂုဏ်ကို အောက်မေ့ခြင်း)"
+              },
+              {
+                "id": 28,
+                "pali_roman": "Maraṇānussati",
+                "pali_myanmar": "မရဏာနုဿတိ",
+                "myanmar": "မရဏာနုဿတိ (သေခြင်းတရားကို အောက်မေ့ခြင်း)"
+              },
+              {
+                "id": 29,
+                "pali_roman": "Kāyagatāsati",
+                "pali_myanmar": "ကာယဂတာသတိ",
+                "myanmar": "ကာယဂတာသတိ (ဆံပင်စသော ၃၂ ကောဋ္ဌာသကို အောက်မေ့ခြင်း)"
+              },
+              {
+                "id": 30,
+                "pali_roman": "Ānāpānassati",
+                "pali_myanmar": "အာနာပါနဿတိ",
+                "myanmar": "အာနာပါနဿတိ (ထွက်သက်ဝင်သက်ကို အောက်မေ့ခြင်း)"
+              }
+            ]
+          },
+          {
+            "group_id": "1.4",
+            "pali_roman": "Catasso Appamaññāyo (4)",
+            "myanmar_name": "အပ္ပမညာ ၄ ပါး (ဗြဟ္မဝိဟာရ)",
+            "items": [
+              {
+                "id": 31,
+                "pali_roman": "Mettā",
+                "pali_myanmar": "မေတ္တာ",
+                "myanmar": "မေတ္တာ"
+              },
+              {
+                "id": 32,
+                "pali_roman": "Karuṇā",
+                "pali_myanmar": "ကရုဏာ",
+                "myanmar": "ကရုဏာ"
+              },
+              {
+                "id": 33,
+                "pali_roman": "Muditā",
+                "pali_myanmar": "မုဒိတာ",
+                "myanmar": "မုဒိတာ"
+              },
+              {
+                "id": 34,
+                "pali_roman": "Upekkhā",
+                "pali_myanmar": "ဥပေက္ခာ",
+                "myanmar": "ဥပေက္ခာ"
+              }
+            ]
+          },
+          {
+            "group_id": "1.5",
+            "pali_roman": "Ekā Saññā & Ekaṃ Vavatthānaṃ (2)",
+            "myanmar_name": "သညာ ၁ ပါး နှင့် ဝဝတ္ထာန် ၁ ပါး",
+            "items": [
+              {
+                "id": 35,
+                "pali_roman": "Āhāre paṭikūlasaññā",
+                "pali_myanmar": "အာဟာရေ ပဋိကူလသညာ",
+                "myanmar": "အာဟာရေ ပဋိကူလသညာ (အာဟာရ၌ စက်ဆုပ်ရွံရှာဖွယ်ဟု မှတ်ခြင်း)"
+              },
+              {
+                "id": 36,
+                "pali_roman": "Catudhātuvavatthānaṃ",
+                "pali_myanmar": "စတုဓာတုဝဝတ္ထာနံ",
+                "myanmar": "စတုဓာတုဝဝတ္ထာန် (ဓာတ်ကြီး ၄ ပါးကို ပိုင်းခြားမှတ်သားခြင်း)"
+              }
+            ]
+          },
+          {
+            "group_id": "1.6",
+            "pali_roman": "Cattāro Āruppā (4)",
+            "myanmar_name": "အာရုပ္ပ ၄ ပါး",
+            "items": [
+              {
+                "id": 37,
+                "pali_roman": "Ākāsānañcāyatanaṃ",
+                "pali_myanmar": "အာကာသာနဉ္စာယတနံ",
+                "myanmar": "အာကာသာနဉ္စာယတန"
+              },
+              {
+                "id": 38,
+                "pali_roman": "Viññāṇañcāyatanaṃ",
+                "pali_myanmar": "ဝိညာဏဉ္စာယတနံ",
+                "myanmar": "ဝိညာဏဉ္စာယတန"
+              },
+              {
+                "id": 39,
+                "pali_roman": "Ākiñcaññāyatanaṃ",
+                "pali_myanmar": "အာကိဉ္စညာယတနံ",
+                "myanmar": "အာကိဉ္စညာယတန"
+              },
+              {
+                "id": 40,
+                "pali_roman": "Nevasaññānāsaññāyatanaṃ",
+                "pali_myanmar": "နေဝသညာနာသညာယတနံ",
+                "myanmar": "နေဝသညာနာသညာယတန"
+              }
+            ]
+          },
+          {
+            "group_id": "1.7",
+            "pali_roman": "Chabbidhā Cariyā (6)",
+            "myanmar_name": "စရိုက် ၆ ပါး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Rāgacariyā",
+                "pali_myanmar": "ရာဂစရိယာ",
+                "myanmar": "ရာဂစရိုက်"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Dosacariyā",
+                "pali_myanmar": "ဒေါသစရိယာ",
+                "myanmar": "ဒေါသစရိုက်"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Mohacariyā",
+                "pali_myanmar": "မောဟစရိယာ",
+                "myanmar": "မောဟစရိုက်"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Saddhācariyā",
+                "pali_myanmar": "သဒ္ဓါစရိယာ",
+                "myanmar": "သဒ္ဓါစရိုက်"
+              },
+              {
+                "id": 5,
+                "pali_roman": "Buddhicariyā",
+                "pali_myanmar": "ဗုဒ္ဓိစရိယာ",
+                "myanmar": "ဗုဒ္ဓိစရိုက်"
+              },
+              {
+                "id": 6,
+                "pali_roman": "Vitakkacariyā",
+                "pali_myanmar": "ဝိတက္ကစရိယာ",
+                "myanmar": "ဝိတက်စရိုက်"
+              }
+            ]
+          },
+          {
+            "group_id": "1.8",
+            "pali_roman": "Tisso Bhāvanā & Tīṇi Nimittāni",
+            "myanmar_name": "ဘာဝနာ ၃ ပါး နှင့် နိမိတ် ၃ ပါး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Parikammabhāvanā",
+                "pali_myanmar": "ပရိကမ္မဘာဝနာ",
+                "myanmar": "ပရိကမ္မဘာဝနာ"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Upacārabhāvanā",
+                "pali_myanmar": "ဥပစာရဘာဝနာ",
+                "myanmar": "ဥပစာရဘာဝနာ"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Appanābhāvanā",
+                "pali_myanmar": "အပ္ပနာဘာဝနာ",
+                "myanmar": "အပ္ပနာဘာဝနာ"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Parikammanimittaṃ",
+                "pali_myanmar": "ပရိကမ္မနိမိတ္တံ",
+                "myanmar": "ပရိကမ္မနိမိတ်"
+              },
+              {
+                "id": 5,
+                "pali_roman": "Uggahanimittaṃ",
+                "pali_myanmar": "ဥဂ္ဂဟနိမိတ္တံ",
+                "myanmar": "ဥဂ္ဂဟနိမိတ်"
+              },
+              {
+                "id": 6,
+                "pali_roman": "Paṭibhāganimittaṃ",
+                "pali_myanmar": "ပဋိဘာဂနိမိတ္တံ",
+                "myanmar": "ပဋိဘာဂနိမိတ်"
+              }
+            ]
+          },
+          {
+            "group_id": "1.9",
+            "pali_roman": "Pañca Abhiññāyo (5)",
+            "myanmar_name": "လောကီအဘိညာဉ် ၅ ပါး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Iddhividhaṃ",
+                "pali_myanmar": "ဣဒ္ဓိဝိဓံ",
+                "myanmar": "ဣဒ္ဓိဝိဓအဘိညာဉ်"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Dibbasotaṃ",
+                "pali_myanmar": "ဒိဗ္ဗသောတံ",
+                "myanmar": "ဒိဗ္ဗသောတအဘိညာဉ်"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Paracittavijānanaṃ",
+                "pali_myanmar": "ပရစိတ္တဝိဇာနနံ",
+                "myanmar": "ပရစိတ္တဝိဇာနနအဘိညာဉ်"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Pubbenivāsānussati",
+                "pali_myanmar": "ပုဗ္ဗေနိဝါသာနုဿတိ",
+                "myanmar": "ပုဗ္ဗေနိဝါသာနုဿတိအဘိညာဉ်"
+              },
+              {
+                "id": 5,
+                "pali_roman": "Dibbacakkhu",
+                "pali_myanmar": "ဒိဗ္ဗစက္ခု",
+                "myanmar": "ဒိဗ္ဗစက္ခုအဘိညာဉ်"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category_id": 2,
+        "pali_name": "Vipassanākammaṭṭhānaṃ",
+        "myanmar_name": "ဝိပဿနာကမ္မဋ္ဌာန်း",
+        "groups": [
+          {
+            "group_id": "2.1",
+            "pali_roman": "Satta Visuddhiyo (7)",
+            "myanmar_name": "ဝိသုဒ္ဓိ ၇ ပါး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Sīlavisuddhi",
+                "pali_myanmar": "သီလဝိသုဒ္ဓိ",
+                "myanmar": "သီလဝိသုဒ္ဓိ"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Cittavisuddhi",
+                "pali_myanmar": "စိတ္တဝိသုဒ္ဓိ",
+                "myanmar": "စိတ္တဝိသုဒ္ဓိ"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Diṭṭhivisuddhi",
+                "pali_myanmar": "ဒိဋ္ဌိဝိသုဒ္ဓိ",
+                "myanmar": "ဒိဋ္ဌိဝိသုဒ္ဓိ"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Kaṅkhāvitaraṇavisuddhi",
+                "pali_myanmar": "ကင်္ခါဝိတရဏဝိသုဒ္ဓိ",
+                "myanmar": "ကင်္ခါဝိတရဏဝိသုဒ္ဓိ"
+              },
+              {
+                "id": 5,
+                "pali_roman": "Maggāmaggañāṇadassanavisuddhi",
+                "pali_myanmar": "မဂ္ဂါမဂ္ဂဉာဏဒဿနဝိသုဒ္ဓိ",
+                "myanmar": "မဂ္ဂါမဂ္ဂဉာဏဒဿနဝိသုဒ္ဓိ"
+              },
+              {
+                "id": 6,
+                "pali_roman": "Paṭipadāñāṇadassanavisuddhi",
+                "pali_myanmar": "ပဋိပဒါဉာဏဒဿနဝိသုဒ္ဓိ",
+                "myanmar": "ပဋိပဒါဉာဏဒဿနဝိသုဒ္ဓိ"
+              },
+              {
+                "id": 7,
+                "pali_roman": "Ñāṇadassanavisuddhi",
+                "pali_myanmar": "ဉာဏဒဿနဝိသုဒ္ဓိ",
+                "myanmar": "ဉာဏဒဿနဝိသုဒ္ဓိ"
+              }
+            ]
+          },
+          {
+            "group_id": "2.2",
+            "pali_roman": "Tīṇi Lakkhaṇāni & Tisso Anupassanā (3)",
+            "myanmar_name": "လက္ခဏာ ၃ ပါး နှင့် အနုပဿနာ ၃ ပါး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Aniccalakkhaṇaṃ / Aniccānupassanā",
+                "pali_myanmar": "အနိစ္စလက္ခဏံ / အနိစ္စာနုပဿနာ",
+                "myanmar": "အနိစ္စလက္ခဏာ / အနိစ္စာနုပဿနာ"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Dukkhalakkhaṇaṃ / Dukkhānupassanā",
+                "pali_myanmar": "ဒုက္ခလက္ခဏံ / ဒုက္ခာနုပဿနာ",
+                "myanmar": "ဒုက္ခလက္ခဏာ / ဒုက္ခာနုပဿနာ"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Anattalakkhaṇaṃ / Anattānupassanā",
+                "pali_myanmar": "အနတ္တလက္ခဏံ / အနတ္တာနုပဿနာ",
+                "myanmar": "အနတ္တလက္ခဏာ / အနတ္တာနုပဿနာ"
+              }
+            ]
+          },
+          {
+            "group_id": "2.3",
+            "pali_roman": "Dasa Vipassanāñāṇāni (10)",
+            "myanmar_name": "ဝိပဿနာဉာဏ် ၁၀ ပါး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Sammasanañāṇaṃ",
+                "pali_myanmar": "သမ္မသနဉာဏံ",
+                "myanmar": "သမ္မသနဉာဏ်"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Udayabbayañāṇaṃ",
+                "pali_myanmar": "ဥဒယဗ္ဗယဉာဏံ",
+                "myanmar": "ဥဒယဗ္ဗယဉာဏ်"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Bhaṅgañāṇaṃ",
+                "pali_myanmar": "ဘင်္ဂဉာဏံ",
+                "myanmar": "ဘင်္ဂဉာဏ်"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Bhayañāṇaṃ",
+                "pali_myanmar": "ဘယဉာဏံ",
+                "myanmar": "ဘယဉာဏ်"
+              },
+              {
+                "id": 5,
+                "pali_roman": "Ādīnavañāṇaṃ",
+                "pali_myanmar": "အာဒီနဝဉာဏံ",
+                "myanmar": "အာဒီနဝဉာဏ်"
+              },
+              {
+                "id": 6,
+                "pali_roman": "Nibbidāñāṇaṃ",
+                "pali_myanmar": "နိဗ္ဗိဒါဉာဏံ",
+                "myanmar": "နိဗ္ဗိဒါဉာဏ်"
+              },
+              {
+                "id": 7,
+                "pali_roman": "Muñcitukamyatāñāṇaṃ",
+                "pali_myanmar": "မုဉ္စိတုကမျတာဉာဏံ",
+                "myanmar": "မုဉ္စိတုကမျတာဉာဏ်"
+              },
+              {
+                "id": 8,
+                "pali_roman": "Paṭisaṅkhāñāṇaṃ",
+                "pali_myanmar": "ပဋိသင်္ခါဉာဏံ",
+                "myanmar": "ပဋိသင်္ခါဉာဏ်"
+              },
+              {
+                "id": 9,
+                "pali_roman": "Saṅkhārupekkhāñāṇaṃ",
+                "pali_myanmar": "သင်္ခါရုပေက္ခာဉာဏံ",
+                "myanmar": "သင်္ခါရုပေက္ခာဉာဏ်"
+              },
+              {
+                "id": 10,
+                "pali_roman": "Anulomañāṇaṃ",
+                "pali_myanmar": "အနုလောမဉာဏံ",
+                "myanmar": "အနုလောမဉာဏ်"
+              }
+            ]
+          },
+          {
+            "group_id": "2.4",
+            "pali_roman": "Tayo Vimokkhā & Tīṇi Vimokkhamukhāni (3)",
+            "myanmar_name": "ဝိမောက္ခ ၃ ပါး နှင့် ဝိမောက္ခမုခ ၃ ပါး",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Suññatavimokkho / Suññatānupassanā",
+                "pali_myanmar": "သုညတဝိမောက္ခော / သုညတာနုပဿနာ",
+                "myanmar": "သုညတဝိမောက္ခ / သုညတာနုပဿနာ"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Animittavimokkho / Animittānupassanā",
+                "pali_myanmar": "အနိမိတ္တဝိမောက္ခော / အနိမိတ္တာနုပဿနာ",
+                "myanmar": "အနိမိတ္တဝိမောက္ခ / အနိမိတ္တာနုပဿနာ"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Appaṇihitavimokkho / Appaṇihitānupassanā",
+                "pali_myanmar": "အပ္ပဏိဟိတဝိမောက္ခော / အပ္ပဏိဟိတာနုပဿနာ",
+                "myanmar": "အပ္ပဏိဟိတဝိမောက္ခ / အပ္ပဏိဟိတာနုပဿနာ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category_id": 3,
+        "pali_name": "Ariyapuggalabhedo",
+        "myanmar_name": "အရိယပုဂ္ဂိုလ်အပြား",
+        "groups": [
+          {
+            "group_id": "3.1",
+            "pali_roman": "Aṭṭha Ariyapuggalā (8)",
+            "myanmar_name": "အရိယပုဂ္ဂိုလ် ၈ ယောက် (မဂ္ဂဋ္ဌာန် ၄၊ ဖလဋ္ဌာန် ၄)",
+            "items": [
+              {
+                "id": 1,
+                "pali_roman": "Sotāpattimaggaṭṭho",
+                "pali_myanmar": "သောတာပတ္တိမဂ္ဂဋ္ဌော",
+                "myanmar": "သောတာပတ္တိမဂ္ဂဋ္ဌာန်ပုဂ္ဂိုလ်"
+              },
+              {
+                "id": 2,
+                "pali_roman": "Sotāpattiphalaṭṭho",
+                "pali_myanmar": "သောတာပတ္တိဖလဋ္ဌော",
+                "myanmar": "သောတာပတ္တိဖလဋ္ဌာန်ပုဂ္ဂိုလ် (သောတာပန်)"
+              },
+              {
+                "id": 3,
+                "pali_roman": "Sakadāgāmimaggaṭṭho",
+                "pali_myanmar": "သကဒါဂါမိမဂ္ဂဋ္ဌော",
+                "myanmar": "သကဒါဂါမိမဂ္ဂဋ္ဌာန်ပုဂ္ဂိုလ်"
+              },
+              {
+                "id": 4,
+                "pali_roman": "Sakadāgāmiphalaṭṭho",
+                "pali_myanmar": "သကဒါဂါမိဖလဋ္ဌော",
+                "myanmar": "သကဒါဂါမိဖလဋ္ဌာန်ပုဂ္ဂိုလ် (သကဒါဂါမ်)"
+              },
+              {
+                "id": 5,
+                "pali_roman": "Anāgāmimaggaṭṭho",
+                "pali_myanmar": "အနာဂါမိမဂ္ဂဋ္ဌော",
+                "myanmar": "အနာဂါမိမဂ္ဂဋ္ဌာန်ပုဂ္ဂိုလ်"
+              },
+              {
+                "id": 6,
+                "pali_roman": "Anāgāmiphalaṭṭho",
+                "pali_myanmar": "အနာဂါမိဖလဋ္ဌော",
+                "myanmar": "အနာဂါမိဖလဋ္ဌာန်ပုဂ္ဂိုလ် (အနာဂါမ်)"
+              },
+              {
+                "id": 7,
+                "pali_roman": "Arahattamaggaṭṭho",
+                "pali_myanmar": "အရဟတ္တမဂ္ဂဋ္ဌော",
+                "myanmar": "အရဟတ္တမဂ္ဂဋ္ဌာန်ပုဂ္ဂိုလ်"
+              },
+              {
+                "id": 8,
+                "pali_roman": "Arahattaphalaṭṭho",
+                "pali_myanmar": "အရဟတ္တဖလဋ္ဌော",
+                "myanmar": "အရဟတ္တဖလဋ္ဌာန်ပုဂ္ဂိုလ် (ရဟန္တာ)"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

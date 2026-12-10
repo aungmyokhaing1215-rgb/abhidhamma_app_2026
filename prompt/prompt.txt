@@ -1,0 +1,111 @@
+Part 1: Project Setup, Tailwind v4 Theme နှင့် Base Layout တည်ဆောက်ခြင်း
+
+Act as an expert Frontend Architect specializing in React 19, Vite, and Tailwind CSS v4.
+We are building a modern, interactive Theravada Abhidhamma Educational Web App titled "အဘိဓမ္မတ္ထသင်္ဂဟ Visual Guide System".
+
+### 1. Visual Design & Theme Specification (Strict Adherence)
+- **Color Palette (Tailwind CSS v4 `@theme` configuration in `index.css`)**:
+  - Background Primary: `#0f172a` (Deep Midnight Navy)
+  - Background Secondary / Cards: `#1e293b` with subtle glassmorphism (`bg-slate-800/60 backdrop-blur-md border border-slate-700/60`)
+  - Accent Gold (Primary Headings, Numbers, Active Borders): `#eab308` / `#facc15` (Warm Amber Gold)
+  - Accent Emerald (Cetasika Card): `#10b981`
+  - Accent Orange/Amber (Rupa Card): `#f59e0b`
+  - Accent Indigo/Slate (Nibbana Card): `#6366f1`
+  - Text Primary: `#f8fafc`, Text Muted: `#94a3b8`
+- **Decorative Elements**:
+  - Subtle traditional Myanmar/Buddhist geometric Mandala SVG watermark patterns positioned at the top-left and bottom-right corners of the Hero Banner with low opacity (`opacity-10`).
+  - Typography: Support clean Myanmar Unicode rendering (`Padauk`, `Pyidaungsu`, or `Noto Sans Myanmar` paired with `Inter`).
+
+### 2. Layout & Navigation Components to Generate
+Create the main `App.jsx` and layout components:
+1. **Top Header & Quick Action Bar**:
+   - Left: Golden Dharmachakra (ဓမ္မစကြာ) icon + Title "အဘိဓမ္မတ္ထသင်္ဂဟ" + Subtitle "Visual Guide System | ပရိယတ် (၉) ပရိစ္ဆေဒ Dashboard & Interactive Visual Guides".
+   - Action Pill Buttons Row:
+     - `🔍 ရှာဖွေရန် (Ctrl+K)` (Opens Global Search Modal)
+     - `🌱 အသိစေ့` (Daily Dhamma / Quick Insight Modal)
+     - `⚠️ စိတ်သရုပ်ခွဲစက်` (Interactive Citta-Cetasika Analyzer)
+     - `🧘 တရားထိုင်ချိန်မှတ်` (Meditation Timer Modal)
+     - `🪙 Citta & Cetasika Guide` (Highlighted Gold Pill Button)
+     - `📖 ကျမ်းကိုးစာအုပ်များ` (References Modal)
+     - `ℹ️ အကြောင်း` (About Modal)
+2. **Hero Banner Section**:
+   - Top badge pill: `★ ABHIDHAMMA INTERACTIVE VISUAL GUIDE`
+   - Large Golden Title: `အဘိဓမ္မတ္ထသင်္ဂဟကျမ်း`
+   - Description text in Myanmar explaining the 4 Paramatthas (စိတ်၊ စေတသိက်၊ ရုပ်၊ နိဗ္ဗာန်) and 9 Paricchedas.
+   - **4 Paramattha Stat Cards** (Interactive, clickable to filter/navigate, with glowing bottom accent borders):
+     - Card 1: `၈၉ / ၁၂၁` | `စိတ် (Citta)` (Gold border bottom)
+     - Card 2: `၅၂` | `စေတသိက် (Cetasika)` (Emerald border bottom)
+     - Card 3: `၂၈` | `ရုပ် (Rūpa)` (Amber border bottom)
+     - Card 4: `၁` | `နိဗ္ဗာန် (Nibbāna)` (Indigo border bottom)
+3. **Concept Map Banner Card**:
+   - Full-width dark glass card below Hero: Purple icon box on left, Title `အဘိဓမ္မာ (၉) ပိုင်း ဆက်စပ်မှုပြ ဇယား (Concept Map)`, subtitle, and an `Explore →` button on the right.
+
+Provide complete, clean, runnable code for `index.css` (using `@import "tailwindcss";` and `@theme`) and `App.jsx` with placeholder state handlers for the modals and views.
+
+----------------------------------------------
+Part 2: Data Architecture နှင့် ပရိစ္ဆေဒ (၉) ပိုင်း Study Roadmap (Matika)
+Great. Now let's build the Data Layer and the 9 Paricchedas Study Roadmap section below the Concept Map banner.
+
+Great. Now let's build the Data Layer and the 9 Paricchedas Study Roadmap section below the Concept Map banner, strictly matching our actual folder and file structure in `src/lib/data/` and `src/components/`.
+
+### Context & Actual Project Data Structure
+Our JSON files are located in `src/lib/data/` (NOT `src/data/`):
+- `matika.json`: Contains `study_sequence` (3 phases: ပထမပိုင်း [1,2,3], ဒုတိယပိုင်း [4,5,6], တတိယပိုင်း [7,8,9]) and `paricchedas` (1 to 9).
+- `1_citta_pariccheda_full_pali-v3.json`
+- `2_cetasika_pariccheda_full_pali.json`
+- `3_pakinnaka_pariccheda_full_pali.json`
+- `4_vithi_pariccheda_full_pali.json`
+- `5_vithimutta_pariccheda_full_pali.json`
+- `6_rupa_pariccheda_full_pali.json`
+- `7_samuccaya_pali_terms_data.json`
+- `8_paccaya_pariccheda_structured.json`
+- `9_kammatthana_pariccheda_structured.json`
+- `10_abhidhamma_9_chapters_exam_...json` (extra exam/reference data if useful)
+- Existing UI helper: `src/lib/content.js`
+
+### Task
+1. Create `src/lib/abhidhammaLoader.js` that imports these exact JSON files from `./data/...` cleanly, safely normalizes differing JSON schemas across chapters 1–9 (handling both rich/structured chapters 1–6 and structured/terms chapters 7–9, plus safe fallbacks if any field differs), and exports helper functions (`getMatikaData`, `getParicchedaByNumber`, `getAllParicchedas`).
+2. Create `src/components/ParicchedaRoadmap.jsx` that displays:
+   - **3 Study Phases Tabs/Filter** (ပထမပိုင်း၊ ဒုတိယပိုင်း၊ တတိယပိုင်း) with Myanmar summaries and phase accents matching our dark navy (`#0f172a` / `#1e293b`) and gold (`#eab308` / `#facc15`) theme.
+   - **9 Pariccheda Cards Grid** showing chapter number badge, Myanmar title, key topics, item/section counts, and a "လေ့လာရန်" button.
+   - Clicking a card triggers an `onSelectPariccheda(chapterNumber)` callback so it can open the Chapter Explorer view in the next step.
+
+Write complete, clean, runnable code for `src/lib/abhidhammaLoader.js` and `src/components/ParicchedaRoadmap.jsx` (and show how to wire `ParicchedaRoadmap` into `src/App.jsx`).
+
+------------------------
+Part 3: ပရိစ္ဆေဒ စာဖတ်ခန်း (Pali/Myanmar Dual Reader & Interactive Classification Tree)
+(အခန်းတစ်ခုချင်းစီကို နှိပ်လိုက်လျှင် ပါဠိတော်၊ ရိုမန်ပါဠိ နှင့် အမျိုးအစားခွဲခြားပုံများကို ကြည့်နိုင်ရန် ဤ Prompt ကို ပေးပါ။)
+
+Now let's create the `ChapterExplorer.jsx` component when a user selects any Pariccheda (1 to 9).
+
+### Requirements
+1. **Header & Navigation**: Back to Dashboard button, Chapter Title in Pali & Myanmar (e.g., `ပဌမော ပရိစ္ဆေဒေါ — စိတ္တသင်္ဂဟဝိဘာဂေါ`), and Next/Previous Chapter buttons.
+2. **Dual-Mode View Switcher**:
+   - **Tab A: Interactive Visual Tree / Breakdown (သရုပ်ခွဲဇယား)**
+     - Dynamically renders the structured categories from the chapter's JSON:
+       - Ch 1: 4 Categories (ကာမာဝစရ ၅၄၊ ရူပါဝစရ ၁၅၊ အရူပါဝစရ ၁၂၊ လောကုတ္တရာ ၈/၄၀) with toggle between `အကျဉ်း ၈၉` and `အကျယ် ၁၂၁`. Clicking any Citta shows its Pali Myanmar, Pali Roman, and Myanmar translation.
+       - Ch 2: 3 Categories (အညသမာန်း ၁၃၊ အကုသိုလ် ၁၄၊ သောဘဏ ၂၅) totaling 52 Cetasikas.
+       - Ch 3 to 6: Render their respective structured categories (ဝေဒနာ၊ ဟိတ်၊ ကိစ္စ၊ ဒွါရ၊ အာရုံ၊ ဝတ္ထု / ဝီထိ / ဘုံ ၂၄ နှင့် ပဋိသန္ဓေ / ရုပ် ၂၈ နှင့် ရုပ်ကလာပ် ၂၁).
+   - **Tab B: Pali Text & Gatha Reader (ပါဠိတော်နှင့် ဂါထာများ)**
+     - Renders `full_pali_text_sections` with a toggle to show/hide **Romanized Pali (`pali_roman`)** alongside **Myanmar Script (`pali_myanmar`)**.
+     - Includes font-size adjuster (A- / A+) and Bookmark button (saved to `localStorage`).
+
+Write clean, modular React code for `ChapterExplorer.jsx`.
+
+-------------------------------
+Part 4: Interactive Educational Tools (စိတ်သရုပ်ခွဲစက်၊ Concept Map နှင့် Quiz/Flashcards)
+(Header တွင်ပါဝင်သော လုပ်ဆောင်ချက်များနှင့် ပညာရေးစနစ်များ ပြည့်စုံစေရန် ဤ Prompt ကို ပေးပါ။)
+
+Now let's build the interactive educational tools triggered from the Top Action Bar and Concept Map Banner:
+
+1. **`CittaAnalyzerModal.jsx` (စိတ်သရုပ်ခွဲစက် - Interactive Citta-Cetasika Lab)**:
+   - Allows students to pick a Citta (e.g., လောဘမူ ပထမစိတ် or မဟာကုသိုလ် ပထမစိတ်) and automatically computes/displays:
+     - Associated Cetasikas count & list (သမ္ပယောဂ/သင်္ဂဟနည်း အရ ယှဉ်သော စေတသိက်များ).
+     - Vedanā (ဝေဒနာ), Hetu (ဟိတ်), Kicca (ကိစ္စ), and Dvāra (ဒွါရ) properties.
+2. **`ConceptMapModal.jsx` (အဘိဓမ္မာ ၉ ပိုင်း ဆက်စပ်မှုပြ ဇယား)**:
+   - An interactive SVG / Node-based visual flowchart connecting Paramattha 4 (စိတ်၊ စေတသိက်၊ ရုပ်၊ နိဗ္ဗာန်) to the 9 Paricchedas and the 3 Study Phases, where clicking any node jumps directly to that topic.
+3. **`StudyToolsModal.jsx` (Flashcards & Quiz Mode + Global Ctrl+K Search)**:
+   - **Global Search (`Ctrl+K`)**: Instant fuzzy search across all Cittas, Cetasikas, Rupas, and Pali terms in both Myanmar and Roman script.
+   - **Quick Quiz & Flashcards**: Auto-generates flashcards and multiple-choice questions from the JSON data (e.g., "အကုသိုလ်စိတ် မည်မျှရှိသနည်း?", "သဗ္ဗစိတ္တသာဓာရဏ စေတသိက် ၇ ပါးကို ရွေးပါ") with score tracking in `localStorage`.
+
+Create these three components with cohesive Deep Navy & Gold styling.

@@ -107,5 +107,22 @@ Now let's build the interactive educational tools triggered from the Top Action 
 3. **`StudyToolsModal.jsx` (Flashcards & Quiz Mode + Global Ctrl+K Search)**:
    - **Global Search (`Ctrl+K`)**: Instant fuzzy search across all Cittas, Cetasikas, Rupas, and Pali terms in both Myanmar and Roman script.
    - **Quick Quiz & Flashcards**: Auto-generates flashcards and multiple-choice questions from the JSON data (e.g., "အကုသိုလ်စိတ် မည်မျှရှိသနည်း?", "သဗ္ဗစိတ္တသာဓာရဏ စေတသိက် ၇ ပါးကို ရွေးပါ") with score tracking in `localStorage`.
+Create these three components with cohesive Deep Navy & Gold styling. 
 
-Create these three components with cohesive Deep Navy & Gold styling.
+
+-----------------------------
+
+Part 5: အသိစေ့ (Daily Insight)၊ တရားထိုင်ချိန်မှတ် (Meditation Timer) နှင့် Final Integration
+(နောက်ဆုံးအနေဖြင့် ကျန်ရှိနေသော Utility Modal များနှင့် အားလုံးကို တစ်စုတစ်စည်းတည်း ချိတ်ဆက်ရန် ဤ Prompt ကို ပေးပါ။)
+Finally, let's complete the remaining utility modals from the header bar and integrate everything cleanly into `App.jsx`:
+
+1. **`UtilityModals.jsx`**:
+   - **အသိစေ့ (Daily Dhamma Seed)**: Displays a random Abhidhamma Gatha (ပါဠိ + အနက်/အနှစ်ချုပ်) from the JSON datasets with a "နောက်တစ်ပုဒ် (Next Seed)" button and Copy button.
+   - **တရားထိုင်ချိန်မှတ် (Meditation Timer)**: Minimalist countdown timer (5, 10, 15, 30, 45 mins) with a gentle Web Audio API singing-bowl chime sound when completed, plus session history saved in `localStorage`.
+   - **ကျမ်းကိုးစာအုပ်များ & အကြောင်း (References & About)**: Lists classical Theravada sources (အဘိဓမ္မတ္ထသင်္ဂဟပါဠိ၊ ဝိဘာဝိနီဋီကာ၊ သင်္ဂြိုဟ်ဘာသာဋီကာ) and app usage guide.
+2. **Final `App.jsx` Integration**:
+   - Connect keyboard shortcut `Ctrl+K` / `Cmd+K` for Global Search.
+   - Add a Learning Progress Bar in the dashboard tracking bookmarked sections and completed quizzes from `localStorage`.
+   - Ensure full mobile responsiveness (collapsible action bar on mobile, responsive grids).
+
+Provide the code for `UtilityModals.jsx` and the updated, complete `App.jsx`.

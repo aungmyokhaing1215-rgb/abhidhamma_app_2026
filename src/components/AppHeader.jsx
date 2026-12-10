@@ -11,6 +11,7 @@ const actions = [
     label: "Citta & Cetasika Guide",
     featured: true,
   },
+  { id: "conceptmap", icon: "🗺️", label: "Concept Map" },
   { id: "references", icon: "📖", label: "ကျမ်းကိုးစာအုပ်များ" },
   { id: "about", icon: "ℹ️", label: "အကြောင်း" },
 ];

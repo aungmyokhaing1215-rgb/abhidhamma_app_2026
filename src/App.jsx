@@ -3,9 +3,12 @@ import AppHeader from "./components/AppHeader";
 import HeroBanner from "./components/HeroBanner";
 import ConceptMapBanner from "./components/ConceptMapBanner";
 import ParicchedaRoadmap from "./components/ParicchedaRoadmap";
+import ChapterExplorer from "./components/ChapterExplorer";
+import CittaAnalyzerModal from "./components/CittaAnalyzerModal";
+import ConceptMapModal from "./components/ConceptMapModal";
+import StudyToolsModal from "./components/StudyToolsModal";
 import { CloseIcon } from "./components/Icons";
-import { findParamattha, toMyanmarDigits } from "./lib/content";
-import { getParicchedaByNumber } from "./lib/abhidhammaLoader";
+import { findParamattha } from "./lib/content";
 
 const ACTION_TITLES = {
   search: "ရှာဖွေရန်",
@@ -117,6 +120,17 @@ export default function App() {
   const [selectedPariccheda, setSelectedPariccheda] = useState(null);
   const [activeAction, setActiveAction] = useState(null);
 
+  useEffect(() => {
+    const handleKeyDown = (event) => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        setActiveAction("search");
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, []);
+
   const openDashboard = () => {
     setView("dashboard");
     setSelectedParamattha(null);
@@ -133,12 +147,15 @@ export default function App() {
     setView("chapter");
   };
 
+  const closeModal = () => setActiveAction(null);
+
+  const openChapterFromSearch = (number) => {
+    setActiveAction(null);
+    openPariccheda(number);
+  };
+
   const selected = selectedParamattha
     ? findParamattha(selectedParamattha)
-    : null;
-
-  const selectedChapter = selectedPariccheda
-    ? getParicchedaByNumber(selectedPariccheda)
     : null;
 
   return (
@@ -149,18 +166,9 @@ export default function App() {
         {view === "dashboard" ? (
           <>
             <HeroBanner onSelectParamattha={openParamattha} />
-            <ConceptMapBanner onExplore={() => setView("concept-map")} />
+            <ConceptMapBanner onExplore={() => setActiveAction("conceptmap")} />
             <ParicchedaRoadmap onSelectPariccheda={openPariccheda} />
           </>
-        ) : null}
-
-        {view === "concept-map" ? (
-          <PlaceholderView
-            eyebrow="Concept Map"
-            title="အဘိဓမ္မာ (၉) ပိုင်း ဆက်စပ်မှုပြ ဇယား"
-            description="ပရမတ္ထတရား လေးပါးနှင့် ပရိစ္ဆေဒ (၉) ပိုင်း ဆက်စပ်မှုပြ ဇယားကို ဤနေရာတွင် မြင်သာစွာ လေ့လာနိုင်မည်။"
-            onBack={openDashboard}
-          />
         ) : null}
 
         {view === "paramattha" && selected ? (
@@ -172,25 +180,42 @@ export default function App() {
           />
         ) : null}
 
-        {view === "chapter" && selectedChapter ? (
-          <PlaceholderView
-            eyebrow={`Pariccheda ${toMyanmarDigits(selectedChapter.number)}`}
-            title={`${toMyanmarDigits(selectedChapter.number)}. ${selectedChapter.nameMyanmar}`}
-            description={
-              selectedChapter.keyTopics ||
-              "ဤပရိစ္ဆေဒ၏ အသေးစိတ်အကြောင်းအရာများကို ဤနေရာတွင် လေ့လာနိုင်မည်။"
-            }
+        {view === "chapter" && selectedPariccheda ? (
+          <ChapterExplorer
+            key={selectedPariccheda}
+            chapterNumber={selectedPariccheda}
             onBack={openDashboard}
+            onNavigate={openPariccheda}
           />
         ) : null}
 
       </main>
 
-      {activeAction ? (
-        <ActionPlaceholderModal
-          actionId={activeAction}
-          onClose={() => setActiveAction(null)}
+      {activeAction === "analyzer" || activeAction === "guide" ? (
+        <CittaAnalyzerModal onClose={closeModal} />
+      ) : null}
+
+      {activeAction === "conceptmap" ? (
+        <ConceptMapModal
+          onClose={closeModal}
+          onSelectPariccheda={openPariccheda}
+          onSelectParamattha={openParamattha}
         />
+      ) : null}
+
+      {activeAction === "search" || activeAction === "daily" ? (
+        <StudyToolsModal
+          initialTab={activeAction === "daily" ? "flashcards" : "search"}
+          onClose={closeModal}
+          onOpenChapter={openChapterFromSearch}
+        />
+      ) : null}
+
+      {activeAction &&
+      !["analyzer", "guide", "conceptmap", "search", "daily"].includes(
+        activeAction,
+      ) ? (
+        <ActionPlaceholderModal actionId={activeAction} onClose={closeModal} />
       ) : null}
     </div>
   );

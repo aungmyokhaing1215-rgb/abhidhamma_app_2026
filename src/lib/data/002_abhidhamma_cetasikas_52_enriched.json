@@ -1,0 +1,5926 @@
+{
+  "source": "A Comprehensive Manual of Abhidhamma (Bodhi, ed.) - Chapter II: Compendium of Mental Factors (Cetasikasaṅgahavibhāgo)",
+  "chapter": {
+    "number": 2,
+    "pali": "Dutiyo Paricchedo — Cetasikasaṅgahavibhāgo",
+    "en": "Compendium of Mental Factors",
+    "mm": "စေတသိက်ပိုင်း"
+  },
+  "counts": {
+    "total": 52,
+    "annasamana": 13,
+    "akusala": 14,
+    "sobhana": 25
+  },
+  "categories": [
+    {
+      "id": "all",
+      "pali": "Sabbe Cetasikā",
+      "en": "All Cetasikas",
+      "mm": "အားလုံး",
+      "count": 52,
+      "theme": {
+        "badge_bg": "bg-yellow-500/15",
+        "badge_text": "text-yellow-300",
+        "border": "border-yellow-500/30"
+      }
+    },
+    {
+      "id": "annasamana",
+      "pali": "Aññasamāna",
+      "en": "Ethically Variable",
+      "mm": "အညသမာန်း",
+      "count": 13,
+      "subgroups": [
+        {
+          "id": "sabbacittasadharana",
+          "pali": "Sabbacittasādhāraṇa",
+          "en": "Universals",
+          "mm": "သဗ္ဗစိတ္တသာဓာရဏ",
+          "count": 7
+        },
+        {
+          "id": "pakinnaka",
+          "pali": "Pakiṇṇaka",
+          "en": "Occasionals",
+          "mm": "ပကိဏ်း",
+          "count": 6
+        }
+      ],
+      "theme": {
+        "badge_bg": "bg-sky-500/15",
+        "badge_text": "text-sky-300",
+        "border": "border-sky-500/30"
+      }
+    },
+    {
+      "id": "akusala",
+      "pali": "Akusala",
+      "en": "Unwholesome",
+      "mm": "အကုသိုလ်",
+      "count": 14,
+      "subgroups": [
+        {
+          "id": "mocatukka",
+          "pali": "Mocatukka",
+          "en": "Delusion Quartet",
+          "mm": "မောစတုက္က",
+          "count": 4
+        },
+        {
+          "id": "lobha_triplet",
+          "pali": "Lobhatika",
+          "en": "Greed Group",
+          "mm": "လောဘတြိက်",
+          "count": 3
+        },
+        {
+          "id": "docatukka",
+          "pali": "Docatukka",
+          "en": "Hatred Quartet",
+          "mm": "ဒေါစတုက္က",
+          "count": 4
+        },
+        {
+          "id": "thina_middha",
+          "pali": "Thīna-Middha",
+          "en": "Sloth & Torpor",
+          "mm": "ထီနမိဒ္ဓဒွိက်",
+          "count": 2
+        },
+        {
+          "id": "vicikiccha",
+          "pali": "Vicikicchā",
+          "en": "Doubt",
+          "mm": "ဝိစိကိစ္ဆာ",
+          "count": 1
+        }
+      ],
+      "theme": {
+        "badge_bg": "bg-rose-500/15",
+        "badge_text": "text-rose-300",
+        "border": "border-rose-500/30"
+      }
+    },
+    {
+      "id": "sobhana",
+      "pali": "Sobhana",
+      "en": "Beautiful",
+      "mm": "သောဘဏ",
+      "count": 25,
+      "subgroups": [
+        {
+          "id": "sobhanasadharana",
+          "pali": "Sobhanasādhāraṇa",
+          "en": "Beautiful Universals",
+          "mm": "သောဘဏသာဓာရဏ",
+          "count": 19
+        },
+        {
+          "id": "virati",
+          "pali": "Virati",
+          "en": "Abstinences",
+          "mm": "ဝိရတီ",
+          "count": 3
+        },
+        {
+          "id": "appamanna",
+          "pali": "Appamaññā",
+          "en": "Illimitables",
+          "mm": "အပ္ပမညာ",
+          "count": 2
+        },
+        {
+          "id": "pannindriya",
+          "pali": "Paññindriya",
+          "en": "Wisdom Faculty",
+          "mm": "ပညိန္ဒြေ",
+          "count": 1
+        }
+      ],
+      "theme": {
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      }
+    }
+  ],
+  "quiz_presets": [
+    {
+      "id": "mocatukka_4",
+      "question_mm": "အကုသိုလ်စိတ် ၁၂ ပါးလုံး၌ အမြဲပါဝင်သော မောစတုက္က (၄ ပါး) ကို ရွေးချယ်ပါ။",
+      "question_en": "Select the 4 mental factors of the Delusion Quartet (Mocatukka) present in all 12 unwholesome cittas.",
+      "correct_ids": [
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "sabbacitta_7",
+      "question_mm": "စိတ် ၈၉/၁၂၁ ပါးလုံး၌ အမြဲယှဉ်သော သဗ္ဗစိတ္တသာဓာရဏ စေတသိက် (၇ ပါး) ကို ရွေးပါ။",
+      "question_en": "Select all 7 Universal mental factors (Sabbacittasādhāraṇa) present in every consciousness.",
+      "correct_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "virati_3",
+      "question_mm": "ဝိရတီ စေတသိက် (၃ ပါး) ကို ရွေးချယ်ပါ။",
+      "question_en": "Select the 3 Abstinences (Virati).",
+      "correct_ids": [
+        47,
+        48,
+        49
+      ]
+    },
+    {
+      "id": "appamanna_2",
+      "question_mm": "အပ္ပမညာ စေတသိက် (၂ ပါး) ကို ရွေးချယ်ပါ။",
+      "question_en": "Select the 2 Illimitables (Appamaññā).",
+      "correct_ids": [
+        50,
+        51
+      ]
+    }
+  ],
+  "cetasikas": [
+    {
+      "id": 1,
+      "pali": "Phassa",
+      "pali_mm": "ဖဿ",
+      "en": "Contact",
+      "mm": "ဖဿ (တွေ့ထိခြင်း)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "sabbacittasadharana",
+        "pali": "Sabbacittasādhāraṇa",
+        "en": "Universals (7)",
+        "mm": "သဗ္ဗစိတ္တသာဓာရဏ (၇ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-sky-500/15",
+        "badge_text": "text-sky-300",
+        "border": "border-sky-500/30"
+      },
+      "short_desc": {
+        "en": "The mental factor that brings consciousness and object together at a sense door.",
+        "mm": "အာရုံနှင့် စိတ်ကို စေ့စပ်ပေးတတ်သော သဘောတရား။"
+      },
+      "definition": {
+        "en": "Contact (phassa) is the mental factor that touches the object, initiating the entire mental event by uniting consciousness, sense base, and object.",
+        "mm": "ဖဿဟူသည် အာရုံကို တွေ့ထိခြင်းသဘောဖြစ်ပြီး ဒွါရ၊ အာရုံနှင့် ဝိညာဏ်တို့ ပေါင်းဆုံမိစေရန် ရှေ့ဆောင်စေ့စပ်ပေးသော စေတသိက်ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Touching the object.",
+          "mm": "အာရုံကို တွေ့ထိခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Impinging upon the object (bringing consciousness and object together).",
+          "mm": "အာရုံနှင့် စိတ်ကို ထိခိုက်ပေါင်းဆုံစေခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "The concurrence of consciousness, sense base, and object.",
+          "mm": "ဝတ္ထု၊ အာရုံ၊ ဝိညာဏ် သုံးပါးပေါင်းဆုံမှုအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "An objective field that has come into focus.",
+          "mm": "ထင်ရှားစွာ ရှေးရှုရောက်လာသော အာရုံလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like the spark created when a matchstick strikes the side of a matchbox—without contact, no awareness of sight, sound, or thought can ignite.",
+        "mm": "မီးခြစ်ဆံနှင့် မီးခြစ်ဘူး ခြစ်မိမှ မီးပွင့်သကဲ့သို့ မျက်စိနှင့် အဆင်း၊ စိတ်နှင့် အာရုံ ထိတွေ့မိမှ သိမှုဖြစ်စဉ် စတင်နိုင်ပါသည်။"
+      },
+      "associated_cittas": {
+        "count_89": 89,
+        "count_121": 121,
+        "summary": {
+          "en": "All 89 / 121 Cittas (Universal)",
+          "mm": "စိတ်အားလုံး (၈၉ / ၁၂၁ ပါးလုံး)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "pali": "Vedanā",
+      "pali_mm": "ဝေဒနာ",
+      "en": "Feeling",
+      "mm": "ဝေဒနာ (ခံစားခြင်း)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "sabbacittasadharana",
+        "pali": "Sabbacittasādhāraṇa",
+        "en": "Universals (7)",
+        "mm": "သဗ္ဗစိတ္တသာဓာရဏ (၇ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-sky-500/15",
+        "badge_text": "text-sky-300",
+        "border": "border-sky-500/30"
+      },
+      "short_desc": {
+        "en": "Experiencing the affective tone of an object as pleasant, painful, or neutral.",
+        "mm": "အာရုံ၏ အရသာကို ချမ်းသာ၊ ဆင်းရဲ၊ အလယ်အလတ်အဖြစ် ခံစားတတ်သော သဘော။"
+      },
+      "definition": {
+        "en": "Feeling (vedanā) is the mental factor that feels and experiences the emotional quality of the object—pleasant, unpleasant, or neutral.",
+        "mm": "ဝေဒနာဟူသည် အာရုံ၏ အရသာကို ခံစားတတ်သော သဘောဖြစ်ပြီး သုခ၊ ဒုက္ခ၊ သောမနဿ၊ ဒေါမနဿ၊ ဥပေက္ခာဟူ၍ အမျိုးမျိုး ဖြစ်ပေါ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Being felt / experiencing the object.",
+          "mm": "အာရုံ၏ အရသာကို ခံစားခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Experiencing the desirable or undesirable aspect of the object.",
+          "mm": "ဣဋ္ဌာရုံ၊ အနိဋ္ဌာရုံတို့၏ အရသာကို သုံးဆောင်ခံစားခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Gratification of the mental factors.",
+          "mm": "သမ္ပယုတ်တရားတို့၏ သာယာခြင်း/ခံစားခြင်းသဘောအဖြစ် ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Tranquillity (passaddhi) or contact (phassa).",
+          "mm": "ဖဿ (သို့မဟုတ် ပဿဒ္ဓိ) လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Tasting sweet mango (pleasant), stepping on a sharp thorn (painful), or noticing a plain grey wall (neutral).",
+        "mm": "သရက်သီးချိုချို စားရသည့်အခါ ကျေနပ်ချမ်းသာမှု၊ ဆူးစူးသည့်အခါ နာကျင်မှု၊ ရိုးရိုးနံရံကို ကြည့်ရသည့်အခါ ဝမ်းသာဝမ်းနည်းမဖြစ်ဘဲ အလယ်အလတ် ခံစားရမှုမျိုး ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 89,
+        "count_121": 121,
+        "summary": {
+          "en": "All 89 / 121 Cittas (Universal)",
+          "mm": "စိတ်အားလုံး (၈၉ / ၁၂၁ ပါးလုံး)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "pali": "Saññā",
+      "pali_mm": "သညာ",
+      "en": "Perception",
+      "mm": "သညာ (မှတ်သားခြင်း)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "sabbacittasadharana",
+        "pali": "Sabbacittasādhāraṇa",
+        "en": "Universals (7)",
+        "mm": "သဗ္ဗစိတ္တသာဓာရဏ (၇ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-sky-500/15",
+        "badge_text": "text-sky-300",
+        "border": "border-sky-500/30"
+      },
+      "short_desc": {
+        "en": "Noting the distinctive marks of an object so it can be recognized again later.",
+        "mm": "အာရုံ၏ အမှတ်အသားကို မှတ်သားခြင်းနှင့် နောင်အခါ ပြန်လည်မှတ်မိစေခြင်း သဘော။"
+      },
+      "definition": {
+        "en": "Perception (saññā) notes the qualities of an object—such as color, shape, or name—making a mental mark that enables future recognition.",
+        "mm": "သညာဟူသည် အာရုံ၏ အဆင်း၊ ပုံသဏ္ဌာန်၊ အမည်စသော အမှတ်အသားကို မှတ်သားတတ်ပြီး နောင်တစ်ဖန် တွေ့မြင်သောအခါ မှတ်မိစေတတ်သော စေတသိက်ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Perceiving the qualities of the object.",
+          "mm": "အာရုံ၏ အမှတ်အသားကို မှတ်သားခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Making a sign as a condition for perceiving again ('this is the same').",
+          "mm": "နောင်အခါ 'ဤအရာပင်တည်း' ဟု ပြန်မှတ်မိရန် အမှတ်အသားပြုခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Interpreting the object by way of features apprehended.",
+          "mm": "ယူအပ်ပြီးသော အမှတ်အသားဖြင့် အာရုံကို နှလုံးသွင်းဆုံးဖြတ်ခြင်းအဖြစ် ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The object as it appears.",
+          "mm": "ထင်လာသော အာရုံလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a carpenter marking a piece of wood with chalk so they can identify it later, or recognizing a friend's face in a crowd.",
+        "mm": "လက်သမားဆရာက သစ်သားပေါ်တွင် မြေဖြူဖြင့် အမှတ်အသား ခြစ်ထားသကဲ့သို့ လူအုပ်ထဲတွင် မိတ်ဆွေ၏ မျက်နှာကို ချက်ချင်း မှတ်မိခြင်းမျိုး ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 89,
+        "count_121": 121,
+        "summary": {
+          "en": "All 89 / 121 Cittas (Universal)",
+          "mm": "စိတ်အားလုံး (၈၉ / ၁၂၁ ပါးလုံး)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "pali": "Cetanā",
+      "pali_mm": "စေတနာ",
+      "en": "Volition",
+      "mm": "စေတနာ (စေ့ဆော်တိုက်တွန်းခြင်း)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "sabbacittasadharana",
+        "pali": "Sabbacittasādhāraṇa",
+        "en": "Universals (7)",
+        "mm": "သဗ္ဗစိတ္တသာဓာရဏ (၇ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-sky-500/15",
+        "badge_text": "text-sky-300",
+        "border": "border-sky-500/30"
+      },
+      "short_desc": {
+        "en": "Coordinates associated mental factors upon the object; the core factor of kamma.",
+        "mm": "ယှဉ်ဖက်တရားများကို အာရုံ၌ စေ့ဆော်စီမံတတ်သော သဘော (ကံ၏ အဓိကတရားကိုယ်)။"
+      },
+      "definition": {
+        "en": "Volition (cetanā) coordinates itself and all associated mental factors upon the object. In wholesome and unwholesome states, it constitutes kamma.",
+        "mm": "စေတနာဟူသည် မိမိနှင့် ယှဉ်ဖက်စိတ်စေတသိက်တို့ကို အာရုံ၌ အားထုတ်စေ့ဆော် စီမံပေးတတ်သော သဘောဖြစ်ပြီး ကုသိုလ်၊ အကုသိုလ်ကံမြောက်စေသော အဓိကတရားဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "The state of willing / coordinating.",
+          "mm": "စေ့ဆော်တိုက်တွန်းခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Accumulating (kamma) and mobilizing associated states.",
+          "mm": "ကံကို ဆည်းပူးခြင်းနှင့် ယှဉ်ဖက်တရားတို့ကို အာရုံ၌ နှိုးဆော်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Directing / organizing mental activity.",
+          "mm": "စီမံခန့်ခွဲခြင်းသဘောအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The associated states.",
+          "mm": "ယှဉ်ဖက် နာမ်ခန္ဓာသုံးပါးလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a head carpenter or team leader who works hard while directing every worker to complete their task on time.",
+        "mm": "လက်သမားခေါင်းဆောင်က မိမိကိုယ်တိုင်လည်း လုပ်ကိုင်ရင်း တပည့်အလုပ်သမားအားလုံးကို အလုပ်ပြီးမြောက်အောင် စီမံနှိုးဆော်ပေးသကဲ့သို့ ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 89,
+        "count_121": 121,
+        "summary": {
+          "en": "All 89 / 121 Cittas (Universal)",
+          "mm": "စိတ်အားလုံး (၈၉ / ၁၂၁ ပါးလုံး)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "pali": "Ekaggatā",
+      "pali_mm": "ဧကဂ္ဂတာ",
+      "en": "One-pointedness",
+      "mm": "ဧကဂ္ဂတာ (တည်ကြည်ခြင်း / သမာဓိ)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "sabbacittasadharana",
+        "pali": "Sabbacittasādhāraṇa",
+        "en": "Universals (7)",
+        "mm": "သဗ္ဗစိတ္တသာဓာရဏ (၇ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-sky-500/15",
+        "badge_text": "text-sky-300",
+        "border": "border-sky-500/30"
+      },
+      "short_desc": {
+        "en": "Unifies consciousness and mental factors on a single object without scattering.",
+        "mm": "စိတ်နှင့် စေတသိက်တို့ကို အာရုံတစ်ခုတည်းပေါ်၌ မပျံ့လွင့်ဘဲ တည်ငြိမ်စေသော သဘော။"
+      },
+      "definition": {
+        "en": "One-pointedness (ekaggatā) is the unification of the mind on its object, preventing distraction and serving as the seed of concentration (samādhi).",
+        "mm": "ဧကဂ္ဂတာဟူသည် စိတ်နှင့် ယှဉ်ဖက်တရားတို့ကို အာရုံတစ်ခုတည်း၌ မပျံ့လွင့်အောင် စုစည်းတည်ငြိမ်စေသော သမာဓိ၏ မျိုးစေ့ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Non-wandering / non-distraction.",
+          "mm": "မပျံ့လွင့်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Conglomerating / uniting associated states on the object.",
+          "mm": "ယှဉ်ဖက်တရားတို့ကို အာရုံတစ်ခုတည်း၌ စုစည်းပေးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Peace / stillness of mind.",
+          "mm": "စိတ်၏ ငြိမ်သက်တည်ကြည်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Happiness / bliss (sukha).",
+          "mm": "ချမ်းသာခြင်း (သုခ) လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like water binding dry flour together into a single cohesive dough, or steadily focusing on threading a needle.",
+        "mm": "ရေသည် မုန့်ညက်မှုန့်များကို မပြန့်ကျဲအောင် စုစည်းပေးသကဲ့သို့ စိတ်ကို အာရုံတစ်ခုတည်းပေါ်တွင် ငြိမ်သက်စွာ စုစည်းထားခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 89,
+        "count_121": 121,
+        "summary": {
+          "en": "All 89 / 121 Cittas (Universal)",
+          "mm": "စိတ်အားလုံး (၈၉ / ၁၂၁ ပါးလုံး)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "pali": "Jīvitindriya",
+      "pali_mm": "ဇီဝိတိန္ဒြေ",
+      "en": "Mental Life Faculty",
+      "mm": "ဇီဝိတိန္ဒြေ (နာမ်တရားတို့ကို စောင့်ရှောက်ခြင်း)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "sabbacittasadharana",
+        "pali": "Sabbacittasādhāraṇa",
+        "en": "Universals (7)",
+        "mm": "သဗ္ဗစိတ္တသာဓာရဏ (၇ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-sky-500/15",
+        "badge_text": "text-sky-300",
+        "border": "border-sky-500/30"
+      },
+      "short_desc": {
+        "en": "Sustains and vitalizes associated mental states throughout a single mind-moment.",
+        "mm": "ယှဉ်ဖက် စိတ်စေတသိက်တို့ကို တစ်ခဏအတွင်း အသက်ဆက် စောင့်ရှောက်ပေးသော သဘော။"
+      },
+      "definition": {
+        "en": "Mental life faculty (jīvitindriya) is the vital force that maintains and sustains the life of its conascent mental phenomena during their momentary existence.",
+        "mm": "နာမ်ဇီဝိတိန္ဒြေဟူသည် အတူဖြစ်ဖက် စိတ်စေတသိက်တို့ကို ဥပါဒ်၊ ဌီ၊ ဘင် ဟူသော ခဏငယ်အတွင်း မပျက်စီးအောင် စောင့်ရှောက်အသက်ဆက်ပေးသော စေတသိက်ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Maintaining associated mental states.",
+          "mm": "ယှဉ်ဖက်နာမ်တရားတို့ကို စောင့်ရှောက်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Making them occur / keeping them alive during their moment.",
+          "mm": "ယှဉ်ဖက်တရားတို့ကို တည်တံ့ဖြစ်ပွားစေခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Establishing their presence.",
+          "mm": "ယှဉ်ဖက်တရားတို့၏ တည်တံ့မှုအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The mental states to be maintained.",
+          "mm": "စောင့်ရှောက်အပ်သော ယှဉ်ဖက်နာမ်တရားတို့လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like water in a pond that keeps lotus flowers fresh and alive while they bloom.",
+        "mm": "ရေကန်ထဲရှိ ရေသည် ကြာပန်းများကို မညှိုးနွမ်းအောင် ထိန်းသိမ်းစောင့်ရှောက်ထားသကဲ့သို့ စိတ်စေတသိက်များကို အသက်ဆက်ပေးခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 89,
+        "count_121": 121,
+        "summary": {
+          "en": "All 89 / 121 Cittas (Universal)",
+          "mm": "စိတ်အားလုံး (၈၉ / ၁၂၁ ပါးလုံး)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "pali": "Manasikāra",
+      "pali_mm": "မနသိကာရ",
+      "en": "Attention",
+      "mm": "မနသိကာရ (နှလုံးသွင်းခြင်း)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "sabbacittasadharana",
+        "pali": "Sabbacittasādhāraṇa",
+        "en": "Universals (7)",
+        "mm": "သဗ္ဗစိတ္တသာဓာရဏ (၇ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-sky-500/15",
+        "badge_text": "text-sky-300",
+        "border": "border-sky-500/30"
+      },
+      "short_desc": {
+        "en": "Directs and turns consciousness toward the object like a rudder steering a boat.",
+        "mm": "စိတ်ကို အာရုံဘက်သို့ ရှေးရှုလှည့်ပေးတတ်သော သဘော (ပဲ့ကိုင်သဖွယ်)။"
+      },
+      "definition": {
+        "en": "Attention (manasikāra) is the mental factor responsible for turning consciousness toward the object, binding associated states to the object.",
+        "mm": "မနသိကာရဟူသည် စိတ်နှင့် ယှဉ်ဖက်တရားတို့ကို အာရုံဘက်သို့ ရှေးရှုတည့်မတ်ပေးတတ်သော နှလုံးသွင်းမှု သဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Conducting / driving associated states toward the object.",
+          "mm": "ယှဉ်ဖက်တရားတို့ကို အာရုံသို့ ရှေးရှုနှင်ပေးခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Yoking associated states to the object.",
+          "mm": "ယှဉ်ဖက်တရားတို့ကို အာရုံနှင့် ယှဉ်စပ်ပေးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Confrontation with the object.",
+          "mm": "အာရုံကို ရှေးရှုမျက်နှာမူခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The object.",
+          "mm": "အာရုံလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a charioteer steering horses onto the right path or a rudder turning a ship toward its destination.",
+        "mm": "ရထားထိန်းက မြင်းများကို လမ်းကြောင်းမှန်ပေါ်သို့ ထိန်းကျောင်းမောင်းနှင်ပေးသကဲ့သို့ စိတ်ကို အာရုံဆီသို့ ဦးတည်ပေးခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 89,
+        "count_121": 121,
+        "summary": {
+          "en": "All 89 / 121 Cittas (Universal)",
+          "mm": "စိတ်အားလုံး (၈၉ / ၁၂၁ ပါးလုံး)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "pali": "Vitakka",
+      "pali_mm": "ဝိတက္က",
+      "en": "Initial Application",
+      "mm": "ဝိတက် (ကြံစည်ခြင်း / အာရုံသို့ တင်ပေးခြင်း)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "pakinnaka",
+        "pali": "Pakiṇṇaka",
+        "en": "Occasionals (6)",
+        "mm": "ပကိဏ်း (၆ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-indigo-500/15",
+        "badge_text": "text-indigo-300",
+        "border": "border-indigo-500/30"
+      },
+      "short_desc": {
+        "en": "Lifts and directs consciousness onto the object; first jhāna factor.",
+        "mm": "စိတ်ကို အာရုံပေါ်သို့ ရှေးဦးစွာ တင်ပေးတတ်သော သဘော (ပထမဈာန်အင်္ဂါ)။"
+      },
+      "definition": {
+        "en": "Initial application (vitakka) lifts the concomitant states onto the object. In meditation, it suppresses sloth and torpor (thīna-middha).",
+        "mm": "ဝိတက်ဟူသည် စိတ်နှင့် ယှဉ်ဖက်တရားတို့ကို အာရုံပေါ်သို့ ရှေးဦးစွာ မြှင့်တင်ပေးတတ်သော ကြံစည်မှုသဘောဖြစ်ပြီး ထီနမိဒ္ဓနီဝရဏကို ပယ်ခွာနိုင်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Directing the mind onto the object.",
+          "mm": "စိတ်ကို အာရုံသို့ တင်ပေးခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Striking at and threshing the object.",
+          "mm": "အာရုံကို ရှေးဦးစွာ ထိခိုက်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Leading the mind onto the object.",
+          "mm": "စိတ်ကို အာရုံသို့ ဆောင်ပို့ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The object (or sense-door / jhāna condition).",
+          "mm": "အာရုံလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a royal favorite introducing a villager into the king's palace, or striking a bronze bell once to make it ring.",
+        "mm": "မင်းချင်းယောက်ျားက ရွာသားကို နန်းတော်တွင်းသို့ ခေါ်ဆောင်မိတ်ဆက်ပေးသကဲ့သို့ စိတ်ကို အာရုံပေါ်သို့ စတင်တင်ပေးခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 55,
+        "count_121": 55,
+        "summary": {
+          "en": "55 Cittas (44 Kāmāvacara except twice-5 sense-consciousnesses + 11 First Jhāna cittas)",
+          "mm": "စိတ် ၅၅ ပါး (ဒွေပဉ္စဝိညာဏ် ၁၀ ကြဉ်သော ကာမစိတ် ၄၄ + ပထမဈာန်စိတ် ၁၁)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          58,
+          61,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "pali": "Vicāra",
+      "pali_mm": "ဝိစာရ",
+      "en": "Sustained Application",
+      "mm": "ဝိစာရ (သုံးသပ်ဆင်ခြင်ခြင်း / အာရုံ၌ ပွတ်တိုက်နေခြင်း)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "pakinnaka",
+        "pali": "Pakiṇṇaka",
+        "en": "Occasionals (6)",
+        "mm": "ပကိဏ်း (၆ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-indigo-500/15",
+        "badge_text": "text-indigo-300",
+        "border": "border-indigo-500/30"
+      },
+      "short_desc": {
+        "en": "Anchors and repeatedly examines the object after initial application.",
+        "mm": "တင်ပြီးသော အာရုံ၌ စိတ်ကို အဖန်ဖန် သုံးသပ်ကပ်ငြိစေသော သဘော။"
+      },
+      "definition": {
+        "en": "Sustained application (vicāra) is the continued anchoring and examination of the mind on the object; it suppresses doubt (vicikicchā).",
+        "mm": "ဝိစာရဟူသည် ဝိတက်က တင်ပေးလိုက်သော အာရုံ၌ စိတ်ကို အဖန်ဖန် သုံးသပ်ပွတ်တိုက်ပေးနေသော သဘောဖြစ်ပြီး ဝိစိကိစ္ဆာနီဝရဏကို ပယ်ခွာနိုင်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Continued pressure on the object.",
+          "mm": "အာရုံကို အဖန်ဖန် သုံးသပ်ပွတ်တိုက်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Sustained engagement of associated states with the object.",
+          "mm": "ယှဉ်ဖက်တရားတို့ကို အာရုံ၌ အစဉ်တစိုက် ယှဉ်စပ်ထားခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Anchoring of the mind on the object.",
+          "mm": "စိတ်ကို အာရုံ၌ မြဲမြံစွာ ဖွဲ့ချည်ထားခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The object.",
+          "mm": "အာရုံလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "If vitakka is the initial strike on a bell, vicāra is the lingering resonance; or like polishing a brass bowl with a cloth.",
+        "mm": "ကြေးစည်ကို စတင်ရိုက်လိုက်ခြင်းသည် ဝိတက်ဖြစ်လျှင် ဆက်လက်မြည်ဟည်းနေသော အသံတုန်ခါမှုသည် ဝိစာရနှင့် တူပါသည်။"
+      },
+      "associated_cittas": {
+        "count_89": 66,
+        "count_121": 66,
+        "summary": {
+          "en": "66 Cittas (55 vitakka cittas + 11 Second Jhāna cittas)",
+          "mm": "စိတ် ၆၆ ပါး (ဝိတက်ယှဉ်စိတ် ၅၅ + ဒုတိယဈာန်စိတ် ၁၁)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          58,
+          59,
+          61,
+          62,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "pali": "Adhimokkha",
+      "pali_mm": "အဓိမောက္ခ",
+      "en": "Decision",
+      "mm": "အဓိမောက္ခ (ဆုံးဖြတ်ခြင်း)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "pakinnaka",
+        "pali": "Pakiṇṇaka",
+        "en": "Occasionals (6)",
+        "mm": "ပကိဏ်း (၆ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-indigo-500/15",
+        "badge_text": "text-indigo-300",
+        "border": "border-indigo-500/30"
+      },
+      "short_desc": {
+        "en": "Resolves and decides firmly on the object, cutting off wavering.",
+        "mm": "အာရုံ၌ မတုန်မလှုပ် ပြတ်ပြတ်သားသား ဆုံးဖြတ်တတ်သော သဘော။"
+      },
+      "definition": {
+        "en": "Decision (adhimokkha) is the mental factor of conviction and resolution on the object; it is the opposite of indecisive wavering.",
+        "mm": "အဓိမောက္ခဟူသည် အာရုံ၌ 'ဤအရာပင်တည်း' ဟု ပြတ်ပြတ်သားသား ဆုံးဖြတ်ချက်ချတတ်သော စေတသိက်ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Conviction / unhesitating resolution.",
+          "mm": "အာရုံ၌ ပြတ်သားစွာ ဆုံးဖြတ်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Not groping or hesitating.",
+          "mm": "မယိမ်းမယိုင် မတုန်မလှုပ်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Decisiveness.",
+          "mm": "ဆုံးဖြတ်ချက် ခိုင်မာခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "A thing to be convinced about.",
+          "mm": "ဆုံးဖြတ်အပ်သော အာရုံလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a stone pillar firmly planted in the ground that cannot be shaken by wind, or making a clear commitment after weighing options.",
+        "mm": "မြေကြီးထဲ၌ ခိုင်မြဲစွာ စိုက်ထူထားသော ကျောက်တိုင်ကြီးကဲ့သို့ တွေဝေခြင်းမရှိဘဲ ပြတ်သားစွာ ဆုံးဖြတ်ချက်ချခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 78,
+        "count_121": 110,
+        "summary": {
+          "en": "78 / 110 Cittas (All except twice-5 sense-consciousnesses and Vicikicchā citta)",
+          "mm": "စိတ် ၇၈ / ၁၁၀ ပါး (ဒွေပဉ္စဝိညာဏ် ၁၀ နှင့် ဝိစိကိစ္ဆာသဟဂုတ်စိတ် ၁ ကြဉ်)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "pali": "Viriya",
+      "pali_mm": "ဝီရိယ",
+      "en": "Energy",
+      "mm": "ဝီရိယ (အားထုတ်ခြင်း)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "pakinnaka",
+        "pali": "Pakiṇṇaka",
+        "en": "Occasionals (6)",
+        "mm": "ပကိဏ်း (၆ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-indigo-500/15",
+        "badge_text": "text-indigo-300",
+        "border": "border-indigo-500/30"
+      },
+      "short_desc": {
+        "en": "Sustains, supports, and energizes associated mental states so they do not collapse.",
+        "mm": "ယှဉ်ဖက်တရားတို့ မဆုတ်မနစ် အားထုတ်ဖြစ်ပွားစေရန် ထောက်ပံ့ပေးသော သဘော။"
+      },
+      "definition": {
+        "en": "Energy (viriya) is the state or action of one who is vigorous; it upholds associated states and prevents them from slackening.",
+        "mm": "ဝီရိယဟူသည် ရဲရင့်သူတို့၏ အားထုတ်မှုသဘောဖြစ်ပြီး ယှဉ်ဖက်စိတ်စေတသိက်တို့ မလျော့ရဲမပျက်စီးရအောင် ထောက်ပံ့ခိုင်ခံ့စေသည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Supporting / exertion / marshaling.",
+          "mm": "ထောက်ပံ့အားထုတ်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Supporting its conascent states so they do not fall back.",
+          "mm": "ယှဉ်ဖက်တရားတို့ မဆုတ်ယုတ်အောင် ထောက်ကန်ပေးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Non-collapse.",
+          "mm": "မပျက်မစီး မလျော့ရဲခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "A sense of spiritual urgency (saṃvega) or a ground for arousing energy.",
+          "mm": "သံဝေဂတရား (သို့မဟုတ် ဝီရိယာရမ္ဘဝတ္ထု) လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like adding new wooden beams to reinforce an old house so it stays standing, or an army general encouraging troops in battle.",
+        "mm": "ပြိုကျလုနီးပါး အိမ်ဟောင်းကို သစ်သားတိုင်သစ်များဖြင့် ကျားကန်ထောက်ပံ့ပေးသကဲ့သို့ စိတ်ဓာတ်မကျအောင် အားထုတ်ပေးခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 73,
+        "count_121": 105,
+        "summary": {
+          "en": "73 / 105 Cittas (All except 16 ahetuka cittas without viriya: pañcadvārāvajjana, twice-5, sampaṭicchana 2, santīraṇa 3)",
+          "mm": "စိတ် ၇၃ / ၁၀၅ ပါး (အဝီရိယစိတ် ၁၆ ပါး ကြဉ်)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "pali": "Pīti",
+      "pali_mm": "ပီတိ",
+      "en": "Zest / Rapture",
+      "mm": "ပီတိ (နှစ်သက်ခြင်း)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "pakinnaka",
+        "pali": "Pakiṇṇaka",
+        "en": "Occasionals (6)",
+        "mm": "ပကိဏ်း (၆ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-indigo-500/15",
+        "badge_text": "text-indigo-300",
+        "border": "border-indigo-500/30"
+      },
+      "short_desc": {
+        "en": "Takes joyful interest and delight in the object; distinct from feeling (vedanā).",
+        "mm": "အာရုံကို နှစ်နှစ်သက်သက် ကျေနပ်အားရခြင်း သဘော (သင်္ခါရက္ခန္ဓာဝင်)။"
+      },
+      "definition": {
+        "en": "Zest (pīti) is active delight and interest in the object. Unlike somanassa (which is feeling), pīti belongs to the aggregate of mental formations.",
+        "mm": "ပီတိဟူသည် အာရုံကို နှစ်သက်အားရခြင်းသဘောဖြစ်သည်။ သောမနဿဝေဒနာနှင့် အမြဲယှဉ်သော်လည်း ခံစားမှုမဟုတ်ဘဲ နှစ်သက်မှုသက်သက်ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Endearing / taking delight in the object.",
+          "mm": "နှစ်သက်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Refreshing body and mind, or pervading with thrill.",
+          "mm": "ကိုယ်စိတ်ကို နှစ်သိမ့်ရွှင်လန်းစေခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Elation / uplift.",
+          "mm": "ကိုယ်စိတ် တက်ကြွရွှင်ပျခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Mind-and-matter (nāmarūpa).",
+          "mm": "နာမ်ရုပ်လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "A thirsty desert traveler suddenly seeing a cool, clear oasis ahead is pīti; actually drinking the water is sukha (happiness).",
+        "mm": "သဲကန္တာရထဲ ရေငတ်နေသူသည် အဝေးမှ အေးမြကြည်လင်သော ရေကန်ကြီးကို လှမ်းမြင်လိုက်ရ၍ ဝမ်းသာအားရဖြစ်ခြင်းသည် ပီတိဖြစ်ပြီး၊ ရေသောက်ရ၍ အေးချမ်းသွားခြင်းသည် သုခဝေဒနာ ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 51,
+        "count_121": 51,
+        "summary": {
+          "en": "51 Cittas (All somanassa cittas except 4th Jhāna somanassa cittas)",
+          "mm": "စိတ် ၅၁ ပါး (စတုတ္ထဈာန်ကြဉ်သော သောမနဿသဟဂုတ်စိတ် ၅၁)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          26,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "pali": "Chanda",
+      "pali_mm": "ဆန္ဒ",
+      "en": "Desire-to-do",
+      "mm": "ဆန္ဒ (ပြုလုပ်လိုခြင်း)",
+      "category": {
+        "id": "annasamana",
+        "pali": "Aññasamāna",
+        "en": "Ethically Variable",
+        "mm": "အညသမာန်း"
+      },
+      "subgroup": {
+        "id": "pakinnaka",
+        "pali": "Pakiṇṇaka",
+        "en": "Occasionals (6)",
+        "mm": "ပကိဏ်း (၆ ပါး)"
+      },
+      "theme": {
+        "color": "slate-blue",
+        "badge_bg": "bg-indigo-500/15",
+        "badge_text": "text-indigo-300",
+        "border": "border-indigo-500/30"
+      },
+      "short_desc": {
+        "en": "Neutral wish to act or achieve; ethically distinct from selfish craving (lobha).",
+        "mm": "တစ်စုံတစ်ခုကို ပြုလုပ်လိုသော ဆန္ဒသဘော (လောဘနှင့် မတူပါ)။"
+      },
+      "definition": {
+        "en": "Desire-to-do (chanda) is the wish to act or attain a result. Unlike greed (lobha), chanda is ethically neutral and can support wholesome aspiration (dhammacchanda).",
+        "mm": "ဆန္ဒဟူသည် အာရုံကို ပြုလုပ်လိုခြင်းသဘောဖြစ်သည်။ တဏှာလောဘကဲ့သို့ စွဲလမ်းခြင်းမဟုတ်ဘဲ ကုသိုလ်ကောင်းမှု ပြုလိုသော ဓမ္မစ္ဆန္ဒအဖြစ်လည်း ဖြစ်နိုင်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Desire to act.",
+          "mm": "ပြုလုပ်လိုခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Searching for an object.",
+          "mm": "အာရုံကို ရှာမှီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Need for an object.",
+          "mm": "အာရုံကို အလိုရှိခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The object desired.",
+          "mm": "အလိုရှိအပ်သော အာရုံလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Stretching out one's hand to pick up a book or wishing to master a skill—whereas lobha is clinging greedily to possess it.",
+        "mm": "စာအုပ်တစ်အုပ်ကို ယူရန် လက်လှမ်းလိုက်သကဲ့သို့ ပြုလုပ်လိုသော စိတ်အားထက်သန်မှု ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 69,
+        "count_121": 101,
+        "summary": {
+          "en": "69 / 101 Cittas (All except 18 ahetuka cittas and 2 momūha cittas)",
+          "mm": "စိတ် ၆၉ / ၁၀၁ ပါး (အဟိတ်စိတ် ၁၈ နှင့် မောမူစိတ် ၂ ကြဉ်)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "pali": "Moha",
+      "pali_mm": "မောဟ",
+      "en": "Delusion",
+      "mm": "မောဟ (တွေဝေမသိခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "mocatukka",
+        "pali": "Mocatukka",
+        "en": "Delusion Quartet (4)",
+        "mm": "မောစတုက္က (၄ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-rose-500/15",
+        "badge_text": "text-rose-300",
+        "border": "border-rose-500/30"
+      },
+      "short_desc": {
+        "en": "Spiritual blindness that conceals the true nature of things; present in all akusala.",
+        "mm": "အမှန်တရားကို ဖုံးကွယ်တွေဝေစေသော အကုသိုလ်အားလုံး၏ အခြေခံတရား။"
+      },
+      "definition": {
+        "en": "Delusion (moha) is ignorance of the Four Noble Truths and kamma; it is the root of all evil and accompanies every unwholesome consciousness.",
+        "mm": "မောဟဟူသည် သစ္စာလေးပါးနှင့် ကံ-ကံ၏အကျိုးကို မသိအောင် ဖုံးကွယ်တွေဝေစေသော သဘောဖြစ်ပြီး အကုသိုလ်စိတ် ၁၂ ပါးလုံး၌ အမြဲပါဝင်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Mental blindness / unknowing.",
+          "mm": "စိတ်၏ မျက်စိကန်းခြင်း / အမှန်ကို မသိခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Non-penetration / concealing the true nature of the object.",
+          "mm": "အာရုံ၏ သဘောမှန်ကို ဖုံးကွယ်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Absence of right understanding / mental darkness.",
+          "mm": "အမှောင်ထုဖုံးလွှမ်းခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Unwise attention (ayoniso manasikāra).",
+          "mm": "အယောနိသောမနသိကာရ (မသင့်မလျော် နှလုံးသွင်းမှု) လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like thick darkness or a blindfold that prevents seeing a cliff ahead, causing one to act harmfully without realizing the consequences.",
+        "mm": "မျက်စိကို အဝတ်မည်း စည်းထားသကဲ့သို့ ရှေ့ရှိ ချောက်ကမ်းပါး (အပြစ်) ကို မမြင်ဘဲ အမှားများကို ကျူးလွန်မိစေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 12,
+        "count_121": 12,
+        "summary": {
+          "en": "All 12 Akusala Cittas",
+          "mm": "အကုသိုလ်စိတ် ၁၂ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "pali": "Ahirika",
+      "pali_mm": "အဟိရိက",
+      "en": "Moral Shamelessness",
+      "mm": "အဟိရိက (မကောင်းမှုပြုရန် မရှက်ခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "mocatukka",
+        "pali": "Mocatukka",
+        "en": "Delusion Quartet (4)",
+        "mm": "မောစတုက္က (၄ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-rose-500/15",
+        "badge_text": "text-rose-300",
+        "border": "border-rose-500/30"
+      },
+      "short_desc": {
+        "en": "Lack of disgust toward bodily and verbal misconduct.",
+        "mm": "ကာယဒုစရိုက်၊ ဝစီဒုစရိုက်တို့ကို ပြုလုပ်ရန် စက်ဆုပ်ရှက်ရွံ့မှု မရှိခြင်း။"
+      },
+      "definition": {
+        "en": "Moral shamelessness (ahirika) is the absence of inner revulsion toward evil actions, enabling unwholesome deeds to occur.",
+        "mm": "အဟိရိကဟူသည် မကောင်းမှု ဒုစရိုက်တို့ကို မစင်ကဲ့သို့ စက်ဆုပ်ရှက်ရွံ့မှု မရှိခြင်းသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Absence of disgust at bodily and verbal misconduct.",
+          "mm": "မကောင်းမှု ဒုစရိုက်၌ စက်ဆုပ်ရှက်ရွံ့မှု မရှိခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Doing evil without shame.",
+          "mm": "အရှက်မရှိဘဲ မကောင်းမှုကို ပြုလုပ်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Not shrinking away from evil.",
+          "mm": "မကောင်းမှုမှ မတွန့်ဆုတ်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Lack of respect for oneself.",
+          "mm": "မိမိကိုယ်ကို မလေးစားခြင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a village pig that feels no disgust rolling in filth, easily engaging in dishonest or harmful behavior without self-respect.",
+        "mm": "ရွာဝက်သည် မစင်ပုပ်ကို မစက်ဆုပ်ဘဲ လူးလှိမ့်သကဲ့သို့ မိမိဂုဏ်သိက္ခာကို မငဲ့ကွက်ဘဲ မကောင်းမှုပြုရန် ဝန်မလေးခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 12,
+        "count_121": 12,
+        "summary": {
+          "en": "All 12 Akusala Cittas",
+          "mm": "အကုသိုလ်စိတ် ၁၂ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "pali": "Anottappa",
+      "pali_mm": "အနောတ္တပ္ပ",
+      "en": "Moral Fearlessness",
+      "mm": "အနောတ္တပ္ပ (မကောင်းမှုပြုရန် မကြောက်လန့်ခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "mocatukka",
+        "pali": "Mocatukka",
+        "en": "Delusion Quartet (4)",
+        "mm": "မောစတုက္က (၄ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-rose-500/15",
+        "badge_text": "text-rose-300",
+        "border": "border-rose-500/30"
+      },
+      "short_desc": {
+        "en": "Lack of dread regarding the painful karmic consequences of evil.",
+        "mm": "မကောင်းမှု၏ ဆိုးကျိုးအပြစ်များကို မကြောက်မလန့် ရဲတင်းခြင်း။"
+      },
+      "definition": {
+        "en": "Moral fearlessness (anottappa) is recklessness toward evil and indifference to blame, punishment, and suffering in future states.",
+        "mm": "အနောတ္တပ္ပဟူသည် မကောင်းမှုပြုလျှင် ခံစားရမည့် ဆိုးကျိုးဒုက္ခနှင့် သူတစ်ပါး ကဲ့ရဲ့မှုတို့ကို မကြောက်မလန့် ရဲတင်းခြင်းသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Absence of dread over misconduct.",
+          "mm": "မကောင်းမှု၌ ထိတ်လန့်ကြောက်ရွံ့မှု မရှိခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Doing evil without fear of consequences.",
+          "mm": "အပြစ်ကို မကြောက်ဘဲ မကောင်းမှုကို ပြုခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Not shrinking back from evil.",
+          "mm": "မကောင်းမှုမှ မကြောက်မရွံ့ ရှေ့တိုးခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Lack of respect for others.",
+          "mm": "သူတစ်ပါးကို မလေးစားခြင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a moth flying recklessly into a burning flame without fearing the heat.",
+        "mm": "ပိုးဖလံကောင်သည် မီးပူမှန်းမသိဘဲ တဟုန်ထိုး တိုးဝင်သကဲ့သို့ အပြစ်ဒဏ်နှင့် ဆိုးကျိုးကို မကြောက်မရွံ့ ကျူးလွန်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 12,
+        "count_121": 12,
+        "summary": {
+          "en": "All 12 Akusala Cittas",
+          "mm": "အကုသိုလ်စိတ် ၁၂ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "pali": "Uddhacca",
+      "pali_mm": "ဥဒ္ဓစ္စ",
+      "en": "Restlessness",
+      "mm": "ဥဒ္ဓစ္စ (စိတ်ပျံ့လွင့်ခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "mocatukka",
+        "pali": "Mocatukka",
+        "en": "Delusion Quartet (4)",
+        "mm": "မောစတုက္က (၄ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-rose-500/15",
+        "badge_text": "text-rose-300",
+        "border": "border-rose-500/30"
+      },
+      "short_desc": {
+        "en": "Agitated, distracted state of mind unable to settle calmly on one object.",
+        "mm": "စိတ်မငြိမ်မသက် လှုပ်ရှားပျံ့လွင့်နေသော သဘော။"
+      },
+      "definition": {
+        "en": "Restlessness (uddhacca) is mental agitation and distraction—the direct opposite of calm concentration—present in all unwholesome states.",
+        "mm": "ဥဒ္ဓစ္စဟူသည် စိတ်မငြိမ်မသက် လှုပ်ရှားတုန်လှုပ်ခြင်း၊ အာရုံတစ်ခုတည်း၌ မတည်နိုင်ဘဲ ပျံ့လွင့်ခြင်းသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Disquietude / agitation.",
+          "mm": "မငြိမ်မသက် တုန်လှုပ်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Unsteadiness / making the mind waver.",
+          "mm": "စိတ်ကို မတည်မငြိမ် တုန်လှုပ်စေခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Turmoil / distraction.",
+          "mm": "စိတ်ပျံ့လွင့်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Unwise attention to mental disquiet.",
+          "mm": "မငြိမ်သက်မှု၌ အယောနိသောမနသိကာရ ဖြစ်ခြင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like water whipped into ripples by the wind or a heap of ashes scattered when struck with a stick.",
+        "mm": "လေတိုက်ခတ်သဖြင့် လှိုင်းထနေသော ရေပြင်ကဲ့သို့လည်းကောင်း၊ ပြာပုံကို တုတ်ဖြင့် ရိုက်လိုက်သဖြင့် ပြာမှုန်များ လွင့်စဉ်သွားသကဲ့သို့လည်းကောင်း စိတ်မငြိမ်မသက် ပျံ့လွင့်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 12,
+        "count_121": 12,
+        "summary": {
+          "en": "All 12 Akusala Cittas",
+          "mm": "အကုသိုလ်စိတ် ၁၂ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "pali": "Lobha",
+      "pali_mm": "လောဘ",
+      "en": "Greed",
+      "mm": "လောဘ (လိုချင်တပ်မက်ခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "lobha_triplet",
+        "pali": "Lobhatika",
+        "en": "Greed Group (3)",
+        "mm": "လောဘတြိက် (၃ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-orange-500/15",
+        "badge_text": "text-orange-300",
+        "border": "border-orange-500/30"
+      },
+      "short_desc": {
+        "en": "Craving, clinging, and attachment to desirable sense objects or existence.",
+        "mm": "အာရုံကို တွယ်တာတပ်မက် စွဲလမ်းခြင်း သဘော။"
+      },
+      "definition": {
+        "en": "Greed (lobha) covers all degrees of selfish desire, from subtle attachment to intense craving, binding beings to the cycle of rebirth.",
+        "mm": "လောဘဟူသည် အာရုံကို လိုချင်တပ်မက်ခြင်း၊ တွယ်တာစွဲလမ်းခြင်းသဘောဖြစ်ပြီး သတ္တဝါတို့ကို သံသရာ၌ ချည်နှောင်ထားသော အဓိကဟိတ်တရားဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Grasping / clinging to an object.",
+          "mm": "အာရုံကို စွဲလမ်းဖမ်းဆုပ်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Sticking to the object.",
+          "mm": "အာရုံ၌ ကပ်ငြိတွယ်တာခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Not giving up / possessiveness.",
+          "mm": "မစွန့်လွှတ်နိုင်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Seeing enjoyment in things that lead to bondage.",
+          "mm": "သံယောဇဉ်ဖြစ်ဖွယ် အာရုံတို့၌ သာယာဖွယ်ဟု ရှုမြင်ခြင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like birdlime trapping a bird or meat sticking to a hot frying pan—unable to let go of wealth, praise, or pleasant experiences.",
+        "mm": "ပူနေသော ဒယ်အိုး၌ အသားတုံး ကပ်ငြိနေသကဲ့သို့လည်းကောင်း၊ ငှက်ဖမ်းကော်စေး၌ ငှက်ကပ်မိသကဲ့သို့လည်းကောင်း အာရုံကို မစွန့်လွှတ်နိုင်ဘဲ တွယ်တာနေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 8,
+        "count_121": 8,
+        "summary": {
+          "en": "8 Lobhamūla Cittas (Cittas 1–8)",
+          "mm": "လောဘမူစိတ် ၈ ပါး (စိတ်အမှတ် ၁ မှ ၈)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "pali": "Diṭṭhi",
+      "pali_mm": "ဒိဋ္ဌိ",
+      "en": "Wrong View",
+      "mm": "ဒိဋ္ဌိ (မှားယွင်းစွာ ယူဆခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "lobha_triplet",
+        "pali": "Lobhatika",
+        "en": "Greed Group (3)",
+        "mm": "လောဘတြိက် (၃ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-orange-500/15",
+        "badge_text": "text-orange-300",
+        "border": "border-orange-500/30"
+      },
+      "short_desc": {
+        "en": "Misapprehending impermanent, conditioned phenomena as permanent, pleasant, or self.",
+        "mm": "မမြဲသည်ကို မြဲ၏၊ အတ္တမဟုတ်သည်ကို အတ္တဟု မှားယွင်းစွာ စွဲယူခြင်း။"
+      },
+      "definition": {
+        "en": "Wrong view (diṭṭhi) is seeing things wrongly—such as believing in a permanent self (attā), denying kamma, or taking the impermanent as permanent.",
+        "mm": "ဒိဋ္ဌိဟူသည် အမှန်တရားကို လွဲမှားစွာ ရှုမြင်ယူဆခြင်း (ဥပမာ- ငါ၊ သူတစ်ပါး အတ္တရှိသည်ဟု စွဲယူခြင်း၊ ကံနှင့် ကံ၏အကျိုးကို ပယ်ခြင်း) ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Unwise / distorted interpretation of things.",
+          "mm": "မသင့်မလျော် မှားယွင်းစွာ နှလုံးသွင်းယူဆခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Preassuming / misapprehending.",
+          "mm": "အမှန်ကို အမှားဟု ကြိုတင်စွဲယူခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Wrong belief / conviction in falsehood.",
+          "mm": "မှားယွင်းသော အယူအဆအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Unwillingness to see the Noble Ones (Ariyas).",
+          "mm": "အရိယာသူတော်ကောင်းတို့ကို မဖူးမြော်လိုခြင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Wearing tinted glasses that make everything look distorted, or clinging rigidly to 'This body and mind is my permanent soul.'",
+        "mm": "အရောင်ဆိုးထားသော မျက်မှန်တပ်ထားသဖြင့် အရာရာကို အရောင်လွဲမှား မြင်နေရသကဲ့သို့ ခန္ဓာကိုယ်ကို 'ငါ၊ ငါ့ဥစ္စာ' ဟု အစွဲမှားခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 4,
+        "count_121": 4,
+        "summary": {
+          "en": "4 Diṭṭhigatasampayutta Lobhamūla Cittas (Cittas 1, 2, 5, 6)",
+          "mm": "ဒိဋ္ဌိဂတသမ္ပယုတ် လောဘမူစိတ် ၄ ပါး (စိတ်အမှတ် ၁၊ ၂၊ ၅၊ ၆)"
+        },
+        "citta_ids_89": [
+          1,
+          2,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "pali": "Māna",
+      "pali_mm": "မာန",
+      "en": "Conceit",
+      "mm": "မာန (ထောင်လွှားတက်ကြွခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "lobha_triplet",
+        "pali": "Lobhatika",
+        "en": "Greed Group (3)",
+        "mm": "လောဘတြိက် (၃ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-orange-500/15",
+        "badge_text": "text-orange-300",
+        "border": "border-orange-500/30"
+      },
+      "short_desc": {
+        "en": "Egoistic pride that measures oneself as superior, equal, or inferior to others.",
+        "mm": "သူတစ်ပါးနှင့် နှိုင်းယှဉ်၍ မိမိကိုယ်ကို မြှင့်တင်ထောင်လွှားခြင်း သဘော။"
+      },
+      "definition": {
+        "en": "Conceit (māna) is ego-measuring—arising in lobha states dissociated from wrong view—manifesting as superiority, equality, or inferiority complexes.",
+        "mm": "မာနဟူသည် မိမိကိုယ်ကို သူတစ်ပါးနှင့် နှိုင်းယှဉ်၍ ထောင်လွှားတက်ကြွခြင်းသဘောဖြစ်ပြီး ဒိဋ္ဌိနှင့် မယှဉ်သော လောဘမူစိတ်တို့၌ ဖြစ်ပေါ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Haughtiness / puffing up of the mind.",
+          "mm": "ထောင်လွှားတက်ကြွခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Self-exaltation / measuring oneself against others.",
+          "mm": "မိမိကိုယ်ကို ချီးမြှောက်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Vainglory / arrogance.",
+          "mm": "မာန်တက်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Greed dissociated from views.",
+          "mm": "ဒိဋ္ဌိနှင့် မယှဉ်သော လောဘလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a banner raised high in the wind—comparing wealth, looks, knowledge, or status ('I am better than them').",
+        "mm": "အလံတံခွန်ကို အထက်သို့ လွှင့်ထူထားသကဲ့သို့ ရာထူး၊ ပညာ၊ ရုပ်ရည်၊ ဥစ္စာတို့ကို ကြည့်၍ 'ငါသာလျှင် မြင့်မြတ်သည်' ဟု နှိုင်းယှဉ်ထောင်လွှားခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 4,
+        "count_121": 4,
+        "summary": {
+          "en": "4 Diṭṭhigatavippayutta Lobhamūla Cittas (Cittas 3, 4, 7, 8 — occasionally)",
+          "mm": "ဒိဋ္ဌိဂတဝိပ္ပယုတ် လောဘမူစိတ် ၄ ပါး (စိတ်အမှတ် ၃၊ ၄၊ ၇၊ ၈ - အနိယတ)"
+        },
+        "citta_ids_89": [
+          3,
+          4,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "pali": "Dosa",
+      "pali_mm": "ဒေါသ",
+      "en": "Hatred / Aversion",
+      "mm": "ဒေါသ (ပြစ်မှားကြမ်းတမ်းခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "docatukka",
+        "pali": "Docatukka",
+        "en": "Hatred Quartet (4)",
+        "mm": "ဒေါစတုက္က (၄ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-red-500/15",
+        "badge_text": "text-red-300",
+        "border": "border-red-500/30"
+      },
+      "short_desc": {
+        "en": "Ill will, anger, irritation, or aversion toward an unwanted object.",
+        "mm": "မနှစ်သက်ဖွယ် အာရုံကို ပြစ်မှားဖျက်ဆီးလိုခြင်း၊ စိတ်ဆိုးဒေါသထွက်ခြင်း သဘော။"
+      },
+      "definition": {
+        "en": "Hatred (dosa) comprises all forms of aversion—from mild annoyance to fierce rage—burning its own physical and mental base.",
+        "mm": "ဒေါသဟူသည် အာရုံကို မကျေမနပ် ပြစ်မှားခြင်း၊ ကြမ်းတမ်းခက်ထန်ခြင်းသဘောဖြစ်ပြီး မိမိ၏ မှီရာဟဒယဝတ္ထုကို ရှေးဦးစွာ ပူလောင်စေသည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Ferocity / savagery.",
+          "mm": "ကြမ်းတမ်းခက်ထန်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Spreading / burning up its own support.",
+          "mm": "မိမိမှီရာ ကိုယ်စိတ်ကို ပူလောင်စေခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Persecuting / destroying.",
+          "mm": "ပြစ်မှားဖျက်ဆီးခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "A ground for annoyance (āghātavatthu).",
+          "mm": "အာဃာတဝတ္ထု (ရန်ငြိုးဖွဲ့စရာ အကြောင်း) လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a struck venomous snake or a forest fire that burns the very trees it depends on.",
+        "mm": "တုတ်ဖြင့် အရိုက်ခံရသော မြွေဟောက်ကဲ့သို့လည်းကောင်း၊ မိမိမှီရာ တောအုပ်ကို ပြန်လောင်ကျွမ်းစေသော တောမီးကဲ့သို့လည်းကောင်း စိတ်ဆိုးဒေါသထွက်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 2,
+        "count_121": 2,
+        "summary": {
+          "en": "2 Dosamūla Cittas (Cittas 9, 10)",
+          "mm": "ဒေါသမူစိတ် ၂ ပါး (စိတ်အမှတ် ၉၊ ၁၀)"
+        },
+        "citta_ids_89": [
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "pali": "Issā",
+      "pali_mm": "ဣဿာ",
+      "en": "Envy / Jealousy",
+      "mm": "ဣဿာ (ငြူစူမနာလိုခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "docatukka",
+        "pali": "Docatukka",
+        "en": "Hatred Quartet (4)",
+        "mm": "ဒေါစတုက္က (၄ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-red-500/15",
+        "badge_text": "text-red-300",
+        "border": "border-red-500/30"
+      },
+      "short_desc": {
+        "en": "Resenting and being unable to endure the success, wealth, or virtues of others.",
+        "mm": "သူတစ်ပါး၏ စည်းစိမ်ဂုဏ်သိမ်နှင့် အောင်မြင်မှုကို မရှုစိမ့် မနာလိုခြင်း သဘော။"
+      },
+      "definition": {
+        "en": "Envy (issā) is intolerance of others' good fortune, status, or qualities; it arises occasionally in hatred-rooted consciousness.",
+        "mm": "ဣဿာဟူသည် သူတစ်ပါး၏ စည်းစိမ်ဥစ္စာ၊ ဂုဏ်သိက္ခာ၊ အောင်မြင်မှုတို့ကို မရှုစိမ့်နိုင်ဘဲ ငြူစူမနာလိုခြင်းသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Being jealous of others' success.",
+          "mm": "သူတစ်ပါး စည်းစိမ်ကို ငြူစူခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Being dissatisfied with others' prosperity.",
+          "mm": "သူတစ်ပါး ကြီးပွားသည်ကို မနှစ်သက်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Turning one's face away from others' success.",
+          "mm": "သူတစ်ပါး အောင်မြင်မှုမှ မျက်နှာလွှဲခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Others' prosperity.",
+          "mm": "သူတစ်ပါး၏ စည်းစိမ်ချမ်းသာလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Feeling sour or irritated when a colleague gets promoted or praised.",
+        "mm": "လုပ်ဖော်ကိုင်ဖက်တစ်ဦး ရာထူးတိုးသွားသည် သို့မဟုတ် ချီးမွမ်းခံရသည်ကို ကြားရသည့်အခါ ဝမ်းမသာနိုင်ဘဲ စိတ်ထဲ မကျေမနပ် ဖြစ်နေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 2,
+        "count_121": 2,
+        "summary": {
+          "en": "2 Dosamūla Cittas (Cittas 9, 10 — occasionally)",
+          "mm": "ဒေါသမူစိတ် ၂ ပါး (စိတ်အမှတ် ၉၊ ၁၀ - အနိယတ)"
+        },
+        "citta_ids_89": [
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "pali": "Macchariya",
+      "pali_mm": "မစ္ဆရိယ",
+      "en": "Avarice / Stinginess",
+      "mm": "မစ္ဆရိယ (ဝန်တိုနှမြောခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "docatukka",
+        "pali": "Docatukka",
+        "en": "Hatred Quartet (4)",
+        "mm": "ဒေါစတုက္က (၄ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-red-500/15",
+        "badge_text": "text-red-300",
+        "border": "border-red-500/30"
+      },
+      "short_desc": {
+        "en": "Concealing one's own wealth or accomplishments and refusing to share with others.",
+        "mm": "မိမိ၏ စည်းစိမ်ဂုဏ်သိမ်ကို သူတစ်ပါးနှင့် မဆက်ဆံစေလိုဘဲ လျှို့ဝှက်ဝန်တိုခြင်း။"
+      },
+      "definition": {
+        "en": "Avarice (macchariya) is the inability to bear sharing one's possessions, dwelling, family, praise, or knowledge with others.",
+        "mm": "မစ္ဆရိယဟူသည် မိမိရရှိထားသော စည်းစိမ်၊ နေရာထိုင်ခင်း၊ အကျော်အစော၊ ပညာတို့ကို သူတစ်ပါးနှင့် မျှဝေသုံးဆောင်ရန် ဝန်တိုနှမြောခြင်းသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Hiding one's own success or possessions.",
+          "mm": "မိမိစည်းစိမ်ကို လျှို့ဝှက်ဖုံးကွယ်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Not enduring sharing with others.",
+          "mm": "သူတစ်ပါးနှင့် အတူဆက်ဆံသည်ကို မခံနိုင်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Shrinking / meanness.",
+          "mm": "တွန့်တိုကျုံ့ဝင်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "One's own prosperity.",
+          "mm": "မိမိ၏ စည်းစိမ်ဥစ္စာလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Hiding useful knowledge or resources so nobody else can benefit from them.",
+        "mm": "မိမိသိထားသော ပညာဗဟုသုတ သို့မဟုတ် ပစ္စည်းဥစ္စာကို သူတစ်ပါး ရသွားမည်စိုး၍ လျှို့ဝှက်ထားခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 2,
+        "count_121": 2,
+        "summary": {
+          "en": "2 Dosamūla Cittas (Cittas 9, 10 — occasionally)",
+          "mm": "ဒေါသမူစိတ် ၂ ပါး (စိတ်အမှတ် ၉၊ ၁၀ - အနိယတ)"
+        },
+        "citta_ids_89": [
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "pali": "Kukkucca",
+      "pali_mm": "ကုက္ကုစ္စ",
+      "en": "Worry / Remorse",
+      "mm": "ကုက္ကုစ္စ (နောင်တပူပန်ခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "docatukka",
+        "pali": "Docatukka",
+        "en": "Hatred Quartet (4)",
+        "mm": "ဒေါစတုက္က (၄ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-red-500/15",
+        "badge_text": "text-red-300",
+        "border": "border-red-500/30"
+      },
+      "short_desc": {
+        "en": "Anxious brooding over past misdeeds done and good deeds neglected.",
+        "mm": "ပြုမိခဲ့သော မကောင်းမှုနှင့် မပြုမိခဲ့သော ကောင်းမှုတို့အတွက် နောင်တရပူပန်ခြင်း။"
+      },
+      "definition": {
+        "en": "Worry or remorse (kukkucca) is after-repentance over evil committed and good omitted, agitating the mind in hatred-rooted consciousness.",
+        "mm": "ကုက္ကုစ္စဟူသည် ပြုမိခဲ့သော ဒုစရိုက်အမှုနှင့် မပြုလိုက်ရသော သုစရိုက်ကောင်းမှုတို့ကို ပြန်လည်တွေးတော၍ နောင်တပူပန်ခြင်းသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "After-repentance / brooding.",
+          "mm": "နောင်တတစ်ဖန် ပူပန်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Sorrowing over deeds done and not done.",
+          "mm": "ပြုမိ၊ မပြုမိသော အမှုတို့၌ စိုးရိမ်ပူဆွေးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Remorse / mental torment.",
+          "mm": "စိတ်နှလုံး ပူပန်ဆင်းရဲခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Deeds of commission and omission.",
+          "mm": "ပြုမိသော ဒုစရိုက်၊ မပြုမိသော သုစရိုက်တို့လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Lying awake at night repeatedly tormenting oneself over harsh words spoken earlier or a missed opportunity to help someone.",
+        "mm": "ညအိပ်ရာထဲတွင် နေ့လယ်က ပြောမှားဆိုမှား ဖြစ်ခဲ့သည်များကို အဖန်ဖန် ပြန်တွေးပြီး စိတ်ဆင်းရဲ နောင်တရနေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 2,
+        "count_121": 2,
+        "summary": {
+          "en": "2 Dosamūla Cittas (Cittas 9, 10 — occasionally)",
+          "mm": "ဒေါသမူစိတ် ၂ ပါး (စိတ်အမှတ် ၉၊ ၁၀ - အနိယတ)"
+        },
+        "citta_ids_89": [
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "pali": "Thīna",
+      "pali_mm": "ထီန",
+      "en": "Sloth",
+      "mm": "ထီန (စိတ်၏ ထိုင်းမှိုင်းပျင်းရိခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "thina_middha",
+        "pali": "Thīna-Middha",
+        "en": "Sloth & Torpor Dyad (2)",
+        "mm": "ထီနမိဒ္ဓဒွိက် (၂ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-amber-500/15",
+        "badge_text": "text-amber-300",
+        "border": "border-amber-500/30"
+      },
+      "short_desc": {
+        "en": "Unwieldiness and sluggishness of consciousness; always paired with middha.",
+        "mm": "စိတ်၏ ထိုင်းမှိုင်းလေးလံ ပျင်းရိခြင်း သဘော (မိဒ္ဓနှင့် အမြဲတွဲဖြစ်သည်)။"
+      },
+      "definition": {
+        "en": "Sloth (thīna) is sluggishness and lack of driving power in consciousness itself; it occurs only in prompted (sasaṅkhārika) unwholesome cittas.",
+        "mm": "ထီနဟူသည် စိတ်၏ ထိုင်းမှိုင်းတွန့်ဆုတ်ခြင်းသဘောဖြစ်ပြီး မိဒ္ဓနှင့်အတူ သသင်္ခါရိက အကုသိုလ်စိတ် ၅ ပါးတို့၌သာ ဖြစ်ပေါ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Lack of driving power in consciousness.",
+          "mm": "အားထုတ်မှု မရှိခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Dispelling energy.",
+          "mm": "ဝီရိယကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Sinking of consciousness.",
+          "mm": "စိတ်၏ တွန့်ဆုတ်နစ်မြုပ်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Unwise attention to boredom and drowsiness.",
+          "mm": "ပျင်းရိငိုက်မျဉ်းမှု၌ အယောနိသောမနသိကာရ ဖြစ်ခြင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Feeling mentally heavy, unmotivated, and reluctant to begin studying or meditating.",
+        "mm": "စာဖတ်ရန် သို့မဟုတ် တရားထိုင်ရန် စိတ်မပါဘဲ စိတ်ဓာတ်လေးလံ ထိုင်းမှိုင်းနေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 5,
+        "count_121": 5,
+        "summary": {
+          "en": "5 Sasaṅkhārika Akusala Cittas (Cittas 2, 4, 6, 8, 10 — occasionally)",
+          "mm": "သသင်္ခါရိက အကုသိုလ်စိတ် ၅ ပါး (စိတ်အမှတ် ၂၊ ၄၊ ၆၊ ၈၊ ၁၀ - အနိယတ)"
+        },
+        "citta_ids_89": [
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "pali": "Middha",
+      "pali_mm": "မိဒ္ဓ",
+      "en": "Torpor",
+      "mm": "မိဒ္ဓ (စေတသိက်တို့၏ ထိုင်းမှိုင်းငိုက်မျဉ်းခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "thina_middha",
+        "pali": "Thīna-Middha",
+        "en": "Sloth & Torpor Dyad (2)",
+        "mm": "ထီနမိဒ္ဓဒွိက် (၂ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-amber-500/15",
+        "badge_text": "text-amber-300",
+        "border": "border-amber-500/30"
+      },
+      "short_desc": {
+        "en": "Drowsiness and unwieldiness of the mental factors (cetasikas); always paired with thīna.",
+        "mm": "စေတသိက်တရားတို့၏ ထိုင်းမှိုင်းငိုက်မျဉ်းခြင်း သဘော (ထီနနှင့် အမြဲတွဲဖြစ်သည်)။"
+      },
+      "definition": {
+        "en": "Torpor (middha) is the morbid heaviness and drowsiness of the concomitant mental factors, closing the doors of perception.",
+        "mm": "မိဒ္ဓဟူသည် ယှဉ်ဖက်စေတသိက်တရားတို့၏ ထိုင်းမှိုင်းငိုက်မျဉ်းခြင်းသဘောဖြစ်ပြီး ထီနနှင့် အမြဲအတူတကွ ဖြစ်ပေါ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Unwieldiness of mental factors.",
+          "mm": "စေတသိက်တို့၏ မခံ့မရပ်နိုင် ထိုင်းမှိုင်းခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Smothering / closing the doors of consciousness.",
+          "mm": "ဒွါရတို့ကို ပိတ်ဆို့ဖုံးလွှမ်းခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Drooping / nodding and sleepiness.",
+          "mm": "ငိုက်မျဉ်းခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Unwise attention to boredom and languor.",
+          "mm": "ပျင်းရိငိုက်မျဉ်းမှု၌ အယောနိသောမနသိကာရ ဖြစ်ခြင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Nodding off and losing sharpness of perception after a heavy meal.",
+        "mm": "ထမင်းစားပြီးနောက် မျက်စိစင်းလာပြီး အာရုံကို ရှင်းရှင်းလင်းလင်း မမှတ်နိုင်ဘဲ ငိုက်မျဉ်းလာခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 5,
+        "count_121": 5,
+        "summary": {
+          "en": "5 Sasaṅkhārika Akusala Cittas (Cittas 2, 4, 6, 8, 10 — occasionally)",
+          "mm": "သသင်္ခါရိက အကုသိုလ်စိတ် ၅ ပါး (စိတ်အမှတ် ၂၊ ၄၊ ၆၊ ၈၊ ၁၀ - အနိယတ)"
+        },
+        "citta_ids_89": [
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "pali": "Vicikicchā",
+      "pali_mm": "ဝိစိကိစ္ဆာ",
+      "en": "Doubt / Skepticism",
+      "mm": "ဝိစိကိစ္ဆာ (ယုံမှားသံသယဖြစ်ခြင်း)",
+      "category": {
+        "id": "akusala",
+        "pali": "Akusala",
+        "en": "Unwholesome",
+        "mm": "အကုသိုလ်"
+      },
+      "subgroup": {
+        "id": "vicikiccha",
+        "pali": "Vicikicchā",
+        "en": "Doubt (1)",
+        "mm": "ဝိစိကိစ္ဆာ (၁ ပါး)"
+      },
+      "theme": {
+        "color": "rose-amber",
+        "badge_bg": "bg-amber-500/15",
+        "badge_text": "text-amber-300",
+        "border": "border-amber-500/30"
+      },
+      "short_desc": {
+        "en": "Perplexed indecision about the Buddha, Dhamma, Saṅgha, and the law of kamma.",
+        "mm": "ဘုရား၊ တရား၊ သံဃာနှင့် ကံ-ကံ၏အကျိုးတို့အပေါ် မဆုံးဖြတ်နိုင်ဘဲ ယုံမှားသံသယဖြစ်ခြင်း။"
+      },
+      "definition": {
+        "en": "Doubt (vicikicchā) is spiritual skepticism and wavering that prevents firm conviction in the Triple Gem, training, and dependent origination.",
+        "mm": "ဝိစိကိစ္ဆာဟူသည် ရတနာသုံးပါး၊ သိက္ခာသုံးပါးနှင့် ပဋိစ္စသမုပ္ပါဒ်တရားတို့အပေါ် မဆုံးဖြတ်နိုင်ဘဲ တွေးတောယုံမှားခြင်းသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Doubting / wavering.",
+          "mm": "ယုံမှားတွေးတောခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Wavering back and forth.",
+          "mm": "တုန်လှုပ်ယိမ်းယိုင်စေခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Indecisiveness / taking various sides.",
+          "mm": "မဆုံးဖြတ်နိုင်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Unwise attention to matters of doubt.",
+          "mm": "ယုံမှားဖွယ်ရာ အာရုံတို့၌ အယောနိသောမနသိကာရ ဖြစ်ခြင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Standing at a fork in the road unable to decide which path leads home.",
+        "mm": "လမ်းခွတစ်ခုသို့ ရောက်နေသော်လည်း မည်သည့်လမ်းက မှန်ကန်ကြောင်း မဆုံးဖြတ်နိုင်ဘဲ တွေဝေရပ်တန့်နေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 1,
+        "count_121": 1,
+        "summary": {
+          "en": "1 Vicikicchāsahagata Momūha Citta (Citta 11)",
+          "mm": "ဝိစိကိစ္ဆာသဟဂုတ် မောမူစိတ် ၁ ပါး (စိတ်အမှတ် ၁၁)"
+        },
+        "citta_ids_89": [
+          11
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "pali": "Saddhā",
+      "pali_mm": "သဒ္ဓါ",
+      "en": "Faith / Confidence",
+      "mm": "သဒ္ဓါ (ယုံကြည်ကြည်လင်ခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Clarifies the mind and places reasoned confidence in the Triple Gem and kamma.",
+        "mm": "ရတနာသုံးပါးနှင့် ကံ-ကံ၏အကျိုးကို ယုံကြည်၍ စိတ်ကို ကြည်လင်စေသော သဘော။"
+      },
+      "definition": {
+        "en": "Faith (saddhā) is confident trust born of understanding, clarifying the mind of defilements and inspiring wholesome action.",
+        "mm": "သဒ္ဓါဟူသည် ရတနာသုံးပါး၏ ဂုဏ်ကျေးဇူးနှင့် ကံ-ကံ၏အကျိုးတို့ကို ယုံကြည်ခြင်းသဘောဖြစ်ပြီး စိတ်အညစ်အကြေးတို့ကို ကြည်လင်စေသည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Placing faith / trusting.",
+          "mm": "ယုံကြည်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Clarifying the mind (like a water-purifying gem) and setting forth.",
+          "mm": "စိတ်ကို ကြည်လင်စေခြင်းနှင့် ကုသိုလ်၌ ရှေ့ဆောင်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Non-fogginess / resolution.",
+          "mm": "စိတ်၏ ကြည်လင်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "An object to be inspired by (such as the Triple Gem) or hearing the true Dhamma.",
+          "mm": "ကြည်ညိုဖွယ်ရာ အာရုံ (သို့မဟုတ် သူတော်ကောင်းတရား နာကြားရခြင်း) လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a mythical water-clearing gem dropped into muddy water that makes all the silt settle, leaving the water crystal clear.",
+        "mm": "နောက်ကျိနေသော ရေထဲသို့ ပတ္တမြားရတနာ ထည့်လိုက်သည့်အခါ အနည်အနှစ်များ ထိုင်သွားပြီး ရေကြည်လင်သွားသကဲ့သို့ စိတ်ကို ကြည်လင်စေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "pali": "Sati",
+      "pali_mm": "သတိ",
+      "en": "Mindfulness",
+      "mm": "သတိ (အောက်မေ့သတိရခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Clear, non-floating presence of mind that guards against heedlessness.",
+        "mm": "ကုသိုလ်အာရုံကို မမေ့မလျော့ အောက်မေ့သတိရခြင်းနှင့် စိတ်ကို စောင့်ရှောက်ခြင်း သဘော။"
+      },
+      "definition": {
+        "en": "Mindfulness (sati) keeps the mind firmly anchored on wholesome objects without floating away into forgetfulness, guarding the sense doors.",
+        "mm": "သတိဟူသည် ကုသိုလ်ကောင်းမှုနှင့် အာရုံအပေါ်၌ မမေ့မလျော့ဘဲ စူးစိုက်အောက်မေ့ခြင်းသဘောဖြစ်ပြီး ဒွါရတို့ကို စောင့်ရှောက်ပေးသည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Not wobbling / not floating away from the object.",
+          "mm": "အာရုံ၌ မမေ့မလျော့ စူးစိုက်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Absence of confusion / non-forgetfulness.",
+          "mm": "မမေ့လျော့ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Guarding / confronting the objective field.",
+          "mm": "စောင့်ရှောက်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Strong perception (thirasaññā) or the four foundations of mindfulness.",
+          "mm": "မြဲမြံသော သညာ (သို့မဟုတ် သတိပဋ္ဌာန်တရား) လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a royal treasurer reminding the king of his treasures, or a gatekeeper screening everyone who enters a city.",
+        "mm": "မြို့တံခါးစောင့်က ဝင်ထွက်သူများကို စစ်ဆေးစောင့်ရှောက်သကဲ့သို့ မျက်စိ၊ နား စသော ဒွါရများမှ အကုသိုလ်မဝင်အောင် စောင့်ရှောက်ပေးခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "pali": "Hiri",
+      "pali_mm": "ဟိရီ",
+      "en": "Moral Shame",
+      "mm": "ဟိရီ (မကောင်းမှုပြုရန် ရှက်ခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Inner disgust at evil rooted in self-respect; one of the two guardians of the world.",
+        "mm": "မိမိဂုဏ်သိက္ခာကို ငဲ့ညှာ၍ မကောင်းမှုကို စက်ဆုပ်ရှက်ရွံ့ခြင်း (လောကပါလတရား)။"
+      },
+      "definition": {
+        "en": "Moral shame (hiri) is inner revulsion toward bodily and verbal misconduct out of respect for one's own dignity and character.",
+        "mm": "ဟိရီဟူသည် မိမိ၏ အမျိုး၊ အသက်အရွယ်၊ ပညာဂုဏ်သိက္ခာတို့ကို လေးစားငဲ့ညှာ၍ မကောင်းမှုပြုရန် စက်ဆုပ်ရှက်ရွံ့ခြင်းသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Disgust at bodily and verbal misconduct.",
+          "mm": "မကောင်းမှု ဒုစရိုက်၌ စက်ဆုပ်ရှက်ရွံ့ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Not doing evil out of shame.",
+          "mm": "ရှက်ရွံ့၍ မကောင်းမှုကို မပြုခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Shrinking away from evil.",
+          "mm": "မကောင်းမှုမှ တွန့်ဆုတ်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Self-respect.",
+          "mm": "မိမိကိုယ်ကို လေးစားခြင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Refusing to tell a lie or cheat even when nobody is watching, because it is beneath your own dignity.",
+        "mm": "မည်သူမျှ မမြင်သည့်တိုင်အောင် 'ငါကဲ့သို့ လူတစ်ယောက်အနေဖြင့် ဤမကောင်းမှုကို မပြုသင့်' ဟု မိမိဂုဏ်သိက္ခာကို ထောက်ထား၍ ရှောင်ကြဉ်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "pali": "Ottappa",
+      "pali_mm": "ဩတ္တပ္ပ",
+      "en": "Moral Dread",
+      "mm": "ဩတ္တပ္ပ (မကောင်းမှုပြုရန် ကြောက်လန့်ခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Healthy fear of the painful results of evil; twin guardian of the world with hiri.",
+        "mm": "မကောင်းမှု၏ ဆိုးကျိုးအပြစ်နှင့် ပညာရှိတို့ ကဲ့ရဲ့မှုကို ကြောက်လန့်ခြင်း (လောကပါလတရား)။"
+      },
+      "definition": {
+        "en": "Moral dread (ottappa) is shrinking away from evil out of respect for others and fear of karmic suffering and blame.",
+        "mm": "ဩတ္တပ္ပဟူသည် မကောင်းမှုပြုလျှင် ခံစားရမည့် အပါယ်ဒုက္ခဆိုးကျိုးနှင့် သူတော်ကောင်းတို့ ကဲ့ရဲ့မှုတို့ကို ကြောက်လန့်ခြင်းသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Dread at misconduct.",
+          "mm": "မကောင်းမှု ဒုစရိုက်၌ ထိတ်လန့်ကြောက်ရွံ့ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Not doing evil out of fear of consequences.",
+          "mm": "အပြစ်ကို ကြောက်၍ မကောင်းမှုကို မပြုခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Shrinking back from evil.",
+          "mm": "မကောင်းမှုမှ နောက်ဆုတ်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Respect for others.",
+          "mm": "သူတစ်ပါးကို လေးစားခြင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Pulling one's hand away from a red-hot iron ball—recognizing the real harm that unethical actions bring.",
+        "mm": "ရဲရဲတောက် ပူနေသော သံတွေခဲကို မကိုင်ဝံ့ဘဲ လက်တွန့်ဆုတ်သကဲ့သို့ အကုသိုလ်အပြစ်ဒဏ်ကို ကြောက်ရွံ့ရှောင်ရှားခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "pali": "Alobha",
+      "pali_mm": "အလောဘ",
+      "en": "Non-Greed",
+      "mm": "အလောဘ (မတပ်မက် မစွဲလမ်းခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Non-attachment and generosity; one of the three wholesome roots.",
+        "mm": "အာရုံ၌ မတွယ်တာ မစွဲလမ်းခြင်းနှင့် စွန့်ကြဲပေးကမ်းလိုခြင်း (ကုသိုလ်ဟိတ်)။"
+      },
+      "definition": {
+        "en": "Non-greed (alobha) is detachment from objects and the positive virtue of generosity and renunciation.",
+        "mm": "အလောဘဟူသည် အာရုံတို့၌ တွယ်တာမက်မောမှု ကင်းခြင်းသဘောဖြစ်ပြီး ဒါနကုသိုလ်နှင့် စွန့်လွှတ်မှုတို့၏ အခြေခံအကြောင်းရင်းဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Mind's lack of desire / non-adherence to an object.",
+          "mm": "အာရုံ၌ မတပ်မက် မကပ်ငြိခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Not laying hold / letting go.",
+          "mm": "မစွဲလမ်း မသိမ်းပိုက်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Detachment / freedom.",
+          "mm": "မကပ်ငြိ လွတ်မြောက်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Wise attention (yoniso manasikāra).",
+          "mm": "ယောနိသောမနသိကာရ (သင့်တင့်လျောက်ပတ်စွာ နှလုံးသွင်းမှု) လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a drop of water rolling cleanly off a lotus leaf without sticking—sharing freely without clinging.",
+        "mm": "ကြာဖက်ပေါ်သို့ ရေစက်ကျသော်လည်း ကပ်ငြိမနေဘဲ လျှောကျသွားသကဲ့သို့ အာရုံ၌ မတွယ်တာဘဲ စွန့်လွှတ်ပေးကမ်းနိုင်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "pali": "Adosa",
+      "pali_mm": "အဒေါသ",
+      "en": "Non-Hatred / Loving-Kindness",
+      "mm": "အဒေါသ (မပြစ်မှားခြင်း / မေတ္တာ)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Gentleness, goodwill, and loving-kindness (mettā); wholesome root.",
+        "mm": "မပြစ်မှား မကြမ်းတမ်းဘဲ နူးညံ့အေးချမ်းခြင်း၊ မေတ္တာထားခြင်း (ကုသိုလ်ဟိတ်)။"
+      },
+      "definition": {
+        "en": "Non-hatred (adosa) is absence of anger and the positive quality of friendliness and loving-kindness (mettā).",
+        "mm": "အဒေါသဟူသည် အမျက်ဒေါသ မထွက်ခြင်းသဘောဖြစ်ပြီး သတ္တဝါတို့အပေါ် ချမ်းသာစေလိုသော မေတ္တာတရား၏ တရားကိုယ်ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Lack of ferocity / non-opposing.",
+          "mm": "မကြမ်းတမ်း မခက်ထန်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Removing annoyance / cooling fever.",
+          "mm": "ရန်ငြိုးအာဃာတနှင့် ပူလောင်မှုကို ပယ်ဖျောက်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Agreeableness / coolness like the full moon.",
+          "mm": "လပြည့်ဝန်းကဲ့သို့ အေးချမ်းသာယာခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Wise attention (yoniso manasikāra).",
+          "mm": "ယောနိသောမနသိကာရလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Responding with patience and genuine goodwill when someone speaks harshly.",
+        "mm": "သူတစ်ပါးက ကြမ်းတမ်းစွာ ပြောဆိုလာသည့်တိုင်အောင် ဒေါသမထွက်ဘဲ သည်းခံအေးချမ်းစွာ မေတ္တာထားနိုင်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "pali": "Tatramajjhattatā",
+      "pali_mm": "တတြမဇ္ဈတ္တတာ",
+      "en": "Neutrality of Mind / Equanimity",
+      "mm": "တတြမဇ္ဈတ္တတာ (စိတ်ကို ညီမျှစွာ ထားခြင်း / ဥပေက္ခာ)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Balances consciousness and mental factors so none fall short or run to excess.",
+        "mm": "စိတ်စေတသိက်တို့ကို အလွန်အကျွံ မဖြစ်စေဘဲ အလယ်အလတ် ညီမျှအောင် ထိန်းညှိပေးသော သဘော။"
+      },
+      "definition": {
+        "en": "Neutrality of mind (tatramajjhattatā) keeps associated states balanced and impartial; when developed, it becomes the brahmavihāra of equanimity (upekkhā).",
+        "mm": "တတြမဇ္ဈတ္တတာဟူသည် ယှဉ်ဖက်စိတ်စေတသိက်တို့ကို အလျော့အတင်း မရှိဘဲ အလယ်အလတ် ညီမျှစွာ ဖြစ်စေသော ဥပေက္ခာဗြဟ္မဝိဟာရ၏ တရားကိုယ်ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Conveying consciousness and mental factors evenly.",
+          "mm": "စိတ်စေတသိက်တို့ကို ညီမျှစွာ ဆောင်ရွက်စေခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Preventing deficiency and excess / inhibiting partiality.",
+          "mm": "အယုတ်အလွန် မဖြစ်စေဘဲ ဘက်လိုက်မှုကို တားမြစ်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Neutrality / balance.",
+          "mm": "အလယ်အလတ် ညီမျှခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The associated states.",
+          "mm": "ယှဉ်ဖက်နာမ်တရားတို့လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a skilled charioteer watching evenly as well-trained horses run smoothly at the exact same pace.",
+        "mm": "ရထားထိန်းသည် အညီအမျှ ပြေးနေသော မြင်းများကို ကြာပွတ်မတို့ရဘဲ အသာအယာ ထိန်းကျောင်းလိုက်ပါသွားသကဲ့သို့ စိတ်ကို မျှတစွာ ထားနိုင်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "pali": "Kāyapassaddhi",
+      "pali_mm": "ကာယပဿဒ္ဓိ",
+      "en": "Tranquillity of Mental Body",
+      "mm": "ကာယပဿဒ္ဓိ (စေတသိက်တို့၏ ငြိမ်းအေးခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Quiets restlessness and feverishness in the concomitant mental factors.",
+        "mm": "စေတသိက်အပေါင်း (နာမ်ကာယ) ၏ ပူပန်လှုပ်ရှားမှုကို ငြိမ်းအေးစေသော သဘော။"
+      },
+      "definition": {
+        "en": "Tranquillity of the mental body (kāyapassaddhi) calms disturbance in the three mental aggregates (vedanā, saññā, saṅkhāra), opposing restlessness (uddhacca).",
+        "mm": "ကာယပဿဒ္ဓိဟူသည် ဝေဒနာ၊ သညာ၊ သင်္ခါရ ဟူသော စေတသိက်အပေါင်း (နာမ်ကာယ) တို့၏ ပူပန်လှုပ်ရှားမှုကို ငြိမ်းအေးစေသော သဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Quieting disturbance of the mental factors.",
+          "mm": "စေတသိက်တို့၏ ပူပန်မှုကို ငြိမ်းအေးစေခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Crushing feverish restlessness of the mental body.",
+          "mm": "စေတသိက်တို့၏ တုန်လှုပ်ပူလောင်မှုကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Unwavering coolness of the mental factors.",
+          "mm": "စေတသိက်တို့၏ ငြိမ်သက်အေးချမ်းခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The mental body (cetasikas).",
+          "mm": "စေတသိက်အပေါင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like stepping out of scorching midday sun into the cool shade of a great tree.",
+        "mm": "ပူပြင်းလှသော နေပူထဲမှ အေးမြသော သစ်ပင်ရိပ်အောက်သို့ ရောက်သွားသကဲ့သို့ စေတသိက်များ အေးချမ်းငြိမ်သက်သွားခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "pali": "Cittapassaddhi",
+      "pali_mm": "စိတ္တပဿဒ္ဓိ",
+      "en": "Tranquillity of Consciousness",
+      "mm": "စိတ္တပဿဒ္ဓိ (စိတ်၏ ငြိမ်းအေးခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Quiets agitation and feverishness in consciousness (citta) itself.",
+        "mm": "စိတ် (ဝိညာဏက္ခန္ဓာ) ၏ ပူပန်လှုပ်ရှားမှုကို ငြိမ်းအေးစေသော သဘော။"
+      },
+      "definition": {
+        "en": "Tranquillity of consciousness (cittapassaddhi) brings calm stillness to consciousness itself, paired always with kāyapassaddhi.",
+        "mm": "စိတ္တပဿဒ္ဓိဟူသည် စိတ်၏ ပူပန်တုန်လှုပ်မှုကို ငြိမ်းအေးစေသော သဘောဖြစ်ပြီး ကာယပဿဒ္ဓိနှင့် အမြဲအတူတကွ ဖြစ်ပေါ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Quieting disturbance of consciousness.",
+          "mm": "စိတ်၏ ပူပန်မှုကို ငြိမ်းအေးစေခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Crushing agitation of consciousness.",
+          "mm": "စိတ်၏ တုန်လှုပ်ပူလောင်မှုကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Unwavering coolness of consciousness.",
+          "mm": "စိတ်၏ ငြိမ်သက်အေးချမ်းခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Consciousness (citta).",
+          "mm": "စိတ်လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "The deep inner stillness felt when sitting peacefully in meditation or listening to soothing Dhamma.",
+        "mm": "တရားနာနေစဉ် သို့မဟုတ် ဘုရားရှိခိုးနေစဉ် စိတ်နှလုံး အေးချမ်းငြိမ်သက်နေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "pali": "Kāyalahutā",
+      "pali_mm": "ကာယလဟုတာ",
+      "en": "Lightness of Mental Body",
+      "mm": "ကာယလဟုတာ (စေတသိက်တို့၏ ပေါ့ပါးခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Removes sluggishness and heaviness in the mental factors, opposing thīna-middha.",
+        "mm": "စေတသိက်တို့၏ လေးလံထိုင်းမှိုင်းမှုကို ပယ်ဖျောက်၍ ပေါ့ပါးသွက်လက်စေသော သဘော။"
+      },
+      "definition": {
+        "en": "Lightness of the mental body (kāyalahutā) dispels heaviness in the cetasikas so they respond swiftly to wholesome tasks.",
+        "mm": "ကာယလဟုတာဟူသည် စေတသိက်အပေါင်းတို့၏ လေးလံထိုင်းမှိုင်းမှုကို ဖယ်ရှား၍ ပေါ့ပါးဖျတ်လတ်စေသော သဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Subsiding of heaviness in the mental factors.",
+          "mm": "စေတသိက်တို့၏ လေးလံမှု ငြိမ်းခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Crushing heaviness in the mental factors.",
+          "mm": "စေတသိက်တို့၏ လေးလံထိုင်းမှိုင်းမှုကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Non-sluggishness / buoyancy of mental factors.",
+          "mm": "စေတသိက်တို့၏ ပေါ့ပါးခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The mental body (cetasikas).",
+          "mm": "စေတသိက်အပေါင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like putting down a heavy backpack after a long uphill walk and feeling light and nimble.",
+        "mm": "လေးလံသော အထုပ်ကြီးကို ပခုံးပေါ်မှ ချလိုက်ရသကဲ့သို့ စိတ်အပေါင်း ပေါ့ပါးသွက်လက်နေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "pali": "Cittalahutā",
+      "pali_mm": "စိတ္တလဟုတာ",
+      "en": "Lightness of Consciousness",
+      "mm": "စိတ္တလဟုတာ (စိတ်၏ ပေါ့ပါးခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Removes heaviness in consciousness itself, giving agility in wholesome action.",
+        "mm": "စိတ်၏ လေးလံထိုင်းမှိုင်းမှုကို ပယ်ဖျောက်၍ ပေါ့ပါးသွက်လက်စေသော သဘော။"
+      },
+      "definition": {
+        "en": "Lightness of consciousness (cittalahutā) frees consciousness from dullness and mental inertia.",
+        "mm": "စိတ္တလဟုတာဟူသည် စိတ်၏ လေးလံမှုကို ပယ်ဖျောက်၍ ပေါ့ပါးဖျတ်လတ်စေသော သဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Subsiding of heaviness in consciousness.",
+          "mm": "စိတ်၏ လေးလံမှု ငြိမ်းခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Crushing heaviness in consciousness.",
+          "mm": "စိတ်၏ လေးလံထိုင်းမှိုင်းမှုကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Non-sluggishness of consciousness.",
+          "mm": "စိတ်၏ ပေါ့ပါးခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Consciousness (citta).",
+          "mm": "စိတ်လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Feeling alert, refreshed, and ready to engage in study or generosity without laziness.",
+        "mm": "မပျင်းမရိဘဲ ကုသိုလ်ကောင်းမှု ပြုလုပ်ရန် စိတ်အားထက်သန် ပေါ့ပါးနေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "pali": "Kāyamudutā",
+      "pali_mm": "ကာယမုဒုတာ",
+      "en": "Malleability of Mental Body",
+      "mm": "ကာယမုဒုတာ (စေတသိက်တို့၏ နူးညံ့ပျော့ပျောင်းခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Softens rigidity and stubbornness in the mental factors, opposing wrong view and conceit.",
+        "mm": "စေတသိက်တို့၏ ခက်ထန်တောင့်တင်းမှုကို ပယ်ဖျောက်၍ နူးညံ့ပျော့ပျောင်းစေသော သဘော။"
+      },
+      "definition": {
+        "en": "Malleability of the mental body (kāyamudutā) eliminates stiffness in the cetasikas so they yield smoothly to wholesome training.",
+        "mm": "ကာယမုဒုတာဟူသည် ဒိဋ္ဌိ၊ မာနတို့ကြောင့် ဖြစ်သော စေတသိက်တို့၏ ခက်ထန်တောင့်တင်းမှုကို ပယ်ဖျောက်၍ နူးညံ့ပျော့ပျောင်းစေသော သဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Subsiding of stiffness in the mental factors.",
+          "mm": "စေတသိက်တို့၏ ခက်ထန်တောင့်တင်းမှု ငြိမ်းခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Crushing stiffness in the mental factors.",
+          "mm": "စေတသိက်တို့၏ တောင့်တင်းမှုကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Non-resistance / suppleness of mental factors.",
+          "mm": "စေတသိက်တို့၏ နူးညံ့ပျော့ပျောင်းခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The mental body (cetasikas).",
+          "mm": "စေတသိက်အပေါင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like well-kneaded leather or soft gold that can be shaped easily without cracking.",
+        "mm": "ကောင်းစွာ နယ်ထားသော သားရေပျော့ကဲ့သို့ ခေါင်းမာခက်ထန်မှု မရှိဘဲ ဆုံးမလွယ် နူးညံ့ပျော့ပျောင်းနေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 40,
+      "pali": "Cittamudutā",
+      "pali_mm": "စိတ္တမုဒုတာ",
+      "en": "Malleability of Consciousness",
+      "mm": "စိတ္တမုဒုတာ (စိတ်၏ နူးညံ့ပျော့ပျောင်းခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Removes rigidity and stubbornness in consciousness itself.",
+        "mm": "စိတ်၏ ခက်ထန်တောင့်တင်းမှုကို ပယ်ဖျောက်၍ နူးညံ့ပျော့ပျောင်းစေသော သဘော။"
+      },
+      "definition": {
+        "en": "Malleability of consciousness (cittamudutā) makes consciousness receptive, humble, and adaptable to wholesome guidance.",
+        "mm": "စိတ္တမုဒုတာဟူသည် စိတ်၏ ခက်ထန်တောင့်တင်းမှုကို ပယ်ဖျောက်၍ နူးညံ့ပျော့ပျောင်းစေသော သဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Subsiding of stiffness in consciousness.",
+          "mm": "စိတ်၏ ခက်ထန်တောင့်တင်းမှု ငြိမ်းခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Crushing stiffness in consciousness.",
+          "mm": "စိတ်၏ တောင့်တင်းမှုကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Non-resistance of consciousness.",
+          "mm": "စိတ်၏ နူးညံ့ပျော့ပျောင်းခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Consciousness (citta).",
+          "mm": "စိတ်လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Accepting constructive advice gracefully instead of reacting with ego or stubbornness.",
+        "mm": "သူတစ်ပါး၏ ကောင်းသောအကြံဉာဏ်ကို မာန်မာနမထားဘဲ နူးညံ့စွာ လက်ခံနာယူနိုင်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "pali": "Kāyakammaññatā",
+      "pali_mm": "ကာယကမ္မညတာ",
+      "en": "Wieldiness of Mental Body",
+      "mm": "ကာယကမ္မညတာ (စေတသိက်တို့၏ အမှု၌ ခံ့ညားခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Makes mental factors workable and serviceable for wholesome tasks, opposing hindrances.",
+        "mm": "စေတသိက်တို့ကို ကုသိုလ်အမှုတို့၌ အသုံးပြုရန် အဆင်သင့် ခံ့ညားစေသော သဘော။"
+      },
+      "definition": {
+        "en": "Wieldiness of the mental body (kāyakammaññatā) overcomes unworkableness caused by the hindrances so the cetasikas function smoothly.",
+        "mm": "ကာယကမ္မညတာဟူသည် နီဝရဏတရားတို့ကြောင့် ဖြစ်သော စေတသိက်တို့၏ မခံ့မရပ်နိုင်မှုကို ပယ်ဖျောက်၍ ကုသိုလ်အမှု၌ ခံ့ညားအသုံးဝင်စေသော သဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Subsiding of unworkableness in the mental factors.",
+          "mm": "စေတသိက်တို့၏ မခံ့ညားမှု ငြိမ်းခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Crushing unworkableness in the mental factors.",
+          "mm": "စေတသိက်တို့၏ မခံ့မရပ်နိုင်မှုကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Success in making the mental factors an object of trust/workability.",
+          "mm": "စေတသိက်တို့၏ အမှု၌ ခံ့ညားခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The mental body (cetasikas).",
+          "mm": "စေတသိက်အပေါင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like refined gold that a goldsmith can easily forge into intricate jewelry.",
+        "mm": "ပန်းထိမ်ဆရာ စိတ်ကြိုက် လက်ဝတ်ရတနာ ပုံဖော်နိုင်သော ရွှေစင်ရွှေသားကဲ့သို့ ကုသိုလ်ကိစ္စတိုင်း၌ အသုံးချ၍ ကောင်းနေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "pali": "Cittakammaññatā",
+      "pali_mm": "စိတ္တကမ္မညတာ",
+      "en": "Wieldiness of Consciousness",
+      "mm": "စိတ္တကမ္မညတာ (စိတ်၏ အမှု၌ ခံ့ညားခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Makes consciousness workable, pliable, and ready for concentration and insight.",
+        "mm": "စိတ်ကို ကုသိုလ်အမှုတို့၌ အသုံးပြုရန် အဆင်သင့် ခံ့ညားစေသော သဘော။"
+      },
+      "definition": {
+        "en": "Wieldiness of consciousness (cittakammaññatā) brings optimal balance so consciousness can be applied effortlessly to wholesome work.",
+        "mm": "စိတ္တကမ္မညတာဟူသည် စိတ်၏ မခံ့မရပ်နိုင်မှုကို ပယ်ဖျောက်၍ သမထ၊ ဝိပဿနာ ကုသိုလ်အမှုတို့၌ ခံ့ညားစေသော သဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Subsiding of unworkableness in consciousness.",
+          "mm": "စိတ်၏ မခံ့ညားမှု ငြိမ်းခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Crushing unworkableness in consciousness.",
+          "mm": "စိတ်၏ မခံ့မရပ်နိုင်မှုကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Workability of consciousness.",
+          "mm": "စိတ်၏ အမှု၌ ခံ့ညားခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Consciousness (citta).",
+          "mm": "စိတ်လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "A clear, balanced mind that transitions smoothly from generosity to reflection or meditation.",
+        "mm": "ဒါန၊ သီလ၊ ဘာဝနာ ကုသိုလ်တရားများ ပွားများရာတွင် စိတ်က အလိုက်သင့် ပါဝင်နိုင်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "pali": "Kāyapāguññatā",
+      "pali_mm": "ကာယပါဂုညတာ",
+      "en": "Proficiency of Mental Body",
+      "mm": "ကာယပါဂုညတာ (စေတသိက်တို့၏ လေ့လာကျွမ်းကျင်ခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Health and competence of the mental factors, opposing lack of faith.",
+        "mm": "စေတသိက်တို့၏ မကျန်းမမာ နာမကျန်းဖြစ်မှုကို ပယ်ဖျောက်၍ ကျွမ်းကျင်ကျန်းမာစေသော သဘော။"
+      },
+      "definition": {
+        "en": "Proficiency of the mental body (kāyapāguññatā) is the healthy competence of the cetasikas, free from spiritual sickness.",
+        "mm": "ကာယပါဂုညတာဟူသည် အဿဒ္ဓိယ (မယုံကြည်မှု) စသော ရောဂါကင်း၍ စေတသိက်တို့ ကျန်းမာကျွမ်းကျင်စွာ ဖြစ်ခြင်းသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Healthiness of the mental factors.",
+          "mm": "စေတသိက်တို့၏ ကျန်းမာခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Crushing unhealthiness / sickness of the mental factors.",
+          "mm": "စေတသိက်တို့၏ မကျန်းမာမှုကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Absence of disability in the mental factors.",
+          "mm": "စေတသိက်တို့၏ ကျွမ်းကျင်လိမ္မာခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The mental body (cetasikas).",
+          "mm": "စေတသိက်အပေါင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Like a healthy, well-trained athlete performing effortlessly without fatigue.",
+        "mm": "ရောဂါကင်းရှင်း ကျန်းမာသန်စွမ်းသော လူတစ်ဦးကဲ့သို့ စေတသိက်များ ကျွမ်းကျင်သွက်လက်နေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "pali": "Cittapāguññatā",
+      "pali_mm": "စိတ္တပါဂုညတာ",
+      "en": "Proficiency of Consciousness",
+      "mm": "စိတ္တပါဂုညတာ (စိတ်၏ လေ့လာကျွမ်းကျင်ခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Health, competence, and skillfulness of consciousness itself.",
+        "mm": "စိတ်၏ မကျန်းမမာဖြစ်မှုကို ပယ်ဖျောက်၍ ကျွမ်းကျင်ကျန်းမာစေသော သဘော။"
+      },
+      "definition": {
+        "en": "Proficiency of consciousness (cittapāguññatā) is the wholesome vitality and competence of consciousness itself.",
+        "mm": "စိတ္တပါဂုညတာဟူသည် စိတ်၏ နာမကျန်းဖြစ်မှုကို ပယ်ဖျောက်၍ ကျန်းမာကျွမ်းကျင်စွာ ဖြစ်ခြင်းသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Healthiness of consciousness.",
+          "mm": "စိတ်၏ ကျန်းမာခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Crushing unhealthiness of consciousness.",
+          "mm": "စိတ်၏ မကျန်းမာမှုကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Absence of disability in consciousness.",
+          "mm": "စိတ်၏ ကျွမ်းကျင်လိမ္မာခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Consciousness (citta).",
+          "mm": "စိတ်လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Mental clarity and competence where wholesome thoughts arise naturally and effortlessly.",
+        "mm": "ကုသိုလ်စိတ်များ ဖြစ်ပွားရာတွင် ခက်ခဲပင်ပန်းမှုမရှိဘဲ ကျွမ်းကျင်ပိုင်နိုင်နေခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "pali": "Kāyujukatā",
+      "pali_mm": "ကာယုဇုကတာ",
+      "en": "Rectitude of Mental Body",
+      "mm": "ကာယုဇုကတာ (စေတသိက်တို့၏ ဖြောင့်မတ်ခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Uprightness and sincerity of the mental factors, opposing deceit and craftiness.",
+        "mm": "မာယာ၊ သာဌေယျ (ကောက်ကျစ်စဉ်းလဲမှု) ကို ပယ်ဖျောက်၍ စေတသိက်တို့ကို ဖြောင့်မတ်စေသော သဘော။"
+      },
+      "definition": {
+        "en": "Rectitude of the mental body (kāyujukatā) makes the cetasikas straight and honest, opposing crookedness and hypocrisy.",
+        "mm": "ကာယုဇုကတာဟူသည် လှည့်ပတ်ကောက်ကျစ်မှုကို ပယ်ဖျောက်၍ စေတသိက်အပေါင်းတို့ကို ဖြောင့်မတ်စေသော သဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Uprightness of the mental factors.",
+          "mm": "စေတသိက်တို့၏ ဖြောင့်မတ်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Crushing crookedness in the mental factors.",
+          "mm": "စေတသိက်တို့၏ ကောက်ကျစ်စဉ်းလဲမှုကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Non-crookedness / straightforwardness of mental factors.",
+          "mm": "စေတသိက်တို့၏ ဖြောင့်စင်းခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "The mental body (cetasikas).",
+          "mm": "စေတသိက်အပေါင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Being transparent and honest in motive without hidden agendas or pretense.",
+        "mm": "အတွင်းစိတ်နှင့် အပြင်အမူအရာ တစ်ထပ်တည်းကျပြီး ကောက်ကျစ်လှည့်စားမှု ကင်းစင်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 46,
+      "pali": "Cittujukatā",
+      "pali_mm": "စိတ္တုဇုကတာ",
+      "en": "Rectitude of Consciousness",
+      "mm": "စိတ္တုဇုကတာ (စိတ်၏ ဖြောင့်မတ်ခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "sobhanasadharana",
+        "pali": "Sobhanasādhāraṇa",
+        "en": "Beautiful Universals (19)",
+        "mm": "သောဘဏသာဓာရဏ (၁၉ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-emerald-500/15",
+        "badge_text": "text-emerald-300",
+        "border": "border-emerald-500/30"
+      },
+      "short_desc": {
+        "en": "Straightforwardness and integrity of consciousness itself.",
+        "mm": "စိတ်၏ ကောက်ကျစ်မှုကို ပယ်ဖျောက်၍ ဖြောင့်မတ်စေသော သဘော။"
+      },
+      "definition": {
+        "en": "Rectitude of consciousness (cittujukatā) is the moral integrity and directness of consciousness itself.",
+        "mm": "စိတ္တုဇုကတာဟူသည် စိတ်၏ ကောက်ကျစ်စဉ်းလဲမှုကို ပယ်ဖျောက်၍ ဖြောင့်မတ်စေသော သဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Uprightness of consciousness.",
+          "mm": "စိတ်၏ ဖြောင့်မတ်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Crushing crookedness in consciousness.",
+          "mm": "စိတ်၏ ကောက်ကျစ်စဉ်းလဲမှုကို ဖျက်ဆီးခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Non-crookedness of consciousness.",
+          "mm": "စိတ်၏ ဖြောင့်စင်းခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Consciousness (citta).",
+          "mm": "စိတ်လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Admitting a mistake honestly and keeping one's word without manipulation.",
+        "mm": "အမှားကို အမှားအတိုင်း ရိုးသားဖြောင့်မတ်စွာ ဝန်ခံပြောဆိုနိုင်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 59,
+        "count_121": 91,
+        "summary": {
+          "en": "All 59 / 91 Sobhana Cittas",
+          "mm": "သောဘဏစိတ် ၅၉ / ၉၁ ပါးလုံး"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "pali": "Sammāvācā",
+      "pali_mm": "သမ္မာဝါစာ",
+      "en": "Right Speech",
+      "mm": "သမ္မာဝါစာ (မှန်ကန်စွာ ပြောဆိုခြင်း / ဝစီဒုစရိုက်မှ ရှောင်ကြဉ်ခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "virati",
+        "pali": "Virati",
+        "en": "Abstinences (3)",
+        "mm": "ဝိရတီ (၃ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-amber-400/15",
+        "badge_text": "text-amber-300",
+        "border": "border-amber-400/30"
+      },
+      "short_desc": {
+        "en": "Deliberate abstinence from false, divisive, harsh, and frivolous speech.",
+        "mm": "မုသာဝါဒ၊ ပိသုဏဝါစာ၊ ဖရုသဝါစာ၊ သမ္ဖပ္ပလာပ ဟူသော ဝစီဒုစရိုက် ၄ ပါးမှ ရှောင်ကြဉ်ခြင်း။"
+      },
+      "definition": {
+        "en": "Right speech (sammāvācā) is the mental factor of abstaining from verbal misconduct when an occasion to speak wrongly arises.",
+        "mm": "သမ္မာဝါစာဟူသည် လိမ်လည်ပြောဆိုခြင်း၊ ကုန်းတိုက်ခြင်း၊ ကြမ်းတမ်းစွာဆဲဆိုခြင်း၊ အကျိုးမရှိ ပြိန်ဖျင်းသောစကား ပြောဆိုခြင်းတို့မှ ရှောင်ကြဉ်သော စေတသိက်ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Non-transgression in speech.",
+          "mm": "ဝစီဒုစရိုက်ကို မကျူးလွန်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Drawing back from verbal misconduct.",
+          "mm": "ဝစီဒုစရိုက်မှ ရှောင်ကြဉ်တွန့်ဆုတ်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Not committing verbal evil.",
+          "mm": "ဝစီဒုစရိုက် မပြုခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Faith, moral shame, moral dread, and fewness of wishes.",
+          "mm": "သဒ္ဓါ၊ ဟိရီ၊ ဩတ္တပ္ပ၊ အပ္ပိစ္ဆတာ စသော ဂုဏ်တို့လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Having an opportunity to cover up a mistake with a convenient lie, yet consciously choosing to tell the truth.",
+        "mm": "လိမ်ပြောလိုက်လျှင် အပြစ်လွတ်မည့် အခြေအနေ ကြုံတွေ့ရသော်လည်း သတိတရားဖြင့် လိမ်မပြောဘဲ ရှောင်ကြဉ်လိုက်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 16,
+        "count_121": 48,
+        "summary": {
+          "en": "16 / 48 Cittas (8 Mahākusala occasionally one at a time + 8 / 40 Lokuttara cittas invariably together)",
+          "mm": "စိတ် ၁၆ / ၄၈ ပါး (မဟာကုသိုလ် ၈ ပါး၌ အနိယတတစ်ပါးစီ + လောကုတ္တရာစိတ် ၈ / ၄၀ ၌ နိယတအတူ)"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 48,
+      "pali": "Sammākammanta",
+      "pali_mm": "သမ္မာကမ္မန္တ",
+      "en": "Right Action",
+      "mm": "သမ္မာကမ္မန္တ (မှန်ကန်စွာ ပြုလုပ်ခြင်း / ကာယဒုစရိုက်မှ ရှောင်ကြဉ်ခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "virati",
+        "pali": "Virati",
+        "en": "Abstinences (3)",
+        "mm": "ဝိရတီ (၃ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-amber-400/15",
+        "badge_text": "text-amber-300",
+        "border": "border-amber-400/30"
+      },
+      "short_desc": {
+        "en": "Deliberate abstinence from killing, stealing, and sexual misconduct.",
+        "mm": "ပါဏာတိပါတ၊ အဒိန္နာဒါန၊ ကာမေသုမိစ္ဆာစာရ ဟူသော ကာယဒုစရိုက် ၃ ပါးမှ ရှောင်ကြဉ်ခြင်း။"
+      },
+      "definition": {
+        "en": "Right action (sammākammanta) is the mental factor of abstaining from bodily misconduct when confronted with a temptation to act unethically.",
+        "mm": "သမ္မာကမ္မန္တဟူသည် သူ့အသက်သတ်ခြင်း၊ သူ့ဥစ္စာခိုးယူခြင်း၊ ကာမဂုဏ်တို့၌ မှားယွင်းစွာ ကျင့်ခြင်းတို့မှ ရှောင်ကြဉ်သော စေတသိက်ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Non-transgression in bodily action.",
+          "mm": "ကာယဒုစရိုက်ကို မကျူးလွန်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Drawing back from bodily misconduct.",
+          "mm": "ကာယဒုစရိုက်မှ ရှောင်ကြဉ်တွန့်ဆုတ်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Not committing bodily evil.",
+          "mm": "ကာယဒုစရိုက် မပြုခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Faith, moral shame, moral dread, and fewness of wishes.",
+          "mm": "သဒ္ဓါ၊ ဟိရီ၊ ဩတ္တပ္ပ စသော ဂုဏ်တို့လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Finding a dropped wallet full of cash and returning it intact rather than keeping it.",
+        "mm": "ပိုင်ရှင်မေ့ကျန်ခဲ့သော ပိုက်ဆံအိတ်ကို တွေ့သော်လည်း မယူဘဲ ရှောင်ကြဉ်၍ ပြန်ပေးလိုက်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 16,
+        "count_121": 48,
+        "summary": {
+          "en": "16 / 48 Cittas (8 Mahākusala occasionally one at a time + 8 / 40 Lokuttara cittas invariably together)",
+          "mm": "စိတ် ၁၆ / ၄၈ ပါး (မဟာကုသိုလ် ၈ ပါး၌ အနိယတတစ်ပါးစီ + လောကုတ္တရာစိတ် ၈ / ၄၀ ၌ နိယတအတူ)"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 49,
+      "pali": "Sammā-ājīva",
+      "pali_mm": "သမ္မာအာဇီဝ",
+      "en": "Right Livelihood",
+      "mm": "သမ္မာအာဇီဝ (မှန်ကန်စွာ အသက်မွေးခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "virati",
+        "pali": "Virati",
+        "en": "Abstinences (3)",
+        "mm": "ဝိရတီ (၃ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-amber-400/15",
+        "badge_text": "text-amber-300",
+        "border": "border-amber-400/30"
+      },
+      "short_desc": {
+        "en": "Abstaining from earning a living through deceit, harm, or unethical trades.",
+        "mm": "မတရားသော အသက်မွေးဝမ်းကျောင်းမှု (မိစ္ဆာဇီဝ) မှ ရှောင်ကြဉ်ခြင်း။"
+      },
+      "definition": {
+        "en": "Right livelihood (sammā-ājīva) is refraining from improper ways of earning wealth—such as cheating with weights, fraud, or harmful trades.",
+        "mm": "သမ္မာအာဇီဝဟူသည် အသက်မွေးဝမ်းကျောင်းမှုအတွက် လိမ်လည်ခြင်း၊ အလေးတင်းတောင်း ခိုးခြင်း၊ မတရားကုန်သွယ်ခြင်းတို့မှ ရှောင်ကြဉ်သော စေတသိက်ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Non-transgression in matters of livelihood.",
+          "mm": "မိစ္ဆာဇီဝကို မကျူးလွန်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Drawing back from wrong livelihood.",
+          "mm": "မတရားသော အသက်မွေးမှုမှ ရှောင်ကြဉ်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Not engaging in wrong livelihood.",
+          "mm": "မတရား အသက်မွေးမှု မပြုခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Faith, moral shame, moral dread, and fewness of wishes.",
+          "mm": "သဒ္ဓါ၊ ဟိရီ၊ ဩတ္တပ္ပ စသော ဂုဏ်တို့လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "A merchant refusing to adulterate goods or overcharge customers even when easy profit could be made.",
+        "mm": "ကုန်သည်တစ်ဦးသည် အမြတ်များများရရန် ပစ္စည်းအတုအပ ရောနှောရောင်းချနိုင်သော်လည်း ကိုယ်ကျင့်သီလဖြင့် ရှောင်ကြဉ်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 16,
+        "count_121": 48,
+        "summary": {
+          "en": "16 / 48 Cittas (8 Mahākusala occasionally one at a time + 8 / 40 Lokuttara cittas invariably together)",
+          "mm": "စိတ် ၁၆ / ၄၈ ပါး (မဟာကုသိုလ် ၈ ပါး၌ အနိယတတစ်ပါးစီ + လောကုတ္တရာစိတ် ၈ / ၄၀ ၌ နိယတအတူ)"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": 50,
+      "pali": "Karuṇā",
+      "pali_mm": "ကရုဏာ",
+      "en": "Compassion",
+      "mm": "ကရုဏာ (သနားကြင်နာခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "appamanna",
+        "pali": "Appamaññā",
+        "en": "Illimitables (2)",
+        "mm": "အပ္ပမညာ (၂ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-teal-500/15",
+        "badge_text": "text-teal-300",
+        "border": "border-teal-500/30"
+      },
+      "short_desc": {
+        "en": "Heart quivering at the suffering of others and wishing to relieve their pain.",
+        "mm": "ဆင်းရဲဒုက္ခရောက်နေသော သတ္တဝါတို့ကို တွေ့မြင်ရ၍ သနားကြင်နာခြင်း သဘော။"
+      },
+      "definition": {
+        "en": "Compassion (karuṇā) is the wish to remove the suffering of afflicted beings; it opposes cruelty (vihiṃsā) and takes suffering beings as its object.",
+        "mm": "ကရုဏာဟူသည် ဆင်းရဲဒုက္ခရောက်နေသော သတ္တဝါတို့၏ ဒုက္ခကို ပယ်ဖျောက်ပေးလိုသော သနားကြင်နာမှုသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Promoting the removal of suffering in others.",
+          "mm": "သူတစ်ပါးတို့၏ ဆင်းရဲဒုက္ခကို ပယ်ဖျောက်ပေးလိုခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Not being able to bear others' suffering.",
+          "mm": "သူတစ်ပါး ဆင်းရဲနေသည်ကို သည်းမခံနိုင်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Non-cruelty.",
+          "mm": "မညှဉ်းဆဲ မနှိပ်စက်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Seeing helplessness in those overwhelmed by suffering.",
+          "mm": "ဆင်းရဲဒုက္ခ ဖိစီးခံနေရသူတို့၏ ကိုးကွယ်ရာမဲ့မှုကို မြင်ခြင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Seeing an injured stray animal or an elderly person struggling in the rain and stepping forward to help.",
+        "mm": "မိုးရေထဲတွင် ဒုက္ခရောက်နေသော သက်ကြီးရွယ်အိုတစ်ဦးကို မြင်တွေ့ရ၍ စိတ်မကောင်းဖြစ်ကာ ကူညီဖေးမပေးခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 28,
+        "count_121": 28,
+        "summary": {
+          "en": "28 Cittas (8 Mahākusala + 8 Mahākriyā + 12 Rūpāvacara First–Fourth Jhāna cittas — occasionally)",
+          "mm": "စိတ် ၂၈ ပါး (မဟာကုသိုလ် ၈ + မဟာကြိယာ ၈ + ပထမဈာန်မှ စတုတ္ထဈာန်အထိ ရူပါဝစရစိတ် ၁၂ - အနိယတ)"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          60,
+          61,
+          62,
+          63,
+          65,
+          66,
+          67,
+          68
+        ]
+      }
+    },
+    {
+      "id": 51,
+      "pali": "Muditā",
+      "pali_mm": "မုဒိတာ",
+      "en": "Appreciative Joy",
+      "mm": "မုဒိတာ (ဝမ်းမြောက်ဝမ်းသာဖြစ်ခြင်း)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "appamanna",
+        "pali": "Appamaññā",
+        "en": "Illimitables (2)",
+        "mm": "အပ္ပမညာ (၂ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-teal-500/15",
+        "badge_text": "text-teal-300",
+        "border": "border-teal-500/30"
+      },
+      "short_desc": {
+        "en": "Genuine gladness at the success and happiness of others; direct antidote to envy.",
+        "mm": "ချမ်းသာအောင်မြင်နေသော သတ္တဝါတို့ကို တွေ့မြင်ရ၍ ဝမ်းမြောက်ဝမ်းသာ ဖြစ်ခြင်း သဘော။"
+      },
+      "definition": {
+        "en": "Appreciative joy (muditā) is wholehearted rejoicing in others' prosperity and virtues, opposing envy (issā) and boredom/aversion (arati).",
+        "mm": "မုဒိတာဟူသည် ချမ်းသာကြီးပွား အောင်မြင်နေသော သတ္တဝါတို့ကို မြင်တွေ့ကြားသိရ၍ ဣဿာကင်းစွာ ဝမ်းမြောက်ဝမ်းသာ ဖြစ်ခြင်းသဘောဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Gladness at others' success.",
+          "mm": "သူတစ်ပါး စည်းစိမ်အောင်မြင်မှု၌ ဝမ်းမြောက်ခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Being unenvious.",
+          "mm": "မငြူစူ မမနာလိုခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Elimination of aversion / boredom (arati).",
+          "mm": "မမွေ့လျော် ပျင်းရိမှုကို ပယ်ဖျောက်ခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Seeing beings' success.",
+          "mm": "သတ္တဝါတို့၏ စည်းစိမ်ချမ်းသာကို မြင်ခြင်းလျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Genuinely celebrating a friend's graduation or promotion as if it were your own.",
+        "mm": "မိတ်ဆွေတစ်ဦး စာမေးပွဲ အောင်မြင်သည် သို့မဟုတ် လုပ်ငန်းအောင်မြင်သည်ကို ကြားရသည့်အခါ မိမိကိုယ်တိုင် အောင်မြင်သကဲ့သို့ လှိုက်လှိုက်လှဲလှဲ ဝမ်းသာပေးခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 28,
+        "count_121": 28,
+        "summary": {
+          "en": "28 Cittas (8 Mahākusala + 8 Mahākriyā + 12 Rūpāvacara First–Fourth Jhāna cittas — occasionally)",
+          "mm": "စိတ် ၂၈ ပါး (မဟာကုသိုလ် ၈ + မဟာကြိယာ ၈ + ပထမဈာန်မှ စတုတ္ထဈာန်အထိ ရူပါဝစရစိတ် ၁၂ - အနိယတ)"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          60,
+          61,
+          62,
+          63,
+          65,
+          66,
+          67,
+          68
+        ]
+      }
+    },
+    {
+      "id": 52,
+      "pali": "Paññindriya",
+      "pali_mm": "ပညိန္ဒြေ",
+      "en": "Wisdom Faculty",
+      "mm": "ပညိန္ဒြေ (အမှန်အတိုင်း ထိုးထွင်းသိမြင်ခြင်း / အမောဟ)",
+      "category": {
+        "id": "sobhana",
+        "pali": "Sobhana",
+        "en": "Beautiful",
+        "mm": "သောဘဏ"
+      },
+      "subgroup": {
+        "id": "pannindriya",
+        "pali": "Paññindriya",
+        "en": "Wisdom Faculty (1)",
+        "mm": "ပညိန္ဒြေ (၁ ပါး)"
+      },
+      "theme": {
+        "color": "emerald-gold",
+        "badge_bg": "bg-yellow-500/15",
+        "badge_text": "text-yellow-300",
+        "border": "border-yellow-500/30"
+      },
+      "short_desc": {
+        "en": "Penetrating understanding of phenomena as they truly are (impermanent, suffering, non-self).",
+        "mm": "ရုပ်နာမ်တရားတို့၏ အနိစ္စ၊ ဒုက္ခ၊ အနတ္တ သဘောမှန်ကို ထိုးထွင်းသိမြင်သော ပညာတရား။"
+      },
+      "definition": {
+        "en": "Wisdom faculty (paññindriya / amoha) is direct, penetrating insight into the true characteristics of phenomena, dispelling the darkness of delusion (moha).",
+        "mm": "ပညိန္ဒြေ (အမောဟ) ဟူသည် ရုပ်နာမ်သင်္ခါရတရားတို့၏ မမြဲခြင်း၊ ဆင်းရဲခြင်း၊ အစိုးမရခြင်း ဟူသော သဘောမှန်ကို ထိုးထွင်းသိမြင်သည့် ပညာစေတသိက်ဖြစ်သည်။"
+      },
+      "four_fold": {
+        "lakkhana": {
+          "en": "Penetrating the intrinsic nature of phenomena.",
+          "mm": "တရားတို့၏ သဘာဝလက္ခဏာကို ထိုးထွင်းသိခြင်းလက္ခဏာ။"
+        },
+        "rasa": {
+          "en": "Abolishing the darkness of delusion.",
+          "mm": "မောဟတည်းဟူသော အမိုက်မှောင်ကို ပယ်ဖျောက်ခြင်းကိစ္စ။"
+        },
+        "paccupatthana": {
+          "en": "Non-delusion / illumination like a bright lamp.",
+          "mm": "ဆီမီးရောင်ကဲ့သို့ မတွေဝေ ထွန်းလင်းခြင်းအဖြစ် ဉာဏ်၌ ထင်လာခြင်း။"
+        },
+        "padatthana": {
+          "en": "Concentration (samādhi) — 'He who is concentrated knows and sees things as they really are.'",
+          "mm": "သမာဓိ (တည်ကြည်မှု) လျှင် နီးစွာသောအကြောင်းရှိခြင်း။"
+        }
+      },
+      "everyday_example": {
+        "en": "Switching on a bright lamp inside a dark room—immediately illuminating every object clearly as it is.",
+        "mm": "မှောင်မိုက်နေသော အခန်းထဲသို့ မီးအိမ်ထွန်းညှိ ယူဆောင်လာသကဲ့သို့ အရာရာကို အရှိအတိုင်း ရှင်းရှင်းလင်းလင်း သိမြင်နိုင်ခြင်း ဖြစ်သည်။"
+      },
+      "associated_cittas": {
+        "count_89": 47,
+        "count_121": 79,
+        "summary": {
+          "en": "47 / 79 Ñāṇasampayutta Cittas (12 Kāmāvacara ñāṇasampayutta + 27 Mahaggata + 8 / 40 Lokuttara)",
+          "mm": "ဉာဏသမ္ပယုတ်စိတ် ၄၇ / ၇၉ ပါး (ကာမာဝစရဉာဏသမ္ပယုတ် ၁၂ + မဟဂ္ဂုတ် ၂၇ + လောကုတ္တရာ ၈ / ၄၀)"
+        },
+        "citta_ids_89": [
+          31,
+          32,
+          35,
+          36,
+          39,
+          40,
+          43,
+          44,
+          47,
+          48,
+          51,
+          52,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      }
+    }
+  ]
+}

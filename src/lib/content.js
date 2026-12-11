@@ -130,3 +130,12 @@ export function getRelatedParicchedas(id) {
     .map((number) => findPariccheda(number))
     .filter(Boolean);
 }
+
+export {
+  getEnrichedCitta,
+  getEnrichedCittaCounts,
+  getEnrichedCittas89,
+  getEnrichedCittas121,
+  getEnrichedSource,
+} from "./abhidhammaLoader";
+

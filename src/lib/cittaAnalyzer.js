@@ -1,4 +1,4 @@
-import { getParicchedaByNumber } from "./abhidhammaLoader";
+import { getEnrichedCitta, getParicchedaByNumber } from "./abhidhammaLoader";
 
 const CHAPTER_1 = getParicchedaByNumber(1);
 const CHAPTER_2 = getParicchedaByNumber(2);
@@ -358,6 +358,7 @@ function analyzeChoices(choice) {
   return {
     choice,
     flags,
+    enriched: getEnrichedCitta(choice.citta),
     properties: [
       { label: "ဝေဒနာ", value: vedanaLabel(flags) },
       { label: "ဟိတ်", value: hetuLabel(flags) },

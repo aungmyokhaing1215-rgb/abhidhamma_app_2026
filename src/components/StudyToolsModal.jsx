@@ -108,6 +108,11 @@ function SearchPanel({ onOpenChapter }) {
                 {entry.paliMyanmar && entry.paliRoman ? " · " : ""}
                 {entry.paliMyanmar}
               </span>
+              {entry.enriched?.definition?.mm ? (
+                <span className="myanmar-text mt-1 line-clamp-1 block text-[10px] text-slate-600">
+                  {entry.enriched.definition.mm}
+                </span>
+              ) : null}
             </span>
             <span className="flex shrink-0 flex-col items-end gap-1">
               <TypeBadge entry={entry} />
@@ -193,6 +198,11 @@ function FlashcardsPanel() {
             {card.chapter ? (
               <span className="myanmar-text mt-3 text-xs text-slate-500">
                 {card.chapter} · {card.typeLabel}
+              </span>
+            ) : null}
+            {card.definition ? (
+              <span className="myanmar-text mt-2 line-clamp-4 text-xs leading-relaxed text-slate-400">
+                {card.definition}
               </span>
             ) : null}
           </>

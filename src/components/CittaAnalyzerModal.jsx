@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import ModalShell from "./ModalShell";
+import CittaEnrichedDetails from "./CittaEnrichedDetails";
 import { analyzeCitta, getCittaChoices } from "../lib/cittaAnalyzer";
 import { toMyanmarDigits } from "../lib/content";
 
@@ -176,6 +177,8 @@ export default function CittaAnalyzerModal({ onClose }) {
                   />
                 ))}
               </div>
+
+              <CittaEnrichedDetails enriched={analysis.enriched} />
 
               <div className="rounded-2xl border border-slate-700/60 bg-slate-900/30 p-4">
                 <div className="flex flex-wrap items-end justify-between gap-2">

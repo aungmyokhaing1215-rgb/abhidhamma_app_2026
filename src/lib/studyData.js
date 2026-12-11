@@ -1,5 +1,7 @@
 import {
   getAllParicchedas,
+  getEnrichedCitta,
+  getEnrichedCittas89,
   getExamSummary,
   getParicchedaByNumber,
 } from "./abhidhammaLoader";
@@ -90,6 +92,9 @@ function buildSearchEntries() {
       if (seen.has(dedupeKey)) return;
       seen.add(dedupeKey);
 
+      const enriched =
+        chapter.number === 1 ? getEnrichedCitta(leaf) : null;
+
       entries.push({
         id: chapter.number + "-" + index,
         chapterNumber: chapter.number,
@@ -99,6 +104,7 @@ function buildSearchEntries() {
         myanmar,
         paliRoman,
         paliMyanmar,
+        enriched,
       });
     });
   }
@@ -144,6 +150,48 @@ function matchesFilter(entry, filter) {
   return entry.typeId === filter;
 }
 
+function enrichedSearchText(enriched) {
+  if (!enriched) return "";
+
+  const parts = [
+    enriched.definition?.mm,
+    enriched.definition?.en,
+    enriched.sphere?.mm,
+    enriched.sphere?.en,
+    enriched.sphere?.pali,
+    enriched.group?.mm,
+    enriched.group?.en,
+    enriched.group?.pali,
+    enriched.jati?.mm,
+    enriched.jati?.en,
+    enriched.jati?.pali,
+    enriched.feeling?.mm,
+    enriched.feeling?.en,
+    enriched.feeling?.pali,
+    enriched.association?.mm,
+    enriched.association?.en,
+    enriched.prompting?.mm,
+    enriched.prompting?.en,
+  ];
+
+  for (const list of [
+    enriched.roots,
+    enriched.arammana,
+    enriched.bhumi,
+  ]) {
+    for (const item of list?.items ?? []) {
+      parts.push(item.mm, item.pali, item.en);
+    }
+    parts.push(list?.noteMm, list?.note_mm);
+  }
+
+  for (const item of enriched.cetasikas?.items ?? []) {
+    parts.push(item.mm, item.pali, item.en);
+  }
+
+  return parts.filter(Boolean).join(" ");
+}
+
 export function searchTerms(query, filter = "all", limit = 30) {
   const needle = normalize(query);
   if (!needle) return [];
@@ -155,7 +203,12 @@ export function searchTerms(query, filter = "all", limit = 30) {
     if (!matchesFilter(entry, filter)) continue;
 
     const primary = normalize(
-      [entry.myanmar, entry.paliRoman, entry.paliMyanmar].join(" "),
+      [
+        entry.myanmar,
+        entry.paliRoman,
+        entry.paliMyanmar,
+        enrichedSearchText(entry.enriched),
+      ].join(" "),
     );
     const context = normalize(
       entry.chapterName + " " + entry.typeLabel + " " + entry.chapterNumber,
@@ -209,6 +262,8 @@ export function buildFlashcards(count = 12) {
       front: entry.paliRoman,
       frontMyanmar: entry.paliMyanmar,
       back: entry.myanmar || entry.paliMyanmar,
+      definition: entry.enriched?.definition?.mm ?? "",
+      definitionEn: entry.enriched?.definition?.en ?? "",
       chapter: entry.chapterName,
       typeLabel: entry.typeLabel,
       chapterNumber: entry.chapterNumber,
@@ -421,6 +476,35 @@ function buildMeaningQuestions() {
   });
 }
 
+function buildEnrichedDefinitionQuestions() {
+  const pool = getEnrichedCittas89().filter(
+    (entry) => entry.definition?.mm && entry.myanmar,
+  );
+  const picked = shuffle(pool).slice(0, 4);
+
+  return picked.map((entry, index) => {
+    const definition =
+      entry.definition.mm.length > 150
+        ? entry.definition.mm.slice(0, 150) + "…"
+        : entry.definition.mm;
+    const distractors = shuffle(
+      pool.filter((candidate) => candidate.id89 !== entry.id89),
+    )
+      .slice(0, 3)
+      .map((candidate) => candidate.myanmar);
+
+    return {
+      id: "enriched-definition-" + index,
+      prompt:
+        "အောက်ပါ ဖွင့်ဆိုချက်နှင့် ကိုက်ညီသော စိတ်ကို ရွေးပါ —\n“" +
+        definition +
+        "”",
+      options: buildOptions(entry.myanmar, distractors),
+      explanation: entry.myanmar + " — " + entry.definition.mm,
+    };
+  });
+}
+
 function buildChapterQuestions() {
   const pool = SEARCH_ENTRIES.filter(
     (entry) => entry.myanmar || entry.paliMyanmar || entry.paliRoman,
@@ -455,6 +539,7 @@ export function buildQuiz(count = 10) {
       ...buildCetasikaSetQuestions(),
       ...buildCetasikaGroupQuestions(),
       ...buildMeaningQuestions(),
+      ...buildEnrichedDefinitionQuestions(),
       ...buildChapterQuestions(),
     ]);
   }

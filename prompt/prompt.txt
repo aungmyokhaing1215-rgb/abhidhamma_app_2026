@@ -126,3 +126,28 @@ Finally, let's complete the remaining utility modals from the header bar and int
    - Ensure full mobile responsiveness (collapsible action bar on mobile, responsive grids).
 
 Provide the code for `UtilityModals.jsx` and the updated, complete `App.jsx`.
+
+--------------- 
+In `Abhidhamma_App`, integrate `src/lib/data/001_abhidhamma_cittas_89_121_enriched.json` into the existing codebase without breaking any currently working data or components.
+
+### Exact JSON Structure to Expect
+- Top-level keys include `source`, `counts` (`cittas_89_total`, `cittas_121_total`, `lokuttara_brief_count`, `lokuttara_expanded_5_jhana_count`, `total_entries_combined`, `cetasikas_total`), and `cittas_89` (array of citta objects).
+- Each citta object in `cittas_89` has:
+  - `id_89`, `id_121`, `pali`, `en`, `mm`
+  - Objects with `{ pali, en, mm }`: `sphere`, `group`, `jati`, `feeling`
+  - Arrays with `{ pali, en, mm }`: `roots`
+  - Objects with `{ en, mm }`: `association`, `prompting`, `definition`
+  - `cetasikas`: `{ count, pali: [...], en: [...], mm: [...] }`
+  - `ārammaṇa`: `{ pali: [...], en: [...], mm: [...], note_mm }` (note the macron keys `ārammaṇa` and `bhūmi`)
+  - `bhūmi`: `{ pali: [...], en: [...], mm: [...], note_mm }`
+
+### 1. Data & Logic Modules (`src/lib/`)
+- **`src/lib/abhidhammaLoader.js` & `src/lib/cittaAnalyzer.js`**: Import `001_abhidhamma_cittas_89_121_enriched.json` and expose clean helpers/normalized citta records keyed/matched by `id_89` (and `id_121` / Pali / Myanmar / English where helpful) while preserving all existing exports and function signatures so `1_citta_pariccheda_full_pali-v3.json` through `10_abhidhamma_9_chapters_exam_summary.json` and `matika.json` continue working seamlessly.
+- **`src/lib/studyData.js` & `src/lib/content.js`**: Surface enriched citta fields (`definition`, `cetasikas`, `ārammaṇa`, `bhūmi`, `roots`, `feeling`, `association`, `prompting`, `sphere`, `group`, `jati`, plus `note_mm`) safely without breaking existing chapter/study flows.
+
+### 2. UI Components (`src/components/`)
+- **`src/components/CittaAnalyzerModal.jsx`**: Display the enriched fields for the selected citta—including `definition` (`en`/`mm`), `cetasikas` (`count` + paired/listed `mm`, `pali`, `en`), `roots`, `feeling`, `association`, `prompting`, `sphere`, `group`, `jati`, and `ārammaṇa` / `bhūmi` (including `note_mm` when present). Guard every nested field with optional chaining / safe defaults so entries without all keys render cleanly.
+- **`src/components/ChapterExplorer.jsx` & `src/components/StudyToolsModal.jsx`**: Enrich matching citta entries and search/study items using the new fields while preserving Myanmar Pali / Romanized Pali toggling, font sizing, bookmarks, flashcards, and quizzes.
+
+### 3. Output Format
+- Provide complete, copy-pasteable updates per file (`src/lib/abhidhammaLoader.js`, `src/lib/cittaAnalyzer.js`, `src/lib/studyData.js`, `src/components/CittaAnalyzerModal.jsx`, and any other touched file), noting any assumptions if other arrays (such as `cittas_121` or `lokuttara`) are added later.

@@ -9,6 +9,7 @@ import samuccayaJson from "./data/7_samuccaya_pali_terms_data.json";
 import paccayaJson from "./data/8_paccaya_pariccheda_structured.json";
 import kammatthanaJson from "./data/9_kammatthana_pariccheda_structured.json";
 import examJson from "./data/10_abhidhamma_9_chapters_exam_summary.json";
+import enrichedCittaJson from "./data/001_abhidhamma_cittas_89_121_enriched.json";
 
 const CHAPTER_SOURCES = [
   cittaJson,
@@ -235,3 +236,190 @@ export function getExamPointsByChapter(number) {
     ? chapter.key_exam_points
     : [];
 }
+
+function pairEnrichedValues(lists) {
+  const pali = Array.isArray(lists?.pali) ? lists.pali : [];
+  const en = Array.isArray(lists?.en) ? lists.en : [];
+  const mm = Array.isArray(lists?.mm) ? lists.mm : [];
+  const length = Math.max(pali.length, en.length, mm.length);
+
+  return Array.from({ length }, (_, index) => ({
+    pali: pali[index] ?? "",
+    en: en[index] ?? "",
+    mm: mm[index] ?? "",
+  }));
+}
+
+function normalizeEnrichedCitta(entry) {
+  if (!entry || typeof entry !== "object") return null;
+
+  const cetasikas = entry.cetasikas ?? {};
+  const cetasikaItems = pairEnrichedValues(cetasikas);
+  const arammana = entry["ārammaṇa"] ?? entry.arammana ?? {};
+  const bhumi = entry["bhūmi"] ?? entry.bhumi ?? {};
+  const roots = entry.roots ?? {};
+
+  return {
+    ...entry,
+    id89: Number(entry.id_89) || null,
+    id121: Number(entry.id_121) || null,
+    paliRoman: entry.pali ?? "",
+    english: entry.en ?? "",
+    myanmar: entry.mm ?? "",
+    definition: entry.definition ?? { en: "", mm: "" },
+    cetasikas: {
+      ...cetasikas,
+      count:
+        Number(cetasikas.count) ||
+        Math.max(
+          Array.isArray(cetasikas.pali) ? cetasikas.pali.length : 0,
+          Array.isArray(cetasikas.en) ? cetasikas.en.length : 0,
+          Array.isArray(cetasikas.mm) ? cetasikas.mm.length : 0,
+        ),
+      items: cetasikaItems,
+    },
+    roots: {
+      ...roots,
+      items: pairEnrichedValues(roots),
+    },
+    arammana: {
+      ...arammana,
+      items: pairEnrichedValues(arammana),
+      noteMm: arammana.note_mm ?? "",
+    },
+    bhumi: {
+      ...bhumi,
+      items: pairEnrichedValues(bhumi),
+      noteMm: bhumi.note_mm ?? "",
+    },
+  };
+}
+
+const enrichedCittas89 = (
+  Array.isArray(enrichedCittaJson.cittas_89)
+    ? enrichedCittaJson.cittas_89
+    : []
+)
+  .map(normalizeEnrichedCitta)
+  .filter(Boolean);
+
+const enrichedCittas121 = (
+  Array.isArray(enrichedCittaJson.cittas_121)
+    ? enrichedCittaJson.cittas_121
+    : []
+)
+  .map(normalizeEnrichedCitta)
+  .filter(Boolean);
+
+const enrichedBy89 = new Map();
+const enrichedBy121 = new Map();
+const enrichedByPali = new Map();
+const enrichedByMm = new Map();
+const enrichedByEn = new Map();
+
+function normalizedLookup(value) {
+  return String(value ?? "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9\u1000-\u109f]+/g, "");
+}
+
+function indexEnrichedCitta(entry, preferExisting = true) {
+  if (!entry) return;
+  if (entry.id89 != null && !enrichedBy89.has(entry.id89)) {
+    enrichedBy89.set(entry.id89, entry);
+  }
+  if (entry.id121 != null && !enrichedBy121.has(entry.id121)) {
+    enrichedBy121.set(entry.id121, entry);
+  }
+
+  const pali = normalizedLookup(entry.paliRoman);
+  const mm = normalizedLookup(entry.myanmar);
+  const en = String(entry.english ?? "").trim().toLowerCase();
+
+  if (pali && (!preferExisting || !enrichedByPali.has(pali))) {
+    enrichedByPali.set(pali, entry);
+  }
+  if (mm && (!preferExisting || !enrichedByMm.has(mm))) {
+    enrichedByMm.set(mm, entry);
+  }
+  if (en && (!preferExisting || !enrichedByEn.has(en))) {
+    enrichedByEn.set(en, entry);
+  }
+}
+
+enrichedCittas89.forEach((entry) => indexEnrichedCitta(entry, true));
+enrichedCittas121.forEach((entry) => indexEnrichedCitta(entry, true));
+
+export function getEnrichedSource() {
+  return enrichedCittaJson.source ?? "";
+}
+
+export function getEnrichedCittaCounts() {
+  return {
+    ...(enrichedCittaJson.counts ?? {}),
+    loaded_89: enrichedCittas89.length,
+    loaded_121: enrichedCittas121.length,
+  };
+}
+
+export function getEnrichedCittas89() {
+  return enrichedCittas89;
+}
+
+export function getEnrichedCittas121() {
+  return enrichedCittas121;
+}
+
+export function getEnrichedCitta(value) {
+  if (value && typeof value === "object") {
+    if (value.id_121 != null) {
+      const by121 = enrichedBy121.get(Number(value.id_121));
+      if (by121) return by121;
+    }
+    if (value.id_89 != null) {
+      const by89 = enrichedBy89.get(Number(value.id_89));
+      if (by89) return by89;
+    }
+    if (value.id != null) {
+      const numericId = Number(value.id);
+      if (Number.isFinite(numericId)) {
+        return (
+          enrichedBy89.get(numericId) ??
+          enrichedBy121.get(numericId) ??
+          null
+        );
+      }
+    }
+
+    const pali = value.pali_roman ?? value.pali;
+    const mm = value.myanmar ?? value.mm;
+    const en = value.en;
+    if (pali) return getEnrichedCitta(String(pali));
+    if (mm) return getEnrichedCitta(String(mm));
+    if (en) return getEnrichedCitta(String(en));
+    return null;
+  }
+
+  const raw = String(value ?? "").trim();
+  if (!raw) return null;
+
+  if (/^\d+$/.test(raw)) {
+    const numericId = Number(raw);
+    return (
+      enrichedBy89.get(numericId) ??
+      enrichedBy121.get(numericId) ??
+      null
+    );
+  }
+
+  const normalized = normalizedLookup(raw);
+  return (
+    enrichedByPali.get(normalized) ??
+    enrichedByMm.get(normalized) ??
+    enrichedByEn.get(raw.toLowerCase()) ??
+    null
+  );
+}
+

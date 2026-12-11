@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { ArrowRightIcon, CloseIcon } from "./Icons";
-import { getParicchedaByNumber } from "../lib/abhidhammaLoader";
+import CittaEnrichedDetails from "./CittaEnrichedDetails";
+import { getEnrichedCitta, getParicchedaByNumber } from "../lib/abhidhammaLoader";
 import { toMyanmarDigits } from "../lib/content";
 import { BOOKMARK_KEY, notifyProgressChange } from "../lib/progress";
 
@@ -428,7 +429,7 @@ function NodeChildren({ node, depth = 0, onSelect, mode }) {
   );
 }
 
-function ItemDetail({ item, onClose }) {
+function ItemDetail({ item, enriched, onClose }) {
   useEffect(() => {
     const handleKeyDown = (event) => {
       if (event.key === "Escape") onClose();
@@ -514,6 +515,12 @@ function ItemDetail({ item, onClose }) {
             </div>
           ) : null}
         </dl>
+
+        {enriched ? (
+          <div className="mt-4">
+            <CittaEnrichedDetails enriched={enriched} compact />
+          </div>
+        ) : null}
 
         {extras.length ? (
           <div className="mt-4 border-t border-slate-700/60 pt-3">
@@ -849,6 +856,10 @@ export default function ChapterExplorer({ chapterNumber, onBack, onNavigate }) {
     chapter.number > 1 ? getParicchedaByNumber(chapter.number - 1) : null;
   const nextChapter =
     chapter.number < 9 ? getParicchedaByNumber(chapter.number + 1) : null;
+  const selectedEnriched =
+    chapter.number === 1 && selectedItem
+      ? getEnrichedCitta(selectedItem)
+      : null;
 
   const handleModeChange = (nextMode) => {
     setMode(nextMode);
@@ -1034,6 +1045,7 @@ export default function ChapterExplorer({ chapterNumber, onBack, onNavigate }) {
       {selectedItem ? (
         <ItemDetail
           item={selectedItem}
+          enriched={selectedEnriched}
           onClose={() => setSelectedItem(null)}
         />
       ) : null}

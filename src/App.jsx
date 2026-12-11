@@ -8,6 +8,7 @@ import CittaAnalyzerModal from "./components/CittaAnalyzerModal";
 import ConceptMapModal from "./components/ConceptMapModal";
 import StudyToolsModal from "./components/StudyToolsModal";
 import UtilityModals from "./components/UtilityModals";
+import CetasikaGuide from "./components/CetasikaGuide";
 import { findParamattha } from "./lib/content";
 import { getLearningProgress, PROGRESS_EVENT } from "./lib/progress";
 
@@ -184,6 +185,15 @@ export default function App() {
     setSelectedPariccheda(null);
   };
 
+  const handleAction = (id) => {
+    if (id === "guide") {
+      setActiveAction(null);
+      setView("cetasika-guide");
+      return;
+    }
+    setActiveAction(id);
+  };
+
   const openParamattha = (id) => {
     setSelectedParamattha(id);
     setView("paramattha");
@@ -207,7 +217,11 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <AppHeader onAction={setActiveAction} onHome={openDashboard} />
+      <AppHeader
+        onAction={handleAction}
+        onHome={openDashboard}
+        activeAction={view === "cetasika-guide" ? "guide" : activeAction}
+      />
 
       <main className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
         {view === "dashboard" ? (
@@ -228,6 +242,10 @@ export default function App() {
           />
         ) : null}
 
+        {view === "cetasika-guide" ? (
+          <CetasikaGuide onBack={openDashboard} />
+        ) : null}
+
         {view === "chapter" && selectedPariccheda ? (
           <ChapterExplorer
             key={selectedPariccheda}
@@ -238,7 +256,7 @@ export default function App() {
         ) : null}
       </main>
 
-      {activeAction === "analyzer" || activeAction === "guide" ? (
+      {activeAction === "analyzer" ? (
         <CittaAnalyzerModal onClose={closeModal} />
       ) : null}
 

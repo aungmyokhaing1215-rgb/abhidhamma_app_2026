@@ -137,5 +137,11 @@ export {
   getEnrichedCittas89,
   getEnrichedCittas121,
   getEnrichedSource,
+  getCetasikaById,
+  getCetasikaCategories,
+  getCetasikaCounts,
+  getCetasikaGuideData,
+  getCetasikaSubgroups,
+  getCetasikas,
 } from "./abhidhammaLoader";
 

@@ -17,13 +17,18 @@ const actions = [
   { id: "about", icon: "ℹ️", label: "အကြောင်း" },
 ];
 
-function ActionPill({ action, onAction }) {
+function ActionPill({ action, onAction, isActive = false }) {
   if (action.featured) {
     return (
       <button
         type="button"
         onClick={() => onAction(action.id)}
-        className="group inline-flex snap-start items-center gap-2 rounded-full bg-gradient-to-r from-gold-500 via-gold-400 to-amber-300 px-4 py-2.5 text-sm font-semibold text-slate-950 shadow-[0_10px_30px_-12px_rgba(234,179,8,0.9)] transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_36px_-10px_rgba(234,179,8,0.95)] active:translate-y-0"
+        aria-current={isActive ? "page" : undefined}
+        className={`group inline-flex snap-start items-center gap-2 rounded-full bg-gradient-to-r from-gold-500 via-gold-400 to-amber-300 px-4 py-2.5 text-sm font-semibold text-slate-950 shadow-[0_10px_30px_-12px_rgba(234,179,8,0.9)] transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_36px_-10px_rgba(234,179,8,0.95)] active:translate-y-0 ${
+          isActive
+            ? "ring-2 ring-gold-300/80 ring-offset-2 ring-offset-midnight"
+            : ""
+        }`}
       >
         <span aria-hidden="true" className="text-base leading-none">
           {action.icon}
@@ -43,7 +48,12 @@ function ActionPill({ action, onAction }) {
     <button
       type="button"
       onClick={() => onAction(action.id)}
-      className="inline-flex snap-start items-center gap-2 rounded-full border border-slate-700/70 bg-slate-800/50 px-3.5 py-2.5 text-sm text-slate-300 backdrop-blur-md transition duration-200 hover:-translate-y-0.5 hover:border-gold-500/40 hover:bg-slate-700/60 hover:text-white"
+      aria-current={isActive ? "page" : undefined}
+      className={`inline-flex snap-start items-center gap-2 rounded-full border px-3.5 py-2.5 text-sm backdrop-blur-md transition duration-200 hover:-translate-y-0.5 hover:bg-slate-700/60 hover:text-white ${
+        isActive
+          ? "border-gold-500/50 bg-gold-500/10 text-gold-300"
+          : "border-slate-700/70 bg-slate-800/50 text-slate-300 hover:border-gold-500/40"
+      }`}
     >
       <span aria-hidden="true" className="text-base leading-none">
         {action.icon}
@@ -58,7 +68,7 @@ function ActionPill({ action, onAction }) {
   );
 }
 
-export default function AppHeader({ onAction, onHome }) {
+export default function AppHeader({ onAction, onHome, activeAction = null }) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const handleAction = (id) => {
@@ -132,6 +142,7 @@ export default function AppHeader({ onAction, onHome }) {
               key={action.id}
               action={action}
               onAction={handleAction}
+              isActive={activeAction === action.id}
             />
           ))}
         </nav>

@@ -1,0 +1,663 @@
+{
+  "chapter": 3,
+  "id": "pakinnaka-pariccheda",
+  "title_my": "ပကိဏ်းပိုင်း",
+  "title_pali_my": "ပကိဏ္ဏကသင်္ဂဟ",
+  "title_pali_roman": "Pakiṇṇaka Saṅgaha",
+  "citta_reference_base": "cittas_89",
+  "summary_stats": [
+    { "key": "vedanas", "label_my": "ဝေဒနာ", "label_en": "Feelings", "count": 5 },
+    { "key": "hetus", "label_my": "ဟိတ်", "label_en": "Hetus", "count": 6 },
+    { "key": "kiccas", "label_my": "ကိစ္စ", "label_en": "Functions", "count": 14 },
+    { "key": "dvaras", "label_my": "ဒွါရ", "label_en": "Doors", "count": 6 },
+    { "key": "arammanas", "label_my": "အာရုံ", "label_en": "Objects", "count": 6 },
+    { "key": "vatthus", "label_my": "ဝတ္ထု", "label_en": "Bases", "count": 6 }
+  ],
+  "sections": [
+    {
+      "id": "vedana-sangaha",
+      "order": 1,
+      "title_my": "ဝေဒနာသင်္ဂဟ (ဝေဒနာ ၅ ပါး)",
+      "subtitle_pali_roman": "VEDANĀ SAṄGAHA (5)",
+      "description_my": "အာရုံ၏ အရသာကို ခံစားခြင်းသဘော (ဝေဒနာ) ကို ဣန္ဒြေအပြားအားဖြင့် ၅ ပါး ခွဲခြားပြခြင်း ဖြစ်သည်။",
+      "items": [
+        {
+          "id": "vedana-sukha",
+          "code": "VD-01",
+          "name_my": "သုခဝေဒနာ",
+          "pali_my": "သုခံ",
+          "pali_roman": "Sukhaṃ",
+          "meaning_my": "ကိုယ်၏ ချမ်းသာခြင်း ခံစားမှု",
+          "associated_citta_count": 1,
+          "associated_cittas_my": "ကုသလဝိပါက် ကာယဝိညာဏ်စိတ် ၁ ပါး",
+          "citta_ids": [24]
+        },
+        {
+          "id": "vedana-dukkha",
+          "code": "VD-02",
+          "name_my": "ဒုက္ခဝေဒနာ",
+          "pali_my": "ဒုက္ခံ",
+          "pali_roman": "Dukkhaṃ",
+          "meaning_my": "ကိုယ်၏ ဆင်းရဲခြင်း ခံစားမှု",
+          "associated_citta_count": 1,
+          "associated_cittas_my": "အကုသလဝိပါက် ကာယဝိညာဏ်စိတ် ၁ ပါး",
+          "citta_ids": [17]
+        },
+        {
+          "id": "vedana-somanassa",
+          "code": "VD-03",
+          "name_my": "သောမနဿဝေဒနာ",
+          "pali_my": "သောမနဿံ",
+          "pali_roman": "Somanassaṃ",
+          "meaning_my": "စိတ်၏ ချမ်းသာခြင်း ခံစားမှု",
+          "associated_citta_count": 62,
+          "associated_cittas_my": "သောမနဿသဟဂုတ်စိတ် ၆၂ ပါး (အကျဉ်း ၈၉ အရ ၄၆ ပါး / အကျယ် ၁၂၁ အရ ၆၂ ပါး)",
+          "citta_ids": [
+            1, 2, 3, 4,
+            26,
+            30,
+            31, 32, 33, 34,
+            39, 40, 41, 42,
+            47, 48, 49, 50,
+            55, 56, 57,
+            60, 61, 62,
+            65, 66, 67,
+            82, 83, 84, 85, 86, 87, 88, 89
+          ],
+          "note_89_vs_121": "JSON ဖိုင်ထဲရှိ cittas_89 တွင် feeling.pali ၌ 'Somanassa' ပါဝင်သော ID များကို ချိတ်ဆက်ထားပါသည်။"
+        },
+        {
+          "id": "vedana-domanassa",
+          "code": "VD-04",
+          "name_my": "ဒေါမနဿဝေဒနာ",
+          "pali_my": "ဒေါမနဿံ",
+          "pali_roman": "Domanassaṃ",
+          "meaning_my": "စိတ်၏ ဆင်းရဲခြင်း ခံစားမှု",
+          "associated_citta_count": 2,
+          "associated_cittas_my": "ဒေါသမူစိတ် ၂ ပါး",
+          "citta_ids": [9, 10]
+        },
+        {
+          "id": "vedana-upekkha",
+          "code": "VD-05",
+          "name_my": "ဥပေက္ခာဝေဒနာ",
+          "pali_my": "ဥပေက္ခာ",
+          "pali_roman": "Upekkhā",
+          "meaning_my": "ချမ်းသာဆင်းရဲ မဟုတ်သော အလယ်အလတ် ခံစားမှု (လျစ်လျူရှုခြင်း)",
+          "associated_citta_count": 55,
+          "associated_cittas_my": "ဥပေက္ခာသဟဂုတ်စိတ် ၅၅ ပါး (အကျဉ်း ၈၉ အရ ၃၉ ပါး / အကျယ် ၁၂၁ အရ ၅၅ ပါး)",
+          "citta_ids": [
+            5, 6, 7, 8, 11, 12,
+            13, 14, 15, 16, 18, 19,
+            20, 21, 22, 23, 25, 27,
+            28, 29,
+            35, 36, 37, 38,
+            43, 44, 45, 46,
+            51, 52, 53, 54,
+            59, 64, 69,
+            70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81
+          ],
+          "note_89_vs_121": "cittas_89 တွင် feeling.pali ၌ 'Upekkhā' ပါဝင်သော ID များကို ချိတ်ဆက်ထားပါသည်။"
+        }
+      ]
+    },
+    {
+      "id": "hetu-sangaha",
+      "order": 2,
+      "title_my": "ဟေတုသင်္ဂဟ (ဟိတ် ၆ ပါး)",
+      "subtitle_pali_roman": "HETU SAṄGAHA (6)",
+      "description_my": "စိတ်နှင့် စေတသိက်တို့ကို အမြစ်တွယ်သကဲ့သို့ ခိုင်မြဲစေသော အကြောင်းတရား (ဟိတ်) ၆ ပါး။",
+      "items": [
+        {
+          "id": "hetu-lobha",
+          "code": "HT-01",
+          "name_my": "လောဘဟိတ်",
+          "pali_my": "လောဘော",
+          "pali_roman": "Lobho",
+          "category_type": "akusala",
+          "meaning_my": "တပ်မက်ခြင်း / လိုချင်ခြင်း",
+          "associated_citta_count": 8,
+          "associated_cittas_my": "လောဘမူစိတ် ၈ ပါး",
+          "citta_ids": [1, 2, 3, 4, 5, 6, 7, 8]
+        },
+        {
+          "id": "hetu-dosa",
+          "code": "HT-02",
+          "name_my": "ဒေါသဟိတ်",
+          "pali_my": "ဒေါသော",
+          "pali_roman": "Doso",
+          "category_type": "akusala",
+          "meaning_my": "ပြစ်မှားခြင်း / စိတ်ဆိုးခြင်း / ကြမ်းတမ်းခြင်း",
+          "associated_citta_count": 2,
+          "associated_cittas_my": "ဒေါသမူစိတ် ၂ ပါး",
+          "citta_ids": [9, 10]
+        },
+        {
+          "id": "hetu-moha",
+          "code": "HT-03",
+          "name_my": "မောဟဟိတ်",
+          "pali_my": "မောဟော",
+          "pali_roman": "Moho",
+          "category_type": "akusala",
+          "meaning_my": "တွေဝေခြင်း / မသိခြင်း",
+          "associated_citta_count": 12,
+          "associated_cittas_my": "အကုသိုလ်စိတ် ၁၂ ပါးလုံး",
+          "citta_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+        },
+        {
+          "id": "hetu-alobha",
+          "code": "HT-04",
+          "name_my": "အလောဘဟိတ်",
+          "pali_my": "အလောဘော",
+          "pali_roman": "Alobho",
+          "category_type": "sobhana",
+          "meaning_my": "မတပ်မက်ခြင်း / စွန့်လွှတ်ပေးကမ်းခြင်း",
+          "associated_citta_count": 59,
+          "associated_cittas_my": "သဟိတ်ကုသိုလ်၊ သဟိတ်ဝိပါက်၊ သဟိတ်ကိရိယာစိတ်များ (စိတ် ၈၉ ပါးအရ ၅၉ စိတ် / သင်္ခါရ ၁၂၁ အရ ၉၁ စိတ်)",
+          "citta_ids": [
+            31, 32, 33, 34, 35, 36, 37, 38,
+            39, 40, 41, 42, 43, 44, 45, 46,
+            47, 48, 49, 50, 51, 52, 53, 54,
+            55, 56, 57, 58, 59,
+            60, 61, 62, 63, 64,
+            65, 66, 67, 68, 69,
+            70, 71, 72, 73,
+            74, 75, 76, 77,
+            78, 79, 80, 81,
+            82, 83, 84, 85, 86, 87, 88, 89
+          ]
+        },
+        {
+          "id": "hetu-adosa",
+          "code": "HT-05",
+          "name_my": "အဒေါသဟိတ်",
+          "pali_my": "အဒေါသော",
+          "pali_roman": "Adoso",
+          "category_type": "sobhana",
+          "meaning_my": "မပြစ်မှားခြင်း / မေတ္တာစိတ် / ကြည်လင်ခြင်း",
+          "associated_citta_count": 59,
+          "associated_cittas_my": "သဟိတ်ကုသိုလ်၊ သဟိတ်ဝိပါက်၊ သဟိတ်ကိရိယာစိတ်များ (စိတ် ၈၉ ပါးအရ ၅၉ စိတ် / သင်္ခါရ ၁၂၁ အရ ၉၁ စိတ်)",
+          "citta_ids": [
+            31, 32, 33, 34, 35, 36, 37, 38,
+            39, 40, 41, 42, 43, 44, 45, 46,
+            47, 48, 49, 50, 51, 52, 53, 54,
+            55, 56, 57, 58, 59,
+            60, 61, 62, 63, 64,
+            65, 66, 67, 68, 69,
+            70, 71, 72, 73,
+            74, 75, 76, 77,
+            78, 79, 80, 81,
+            82, 83, 84, 85, 86, 87, 88, 89
+          ]
+        },
+        {
+          "id": "hetu-amoha",
+          "code": "HT-06",
+          "name_my": "အမောဟဟိတ် (ပညာ)",
+          "pali_my": "အမောဟော (ပညာ)",
+          "pali_roman": "Amoho (Paññā)",
+          "category_type": "sobhana",
+          "meaning_my": "မတွေဝေခြင်း / သဘာဝအမှန်ကို သိမြင်ခြင်း",
+          "associated_citta_count": 47,
+          "associated_cittas_my": "ဉာဏသမ္ပယုတ်စိတ် ၄၇ ပါး (စိတ် ၈၉ ပါးအရ ၄၇ စိတ် / သင်္ခါရ ၁၂၁ အရ ၇၉ စိတ်)",
+          "citta_ids": [
+            31, 32, 35, 36,
+            39, 40, 43, 44,
+            47, 48, 51, 52,
+            55, 56, 57, 58, 59,
+            60, 61, 62, 63, 64,
+            65, 66, 67, 68, 69,
+            70, 71, 72, 73,
+            74, 75, 76, 77,
+            78, 79, 80, 81,
+            82, 83, 84, 85, 86, 87, 88, 89
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kicca-sangaha",
+      "order": 3,
+      "title_my": "ကိစ္စသင်္ဂဟ (ကိစ္စ ၁၄ ပါး)",
+      "subtitle_pali_roman": "KICCA SAṄGAHA (14)",
+      "description_my": "စိတ်တို့၏ ဆောင်ရွက်ဖွယ် အမှုကိစ္စ ၁၄ မျိုး ဖြစ်သည်။",
+      "items": [
+        {
+          "id": "kicca-patisandhi",
+          "code": "KC-01",
+          "name_my": "ပဋိသန္ဓေကိစ္စ",
+          "pali_my": "ပဋိသန္ဓိ",
+          "pali_roman": "Paṭisandhi",
+          "meaning_my": "ဘဝဟောင်းနှင့် ဘဝသစ်ကို ဆက်စပ်ပေးခြင်း (ဘဝသစ်၌ ရှေးဦးစွာ ဖြစ်ခြင်း)",
+          "associated_citta_count": 19,
+          "associated_cittas_my": "ဥပေက္ခာသန္တီရဏ ၂၊ မဟာဝိပါက် ၈၊ မဟဂ္ဂုတ်ဝိပါက် ၉ (ပေါင်း ၁၉ စိတ်)",
+          "citta_ids": [19, 27, 39, 40, 41, 42, 43, 44, 45, 46, 60, 61, 62, 63, 64, 74, 75, 76, 77]
+        },
+        {
+          "id": "kicca-bhavanga",
+          "code": "KC-02",
+          "name_my": "ဘဝင်ကိစ္စ",
+          "pali_my": "ဘဝင်္ဂံ",
+          "pali_roman": "Bhavaṅgaṃ",
+          "meaning_my": "ဘဝအစဉ် မပြတ်အောင် စောင့်ရှောက်ထိန်းသိမ်းခြင်း",
+          "associated_citta_count": 19,
+          "associated_cittas_my": "ပဋိသန္ဓေစိတ် ၁၉ ပါးပင် ဖြစ်သည်",
+          "citta_ids": [19, 27, 39, 40, 41, 42, 43, 44, 45, 46, 60, 61, 62, 63, 64, 74, 75, 76, 77]
+        },
+        {
+          "id": "kicca-avajjana",
+          "code": "KC-03",
+          "name_my": "အာဝဇ္ဇန်းကိစ္စ",
+          "pali_my": "အာဝဇ္ဇနံ",
+          "pali_roman": "Āvajjanaṃ",
+          "meaning_my": "အာရုံသစ်သို့ ရှေးရှုဆင်ခြင်ခြင်း (ဘဝင်အယဉ်ကို ဖြတ်တောက်ခြင်း)",
+          "associated_citta_count": 2,
+          "associated_cittas_my": "ပဉ္စဒွါရာဝဇ္ဇန်း ၁၊ မနောဒွါရာဝဇ္ဇန်း ၁ (ပေါင်း ၂ စိတ်)",
+          "citta_ids": [28, 29]
+        },
+        {
+          "id": "kicca-dassana",
+          "code": "KC-04",
+          "name_my": "ဒဿနကိစ္စ",
+          "pali_my": "ဒဿနံ",
+          "pali_roman": "Dassanaṃ",
+          "meaning_my": "အဆင်းရူပါရုံကို မြင်ခြင်း",
+          "associated_citta_count": 2,
+          "associated_cittas_my": "စက္ခုဝိညာဏ်ဒွေး (ကုသလဝိပါက် ၁၊ အကုသလဝိပါက် ၁)",
+          "citta_ids": [13, 20]
+        },
+        {
+          "id": "kicca-savana",
+          "code": "KC-05",
+          "name_my": "သဝနကိစ္စ",
+          "pali_my": "သဝနံ",
+          "pali_roman": "Savanaṃ",
+          "meaning_my": "အသံသဒ္ဒါရုံကို ကြားခြင်း",
+          "associated_citta_count": 2,
+          "associated_cittas_my": "သောတဝိညာဏ်ဒွေး ၂ ပါး",
+          "citta_ids": [14, 21]
+        },
+        {
+          "id": "kicca-ghayana",
+          "code": "KC-06",
+          "name_my": "ဃာယနကိစ္စ",
+          "pali_my": "ဃာယနံ",
+          "pali_roman": "Ghāyanaṃ",
+          "meaning_my": "အနံ့ဂန္ဓာရုံကို နမ်းရှူခြင်း (နံခြင်း)",
+          "associated_citta_count": 2,
+          "associated_cittas_my": "ဃာနဝိညာဏ်ဒွေး ၂ ပါး",
+          "citta_ids": [15, 22]
+        },
+        {
+          "id": "kicca-sayana",
+          "code": "KC-07",
+          "name_my": "သာယနကိစ္စ",
+          "pali_my": "သာယနံ",
+          "pali_roman": "Sāyanaṃ",
+          "meaning_my": "အရသာရသာရုံကို လျက်ခြင်း (သိခြင်း)",
+          "associated_citta_count": 2,
+          "associated_cittas_my": "ဇိဝှါဝိညာဏ်ဒွေး ၂ ပါး",
+          "citta_ids": [16, 23]
+        },
+        {
+          "id": "kicca-phusana",
+          "code": "KC-08",
+          "name_my": "ဖုသနကိစ္စ",
+          "pali_my": "ဖုသနံ",
+          "pali_roman": "Phusanaṃ",
+          "meaning_my": "အတွေ့အထိဖောဋ္ဌဗ္ဗာရုံကို ထိတွေ့ခြင်း",
+          "associated_citta_count": 2,
+          "associated_cittas_my": "ကာယဝိညာဏ်ဒွေး ၂ ပါး",
+          "citta_ids": [17, 24]
+        },
+        {
+          "id": "kicca-sampaticchana",
+          "code": "KC-09",
+          "name_my": "သမ္ပဋိစ္ဆိုင်းကိစ္စ",
+          "pali_my": "သမ္ပဋိစ္ဆနံ",
+          "pali_roman": "Sampaṭicchanaṃ",
+          "meaning_my": "ပဉ္စဝိညာဏ်တို့ မြင်/ကြားပြီးသော အာရုံကို လက်ခံခြင်း",
+          "associated_citta_count": 2,
+          "associated_cittas_my": "သမ္ပဋိစ္ဆိုန်းဒွေး ၂ ပါး",
+          "citta_ids": [18, 25]
+        },
+        {
+          "id": "kicca-santirana",
+          "code": "KC-10",
+          "name_my": "သန္တီရဏကိစ္စ",
+          "pali_my": "သန္တီရဏံ",
+          "pali_roman": "Santīraṇaṃ",
+          "meaning_my": "လက်ခံပြီးသော အာရုံကို စုံစမ်းစစ်ဆေးခြင်း",
+          "associated_citta_count": 3,
+          "associated_cittas_my": "သန္တီရဏစိတ် ၃ ပါး",
+          "citta_ids": [19, 26, 27]
+        },
+        {
+          "id": "kicca-votthapana",
+          "code": "KC-11",
+          "name_my": "ဝုဋ္ဌောကိစ္စ",
+          "pali_my": "ဝေါဋ္ဌဗ္ဗနံ",
+          "pali_roman": "Voṭṭhabbanaṃ",
+          "meaning_my": "အာရုံကို ကောင်း/မကောင်း ပိုင်းခြားဆုံးဖြတ်ခြင်း",
+          "associated_citta_count": 1,
+          "associated_cittas_my": "မနောဒွါရာဝဇ္ဇန်းစိတ် ၁ ပါး",
+          "citta_ids": [29]
+        },
+        {
+          "id": "kicca-javana",
+          "code": "KC-12",
+          "name_my": "ဇောကိစ္စ",
+          "pali_my": "ဇဝနံ",
+          "pali_roman": "Javanaṃ",
+          "meaning_my": "အာရုံ၏ အရသာကို အဟုန်ပြင်းစွာ ခံစားခြင်း (ကုသိုလ်/အကုသိုလ် ကံမြောက်ခြင်း)",
+          "associated_citta_count": 55,
+          "associated_cittas_my": "အကုသိုလ် ၁၂၊ ဟသိတုပ္ပါဒ် ၁၊ မဟာကုသိုလ် ၈၊ မဟာကိရိယာ ၈၊ မဟဂ္ဂုတ်ကုသိုလ်/ကိရိယာ ၁၈၊ လောကုတ္တရာ ၈ (ပေါင်း ၅၅ စိတ်)",
+          "citta_ids": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+            30,
+            31, 32, 33, 34, 35, 36, 37, 38,
+            47, 48, 49, 50, 51, 52, 53, 54,
+            55, 56, 57, 58, 59,
+            65, 66, 67, 68, 69,
+            70, 71, 72, 73,
+            78, 79, 80, 81,
+            82, 83, 84, 85, 86, 87, 88, 89
+          ],
+          "note_89_vs_121": "cittas_89 ရှိ သက်ဆိုင်ရာ ဇောစိတ် ID များ (အကုသိုလ် ၁၂ + ဟသိတုပ္ပါဒ် ၁ + မဟာကုသိုလ် ၈ + မဟာကြိယာ ၈ + ရူပ/အရူပ ကုသိုလ်/ကြိယာ ၁၈ + လောကုတ္တရာ ၈ = ၅၅ ပါး) ဖြစ်သည်။"
+        },
+        {
+          "id": "kicca-tadalambana",
+          "code": "KC-13",
+          "name_my": "တဒါရုံကိစ္စ",
+          "pali_my": "တဒါလမ္ဗနံ",
+          "pali_roman": "Tadālambanaṃ",
+          "meaning_my": "ဇောစိတ် ယူခဲ့သော အာရုံကိုပင် ဆက်လက်အာရုံပြုခြင်း",
+          "associated_citta_count": 11,
+          "associated_cittas_my": "သန္တီရဏ ၃၊ မဟာဝိပါက် ၈ (ပေါင်း ၁၁ စိတ်)",
+          "citta_ids": [19, 26, 27, 39, 40, 41, 42, 43, 44, 45, 46]
+        },
+        {
+          "id": "kicca-cuti",
+          "code": "KC-14",
+          "name_my": "စုတိကိစ္စ",
+          "pali_my": "စုတိ",
+          "pali_roman": "Cuti",
+          "meaning_my": "လက်ရှိဘဝမှ ရွေ့လျောခြင်း (သေဆုံးခြင်း)",
+          "associated_citta_count": 19,
+          "associated_cittas_my": "ပဋိသန္ဓေ၊ ဘဝင်ကိစ္စတပ်သော ဝိပါက်စိတ် ၁၉ ပါးပင် ဖြစ်သည်",
+          "citta_ids": [19, 27, 39, 40, 41, 42, 43, 44, 45, 46, 60, 61, 62, 63, 64, 74, 75, 76, 77]
+        }
+      ]
+    },
+    {
+      "id": "dvara-sangaha",
+      "order": 4,
+      "title_my": "ဒွါရသင်္ဂဟ (ဒွါရ ၆ ပါး)",
+      "subtitle_pali_roman": "DVĀRA SAṄGAHA (6)",
+      "description_my": "အာရုံနှင့် ဝီထိစိတ်တို့ ဆက်သွယ်ဝင်ထွက်ရာ တံခါးပေါက် ၆ ပါး ဖြစ်သည်။",
+      "items": [
+        {
+          "id": "dvara-cakkhu",
+          "code": "DV-01",
+          "name_my": "စက္ခုဒွါရ",
+          "pali_my": "စက္ခုဒွါရံ",
+          "pali_roman": "Cakkhudvāraṃ",
+          "meaning_my": "မျက်စိအကြည် (စက္ခုပသာဒရုပ်)",
+          "associated_citta_count": 46,
+          "associated_cittas_my": "စက္ခုဒွါရဝီထိစိတ် ၄၆ ပါး",
+          "citta_ids": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+            13, 18, 19, 20, 25, 26, 27, 28, 29,
+            31, 32, 33, 34, 35, 36, 37, 38,
+            39, 40, 41, 42, 43, 44, 45, 46,
+            47, 48, 49, 50, 51, 52, 53, 54
+          ],
+          "note_89_vs_121": "ကာမဝီထိစိတ် (အကုသိုလ် ၁၂ + စက္ခုဝိညာဏ် ၂ + သမ္ပဋိစ္ဆိုင်း ၂ + သန္တီရဏ ၃ + ပဉ္စဒွါရာဝဇ္ဇန်း ၁ + မနောဒွါရာဝဇ္ဇန်း ၁ + မဟာကုသိုလ် ၈ + မဟာဝိပါက် ၈ + မဟာကြိယာ ၈) = ၄၄ ပါး (သို့မဟုတ် ဟသိတုပ္ပါဒ်/အခြားကိစ္စအလိုက် ၄၆ ပါး)"
+        },
+        {
+          "id": "dvara-sota",
+          "code": "DV-02",
+          "name_my": "သောတဒွါရ",
+          "pali_my": "သောတဒွါရံ",
+          "pali_roman": "Sotadvāraṃ",
+          "meaning_my": "နားအကြည် (သောတပသာဒရုပ်)",
+          "associated_citta_count": 46,
+          "associated_cittas_my": "သောတဒွါရဝီထိစိတ် ၄၆ ပါး",
+          "citta_ids": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+            14, 18, 19, 21, 25, 26, 27, 28, 29,
+            31, 32, 33, 34, 35, 36, 37, 38,
+            39, 40, 41, 42, 43, 44, 45, 46,
+            47, 48, 49, 50, 51, 52, 53, 54
+          ]
+        },
+        {
+          "id": "dvara-ghana",
+          "code": "DV-03",
+          "name_my": "ဃာနဒွါရ",
+          "pali_my": "ဃာနဒွါရံ",
+          "pali_roman": "Ghānadvāraṃ",
+          "meaning_my": "နှာခေါင်းအကြည် (ဃာနပသာဒရုပ်)",
+          "associated_citta_count": 46,
+          "associated_cittas_my": "ဃာနဒွါရဝီထိစိတ် ၄၆ ပါး",
+          "citta_ids": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+            15, 18, 19, 22, 25, 26, 27, 28, 29,
+            31, 32, 33, 34, 35, 36, 37, 38,
+            39, 40, 41, 42, 43, 44, 45, 46,
+            47, 48, 49, 50, 51, 52, 53, 54
+          ]
+        },
+        {
+          "id": "dvara-jivha",
+          "code": "DV-04",
+          "name_my": "ဇိဝှါဒွါရ",
+          "pali_my": "ဇိဝှါဒွါရံ",
+          "pali_roman": "Jivhādvāraṃ",
+          "meaning_my": "လျှာအကြည် (ဇိဝှါပသာဒရုပ်)",
+          "associated_citta_count": 46,
+          "associated_cittas_my": "ဇိဝှါဒွါရဝီထိစိတ် ၄၆ ပါး",
+          "citta_ids": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+            16, 18, 19, 23, 25, 26, 27, 28, 29,
+            31, 32, 33, 34, 35, 36, 37, 38,
+            39, 40, 41, 42, 43, 44, 45, 46,
+            47, 48, 49, 50, 51, 52, 53, 54
+          ]
+        },
+        {
+          "id": "dvara-kaya",
+          "code": "DV-05",
+          "name_my": "ကာယဒွါရ",
+          "pali_my": "ကာယဒွါရံ",
+          "pali_roman": "Kāyadvāraṃ",
+          "meaning_my": "ကိုယ်အကြည် (ကာယပသာဒရုပ်)",
+          "associated_citta_count": 46,
+          "associated_cittas_my": "ကာယဒွါရဝီထိစိတ် ၄၆ ပါး",
+          "citta_ids": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+            17, 18, 19, 24, 25, 26, 27, 28, 29,
+            31, 32, 33, 34, 35, 36, 37, 38,
+            39, 40, 41, 42, 43, 44, 45, 46,
+            47, 48, 49, 50, 51, 52, 53, 54
+          ]
+        },
+        {
+          "id": "dvara-mano",
+          "code": "DV-06",
+          "name_my": "မနောဒွါရ",
+          "pali_my": "မနောဒွါရံ",
+          "pali_roman": "Manodvāraṃ",
+          "meaning_my": "ဘဝင်စိတ် (အထူးသဖြင့် ဘဝင်္ဂုပစ္ဆေဒ)",
+          "associated_citta_count": 67,
+          "associated_cittas_my": "မနောဒွါရဝီထိစိတ် ၆၇ ပါး (အကျယ် ၉၉ ပါး)",
+          "citta_ids": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+            29, 30,
+            31, 32, 33, 34, 35, 36, 37, 38,
+            47, 48, 49, 50, 51, 52, 53, 54,
+            55, 56, 57, 58, 59,
+            65, 66, 67, 68, 69,
+            70, 71, 72, 73,
+            78, 79, 80, 81,
+            82, 83, 84, 85, 86, 87, 88, 89
+          ],
+          "note_89_vs_121": "မနောဒွါရဝီထိစိတ် ၆၇ ပါးသည် အကျယ်စာရင်းအပေါ် အခြေခံပြီး cittas_89 ရှိ သက်ဆိုင်ရာ မနောဒွါရဝီထိစိတ် ID များကို ချိတ်ဆက်ထားပါသည်။"
+        }
+      ]
+    },
+    {
+      "id": "arammana-sangaha",
+      "order": 5,
+      "title_my": "အာရမ္မဏသင်္ဂဟ (အာရုံ ၆ ပါး)",
+      "subtitle_pali_roman": "ĀRAMMAṆA SAṄGAHA (6)",
+      "description_my": "စိတ်နှင့် စေတသိက်တို့ သိအပ်၊ ခံစားအပ်သော အာရုံ ၆ ပါး ဖြစ်သည်။",
+      "items": [
+        {
+          "id": "arammana-rupa",
+          "code": "AR-01",
+          "name_my": "ရူပါရုံ",
+          "pali_my": "ရူပါရမ္မဏံ",
+          "pali_roman": "Rūpārammaṇaṃ",
+          "meaning_my": "မျက်စိဖြင့် မြင်အပ်သော အဆင်းအာရုံ",
+          "citta_ids": [13, 20]
+        },
+        {
+          "id": "arammana-sadda",
+          "code": "AR-02",
+          "name_my": "သဒ္ဒါရုံ",
+          "pali_my": "သဒ္ဒါရမ္မဏံ",
+          "pali_roman": "Saddārammaṇaṃ",
+          "meaning_my": "နားဖြင့် ကြားအပ်သော အသံအာရုံ",
+          "citta_ids": [14, 21]
+        },
+        {
+          "id": "arammana-gandha",
+          "code": "AR-03",
+          "name_my": "ဂန္ဓာရုံ",
+          "pali_my": "ဂန္ဓာရမ္မဏံ",
+          "pali_roman": "Gandhārammaṇaṃ",
+          "meaning_my": "နှာခေါင်းဖြင့် နမ်းရှူအပ်သော အနံ့အာရုံ",
+          "citta_ids": [15, 22]
+        },
+        {
+          "id": "arammana-rasa",
+          "code": "AR-04",
+          "name_my": "ရသာရုံ",
+          "pali_my": "ရသာရမ္မဏံ",
+          "pali_roman": "Rasārammaṇaṃ",
+          "meaning_my": "လျှာဖြင့် လျက်အပ်သော အရသာအာရုံ",
+          "citta_ids": [16, 23]
+        },
+        {
+          "id": "arammana-photthabba",
+          "code": "AR-05",
+          "name_my": "ဖောဋ္ဌဗ္ဗာရုံ",
+          "pali_my": "ဖောဋ္ဌဗ္ဗာရမ္မဏံ",
+          "pali_roman": "Phoṭṭhabbārammaṇaṃ",
+          "meaning_my": "ကိုယ်ဖြင့် ထိတွေ့အပ်သော အတွေ့အထိအာရုံ (ပထဝီ၊ တေဇော၊ ဝါယော)",
+          "citta_ids": [17, 24]
+        },
+        {
+          "id": "arammana-dhamma",
+          "code": "AR-06",
+          "name_my": "ဓမ္မာရုံ",
+          "pali_my": "ဓမ္မာရမ္မဏံ",
+          "pali_roman": "Dhammārammaṇaṃ",
+          "meaning_my": "မနောဖြင့် ကြံစည်သိအပ်သော အာရုံ ၆ မျိုး (ပသာဒရုပ် ၅၊ သုခုမရုပ် ၁၆၊ စိတ် ၈၉၊ စေတသိက် ၅၂၊ နိဗ္ဗာန်၊ ပညတ်)",
+          "citta_ids": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+            29, 30,
+            31, 32, 33, 34, 35, 36, 37, 38,
+            47, 48, 49, 50, 51, 52, 53, 54,
+            55, 56, 57, 58, 59,
+            65, 66, 67, 68, 69,
+            70, 71, 72, 73,
+            78, 79, 80, 81,
+            82, 83, 84, 85, 86, 87, 88, 89
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vatthu-sangaha",
+      "order": 6,
+      "title_my": "ဝတ္ထုသင်္ဂဟ (ဝတ္ထု ၆ ပါး)",
+      "subtitle_pali_roman": "VATTHU SAṄGAHA (6)",
+      "description_my": "ကာမဘုံ၊ ရူပဘုံတို့၌ စိတ်နှင့် စေတသိက်တို့ မှီတွယ်ဖြစ်ပေါ်ရာ ရုပ်တရား ၆ ပါး ဖြစ်သည်။",
+      "items": [
+        {
+          "id": "vatthu-cakkhu",
+          "code": "VT-01",
+          "name_my": "စက္ခုဝတ္ထု",
+          "pali_my": "စက္ခုဝတ္ထု",
+          "pali_roman": "Cakkhuvatthu",
+          "meaning_my": "စက္ခုဝိညာဏ်စိတ် ၂ ပါး၏ မှီရာ စက္ခုပသာဒရုပ်",
+          "associated_citta_count": 2,
+          "citta_ids": [13, 20]
+        },
+        {
+          "id": "vatthu-sota",
+          "code": "VT-02",
+          "name_my": "သောတဝတ္ထု",
+          "pali_my": "သောတဝတ္ထု",
+          "pali_roman": "Sotavatthu",
+          "meaning_my": "သောတဝိညာဏ်စိတ် ၂ ပါး၏ မှီရာ သောတပသာဒရုပ်",
+          "associated_citta_count": 2,
+          "citta_ids": [14, 21]
+        },
+        {
+          "id": "vatthu-ghana",
+          "code": "VT-03",
+          "name_my": "ဃာနဝတ္ထု",
+          "pali_my": "ဃာနဝတ္ထု",
+          "pali_roman": "Ghānavatthu",
+          "meaning_my": "ဃာနဝိညာဏ်စိတ် ၂ ပါး၏ မှီရာ ဃာနပသာဒရုပ်",
+          "associated_citta_count": 2,
+          "citta_ids": [15, 22]
+        },
+        {
+          "id": "vatthu-jivha",
+          "code": "VT-04",
+          "name_my": "ဇိဝှါဝတ္ထု",
+          "pali_my": "ဇိဝှါဝတ္ထု",
+          "pali_roman": "Jivhāvatthu",
+          "meaning_my": "ဇိဝှါဝိညာဏ်စိတ် ၂ ပါး၏ မှီရာ ဇိဝှါပသာဒရုပ်",
+          "associated_citta_count": 2,
+          "citta_ids": [16, 23]
+        },
+        {
+          "id": "vatthu-kaya",
+          "code": "VT-05",
+          "name_my": "ကာယဝတ္ထု",
+          "pali_my": "ကာယဝတ္ထု",
+          "pali_roman": "Kāyavatthu",
+          "meaning_my": "ကာယဝိညာဏ်စိတ် ၂ ပါး၏ မှီရာ ကာယပသာဒရုပ်",
+          "associated_citta_count": 2,
+          "citta_ids": [17, 24]
+        },
+        {
+          "id": "vatthu-hadaya",
+          "code": "VT-06",
+          "name_my": "ဟဒယဝတ္ထု",
+          "pali_my": "ဟဒယဝတ္ထု",
+          "pali_roman": "Hadayavatthu",
+          "meaning_my": "မနောဓာတ် ၃ ပါးနှင့် မနောဝိညာဏဓာတ် ၇၆ ပါးတို့၏ မှီရာ နှလုံးအိမ်တွင်းရှိ ရုပ်",
+          "associated_citta_count": 79,
+          "citta_ids": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+            18, 19, 25, 26, 27, 28, 29, 30,
+            31, 32, 33, 34, 35, 36, 37, 38,
+            39, 40, 41, 42, 43, 44, 45, 46,
+            47, 48, 49, 50, 51, 52, 53, 54,
+            55, 56, 57, 58, 59,
+            60, 61, 62, 63, 64,
+            65, 66, 67, 68, 69,
+            82, 83, 84, 85, 86, 87, 88, 89
+          ],
+          "note_89_vs_121": "ရူပဘုံ၌ ဖြစ်သော စိတ်များ (အရူပဘုံစိတ် ၁၂ ပါး [70..81] နှင့် ပဉ္စဝိညာဏ် ၁၀ ပါး [13..17, 20..24] တို့မှလွဲ၍) ၏ `id_89` စာရင်းဖြစ်သည်။"
+        }
+      ]
+    }
+  ]
+}

@@ -10,6 +10,7 @@ import paccayaJson from "./data/8_paccaya_pariccheda_structured.json";
 import kammatthanaJson from "./data/9_kammatthana_pariccheda_structured.json";
 import examJson from "./data/10_abhidhamma_9_chapters_exam_summary.json";
 import enrichedCittaJson from "./data/001_abhidhamma_cittas_89_121_enriched.json";
+import enrichedCetasikaJson from "./data/002_abhidhamma_cetasikas_52_enriched.json";
 
 const CHAPTER_SOURCES = [
   cittaJson,
@@ -422,4 +423,133 @@ export function getEnrichedCitta(value) {
     null
   );
 }
+
+function normalizeCetasikaEntry(entry) {
+  if (!entry || typeof entry !== "object") return null;
+
+  return {
+    ...entry,
+    id: Number(entry.id) || null,
+    paliRoman: entry.pali ?? "",
+    paliMyanmar: entry.pali_mm ?? "",
+    english: entry.en ?? "",
+    myanmar: entry.mm ?? "",
+    category: entry.category ?? {
+      id: "",
+      pali: "",
+      en: "",
+      mm: "",
+    },
+    subgroup: entry.subgroup ?? {
+      id: "",
+      pali: "",
+      en: "",
+      mm: "",
+    },
+    theme: entry.theme ?? {},
+    shortDesc: entry.short_desc ?? { en: "", mm: "" },
+    definition: entry.definition ?? { en: "", mm: "" },
+    fourFold: entry.four_fold ?? {},
+    everydayExample: entry.everyday_example ?? { en: "", mm: "" },
+    associatedCittas: entry.associated_cittas ?? null,
+  };
+}
+
+const enrichedCetasikas = (
+  Array.isArray(enrichedCetasikaJson.cetasikas)
+    ? enrichedCetasikaJson.cetasikas
+    : []
+)
+  .map(normalizeCetasikaEntry)
+  .filter(Boolean);
+
+const cetasikaById = new Map(
+  enrichedCetasikas.map((entry) => [entry.id, entry]),
+);
+
+const baseCetasikaCategories = Array.isArray(enrichedCetasikaJson.categories)
+  ? enrichedCetasikaJson.categories
+  : [];
+
+const cetasikaCategories = baseCetasikaCategories
+  .filter((category) => Array.isArray(category.subgroups))
+  .map((category) => {
+    const categoryItems = enrichedCetasikas.filter(
+      (entry) => entry.category.id === category.id,
+    );
+    const subgroups = (category.subgroups ?? []).map((subgroup) => ({
+      ...subgroup,
+      count:
+        categoryItems.filter(
+          (entry) => entry.subgroup.id === subgroup.id,
+        ).length ||
+        Number(subgroup.count) ||
+        0,
+      items: categoryItems.filter(
+        (entry) => entry.subgroup.id === subgroup.id,
+      ),
+    }));
+
+    return {
+      ...category,
+      count: categoryItems.length || Number(category.count) || 0,
+      items: categoryItems,
+      subgroups,
+    };
+  });
+
+const cetasikaCounts = {
+  total: enrichedCetasikas.length,
+  annasamana:
+    enrichedCetasikas.filter(
+      (entry) => entry.category.id === "annasamana",
+    ).length,
+  akusala:
+    enrichedCetasikas.filter((entry) => entry.category.id === "akusala")
+      .length,
+  sobhana:
+    enrichedCetasikas.filter((entry) => entry.category.id === "sobhana")
+      .length,
+};
+
+const cetasikaGuide = {
+  source: enrichedCetasikaJson.source ?? "",
+  chapter: enrichedCetasikaJson.chapter ?? {},
+  counts: cetasikaCounts,
+  categories: cetasikaCategories,
+  allCategories: baseCetasikaCategories,
+  cetasikas: enrichedCetasikas,
+  quizPresets: Array.isArray(enrichedCetasikaJson.quiz_presets)
+    ? enrichedCetasikaJson.quiz_presets
+    : [],
+};
+
+export function getCetasikaGuideData() {
+  return cetasikaGuide;
+}
+
+export function getCetasikaCounts() {
+  return cetasikaCounts;
+}
+
+export function getCetasikaCategories() {
+  return cetasikaCategories;
+}
+
+export function getCetasikas() {
+  return enrichedCetasikas;
+}
+
+export function getCetasikaById(id) {
+  if (id == null) return null;
+  return cetasikaById.get(Number(id)) ?? null;
+}
+
+export function getCetasikaSubgroups(categoryId) {
+  const category = cetasikaCategories.find(
+    (entry) => entry.id === categoryId,
+  );
+  return category?.subgroups ?? [];
+}
+
 

@@ -150,4 +150,41 @@ In `Abhidhamma_App`, integrate `src/lib/data/001_abhidhamma_cittas_89_121_enrich
 - **`src/components/ChapterExplorer.jsx` & `src/components/StudyToolsModal.jsx`**: Enrich matching citta entries and search/study items using the new fields while preserving Myanmar Pali / Romanized Pali toggling, font sizing, bookmarks, flashcards, and quizzes.
 
 ### 3. Output Format
-- Provide complete, copy-pasteable updates per file (`src/lib/abhidhammaLoader.js`, `src/lib/cittaAnalyzer.js`, `src/lib/studyData.js`, `src/components/CittaAnalyzerModal.jsx`, and any other touched file), noting any assumptions if other arrays (such as `cittas_121` or `lokuttara`) are added later.
+- Provide complete, copy-pasteable updates per file (`src/lib/abhidhammaLoader.js`, `src/lib/cittaAnalyzer.js`, `src/lib/studyData.js`, `src/components/CittaAnalyzerModal.jsx`, and any other touched file), noting any assumptions if other arrays (such as `cittas_121` or `lokuttara`)
+ are added later.
+
+ ---------------------
+ We are working on an existing React + Tailwind CSS project (`Abhidhamma_App`). Integrate the **"Citta & Cetasika Guide"** feature and detail modal into the existing codebase using `src/lib/data/002_abhidhamma_cetasikas_52_enriched.json` as the data source, while following the existing project conventions, component structure, and dark-mode visual design.
+
+### 1. Existing Project Context & File Conventions
+Respect the current structure in `src/`:
+- **Data file:** `src/lib/data/002_abhidhamma_cetasikas_52_enriched.json` (and align/load via `src/lib/abhidhammaLoader.js` if appropriate).
+- **Components:** `src/components/` (e.g., `AppHeader.jsx`, `ChapterExplorer.jsx`, `ConceptMapBanner.jsx`, `HeroBanner.jsx`, `Icons.jsx`, etc.)
+- **Modals:** `src/components/modals/` (e.g., `ModalShell.jsx`, `CittaAnalyzerModal.jsx`, `CittaEnrichedDetails.jsx`, `ConceptMapModal.jsx`, `StudyToolsModal.jsx`, `UtilityModals.jsx`)
+- **Styles & Entry:** `src/App.jsx`, `src/App.css`, `src/index.css`
+
+First, inspect `src/lib/data/002_abhidhamma_cetasikas_52_enriched.json`, `src/lib/abhidhammaLoader.js`, `src/App.jsx`, `src/components/AppHeader.jsx`, and `src/components/modals/ModalShell.jsx` so the new Cetasika guide and modal seamlessly match the existing keys, props, and styling patterns.
+
+### 2. Data Integration (`002_abhidhamma_cetasikas_52_enriched.json`)
+- Read and normalize all 52 Cetasikas from `src/lib/data/002_abhidhamma_cetasikas_52_enriched.json` without hardcoding duplicate data.
+- Group the items hierarchically by main category (`အညသမာန်းစေတသိက် ၁၃ ပါး` / Aññasamānacetasikā 13, `အကုသလစေတသိက် ၁၄ ပါး` / Akusalacetasikā 14, `သောဘဏစေတသိက် ၂၅ ပါး` / Sobhanacetasikā 25) and subcategories (such as `သဗ္ဗစိတ္တသာဓာရဏစေတသိက် ၇ ပါး` / Sabbacittasādhāraṇacetasikā 7), dynamically adapting to the exact field names present in `002_abhidhamma_cetasikas_52_enriched.json` (with safe fallbacks if a field is optional).
+
+### 3. UI & Layout Requirements (Tailwind CSS + Dark Theme)
+- **Top Navigation (`AppHeader.jsx` / Guide view):** Support selecting/activating the `Citta & Cetasika Guide` pill button with warm gold/amber highlight (`#FACC15` / `#EAB308`) and dark text on the deep navy/slate background (`#0B1120` / `#131B2E`).
+- **Summary Metrics Bar (`အနှစ်ချုပ် ကိန်းဂဏန်းများ`):** Display a rounded summary container at the top with Myanmar-numeral pills (`Total ၅၂`, `Annasamanacetasika ၁၃`, `Akusalacetasika ၁၄`, `Sobhanacetasika ၂၅`) derived dynamically from the JSON dataset. Clicking a pill can filter or scroll to that group.
+- **Nested Category & Subcategory Containers:** Use rounded containers with a `3px` solid gold (`#EAB308`) left border for main categories and subcategories, uppercase tracked Pali/English sub-labels, and a responsive 3-column grid (`grid-cols-1 md:grid-cols-2 lg:grid-cols-3`) for Cetasika cards.
+- **Cetasika Card:** Clickable dark card with subtle border, hover highlight, Myanmar Cetasika title, Pali Romanized subtitle, and a right arrow (`→`).
+
+### 4. Cetasika Detail Modal (`src/components/modals/`)
+- Create a dedicated modal component inside `src/components/modals/` (reusing `ModalShell.jsx` if consistent with other modals) that opens when clicking any Cetasika card.
+- Display:
+  - Top gold tag: `ရွေးချယ်ထားသော အချက်`
+  - Large Myanmar title (e.g., `ဖဿစေတသိက်`)
+  - `ပါဠိ (မြန်မာစာ)` (e.g., `ဖဿော`)
+  - `PALI (ROMAN)` (e.g., `Phasso`)
+  - `မြန်မာအဓိပ္ပာယ်` and any additional enriched fields available in `002_abhidhamma_cetasikas_52_enriched.json`.
+- Support closing via the top-right `×` button, backdrop click, or `Escape` key.
+
+### 5. Deliverables
+- List which existing files were updated and which new component/helper files were created.
+- Keep code clean, modular in React + Tailwind CSS, and free of runtime errors when `002_abhidhamma_cetasikas_52_enriched.json` is loaded.

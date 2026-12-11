@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0.0",
+  "file_name": "005_abhidhamma_vithimut_enriched.json",
+  "source": "A Comprehensive Manual of Abhidhamma (Bodhi, ed.) - Chapter III: Compendium of Particulars (Pakīṇṇakasaṅgahavibhāgo) — Functions & Vīthimutta (Rebirth-Linking, Life-Continuum, Death)",
+  "links": {
+    "cittas_file": "001_abhidhamma_cittas_89_121_enriched_3.json",
+    "cetasikas_file": "002_abhidhamma_cetasikas_52_enriched_3.json",
+    "join_keys": {
+      "citta": ["id_89", "id_121"],
+      "cetasika": "id"
+    }
+  },
+  "overview": {
+    "term_pali": "Vīthimutta",
+    "term_en": "Process-Freed / Outside Cognitive Process",
+    "term_mm": "ဝီထိမုတ် (ဝီထိစိတ်အစဉ်မှ လွတ်ကင်းသော စိတ်အခြေအနေ)",
+    "definition": {
+      "en": "In Abhidhamma, vīthimutta refers to consciousnesses and occurrences that stand outside an active perceptual or mind-door cognitive series (citta-vīthi)—chiefly rebirth-linking (paṭisandhi), the life-continuum (bhavaṅga), and death (cuti)—maintaining continuity of existence between cognitive processes.",
+      "mm": "အဘိဓမ္မာအရ ဝီထိမုတ်ဆိုသည်မှာ အာရုံအသစ်ကို ဝီထိစိတ်အစဉ်အဖြစ် ခွဲခြားသိမှတ်နေခြင်းမဟုတ်ဘဲ ဘဝအစဉ်ကို ထိန်းသိမ်းစောင့်ရှောက်သည့် ပဋိသန္ဓေ၊ ဘဝင်နှင့် စုတိ စသော စိတ်အခြေအနေများကို ဆိုလိုသည်။ ဝီထိစိတ်များ မဖြစ်ပွားချိန်နှင့် ဝီထိတစ်ခုနှင့်တစ်ခုအကြား ဘဝင်အဖြစ် တည်ရှိသည်။"
+    }
+  },
+  "vithimutta_functions": [
+    {
+      "id": "vm_fn_patisandhi",
+      "function_pali": "Paṭisandhi kicca",
+      "name_en": "Rebirth-Linking Function",
+      "name_mm": "ပဋိသန္ဓေကိစ္စ (ဘဝသစ်ကို ဆက်စပ်ပေးခြင်း)",
+      "stage_order": 1,
+      "definition": {
+        "en": "The function of linking a new existence with the preceding one at the moment of conception or rebirth, arising once at the beginning of a life span.",
+        "mm": "ဘဝသစ်၏ အစဖြစ်သော ပဋိသန္ဓေခဏ၌ ရှေးဘဝနှင့် ယခုဘဝသစ်ကို ဆက်စပ်ပေးသော စိတ်၏ လုပ်ငန်းကိစ္စဖြစ်သည်။ တစ်ဘဝလျှင် တစ်ကြိမ်သာ ဖြစ်ပေါ်သည်။"
+      },
+      "citta_refs": [
+        { "id_89": 19, "id_121": 19, "role_note_mm": "အကုသလဝိပါက် ဥပေက္ခာသဟဂုတ် သန္တီရဏ (အပါယ်ဘုံ ပဋိသန္ဓေ)" },
+        { "id_89": 27, "id_121": 27, "role_note_mm": "ကုသလဝိပါက် ဥပေက္ခာသဟဂုတ် သန္တီရဏ (သုဂတိအဟိတ် ပဋိသန္ဓေ)" },
+        { "id_89": 39, "id_121": 39, "role_note_mm": "မဟာဝိပါက် (၁) - ကာမသုဂတိ ပဋိသန္ဓေ" },
+        { "id_89": 40, "id_121": 40, "role_note_mm": "မဟာဝိပါက် (၂) - ကာမသုဂတိ ပဋိသန္ဓေ" },
+        { "id_89": 41, "id_121": 41, "role_note_mm": "မဟာဝိပါက် (၃) - ကာမသုဂတိ ပဋိသန္ဓေ" },
+        { "id_89": 42, "id_121": 42, "role_note_mm": "မဟာဝိပါက် (၄) - ကာမသုဂတိ ပဋိသန္ဓေ" },
+        { "id_89": 43, "id_121": 43, "role_note_mm": "မဟာဝိပါက် (၅) - ကာမသုဂတိ ပဋိသန္ဓေ" },
+        { "id_89": 44, "id_121": 44, "role_note_mm": "မဟာဝိပါက် (၆) - ကာမသုဂတိ ပဋိသန္ဓေ" },
+        { "id_89": 45, "id_121": 45, "role_note_mm": "မဟာဝိပါက် (၇) - ကာမသုဂတိ ပဋိသန္ဓေ" },
+        { "id_89": 46, "id_121": 46, "role_note_mm": "မဟာဝိပါက် (၈) - ကာမသုဂတိ ပဋိသန္ဓေ" },
+        { "id_89": 60, "id_121": 60, "role_note_mm": "ရူပါဝစရဝိပါက် ပထမဈာန် - ရူပဘုံ ပဋိသန္ဓေ" },
+        { "id_89": 61, "id_121": 61, "role_note_mm": "ရူပါဝစရဝိပါက် ဒုတိယဈာန် - ရူပဘုံ ပဋိသန္ဓေ" },
+        { "id_89": 62, "id_121": 62, "role_note_mm": "ရူပါဝစရဝိပါက် တတိယဈာန် - ရူပဘုံ ပဋိသန္ဓေ" },
+        { "id_89": 63, "id_121": 63, "role_note_mm": "ရူပါဝစရဝိပါက် စတုတ္ထဈာန် - ရူပဘုံ ပဋိသန္ဓေ" },
+        { "id_89": 64, "id_121": 64, "role_note_mm": "ရူပါဝစရဝိပါက် ပဉ္စမဈာန် - ရူပဘုံ ပဋိသန္ဓေ" }
+      ],
+      "cetasika_ids": [1, 2, 3, 4, 5, 6, 7]
+    },
+    {
+      "id": "vm_fn_bhavanga",
+      "function_pali": "Bhavaṅga kicca",
+      "name_en": "Life-Continuum Function",
+      "name_mm": "ဘဝင်ကိစ္စ (ဘဝအင်္ဂါကို ထိန်းသိမ်းစီးဆင်းခြင်း)",
+      "stage_order": 2,
+      "definition": {
+        "en": "The function that preserves the continuity of a given individual existence during life whenever no active thought-process (vīthi) is taking place, such as in dreamless sleep or between cognitive series.",
+        "mm": "တစ်ဘဝတာကာလအတွင်း ဝီထိစိတ်အစဉ်များ မဖြစ်ပွားချိန် (ဥပမာ - အိပ်ပျော်နေချိန်၊ ဝီထိတစ်ခုနှင့်တစ်ခုကြား) ၌ ဘဝအစဉ်မပြတ် စီးဆင်းထိန်းသိမ်းပေးသော စိတ်၏ လုပ်ငန်းကိစ္စဖြစ်သည်။"
+      },
+      "citta_refs": [
+        { "id_89": 19, "id_121": 19, "role_note_mm": "အကုသလဝိပါက် သန္တီရဏ ဘဝင်" },
+        { "id_89": 27, "id_121": 27, "role_note_mm": "ကုသလဝိပါက် ဥပေက္ခာသဟဂုတ် သန္တီရဏ ဘဝင်" },
+        { "id_89": 39, "id_121": 39, "role_note_mm": "မဟာဝိပါက် (၁) ဘဝင်" },
+        { "id_89": 40, "id_121": 40, "role_note_mm": "မဟာဝိပါက် (၂) ဘဝင်" },
+        { "id_89": 41, "id_121": 41, "role_note_mm": "မဟာဝိပါက် (၃) ဘဝင်" },
+        { "id_89": 42, "id_121": 42, "role_note_mm": "မဟာဝိပါက် (၄) ဘဝင်" },
+        { "id_89": 43, "id_121": 43, "role_note_mm": "မဟာဝိပါက် (၅) ဘဝင်" },
+        { "id_89": 44, "id_121": 44, "role_note_mm": "မဟာဝိပါက် (၆) ဘဝင်" },
+        { "id_89": 45, "id_121": 45, "role_note_mm": "မဟာဝိပါက် (၇) ဘဝင်" },
+        { "id_89": 46, "id_121": 46, "role_note_mm": "မဟာဝိပါက် (၈) ဘဝင်" },
+        { "id_89": 60, "id_121": 60, "role_note_mm": "ရူပါဝစရဝိပါက် ပထမဈာန် ဘဝင်" },
+        { "id_89": 61, "id_121": 61, "role_note_mm": "ရူပါဝစရဝိပါက် ဒုတိယဈာန် ဘဝင်" },
+        { "id_89": 62, "id_121": 62, "role_note_mm": "ရူပါဝစရဝိပါက် တတိယဈာန် ဘဝင်" },
+        { "id_89": 63, "id_121": 63, "role_note_mm": "ရူပါဝစရဝိပါက် စတုတ္ထဈာန် ဘဝင်" },
+        { "id_89": 64, "id_121": 64, "role_note_mm": "ရူပါဝစရဝိပါက် ပဉ္စမဈာန် ဘဝင်" }
+      ],
+      "cetasika_ids": [1, 2, 3, 4, 5, 6, 7]
+    },
+    {
+      "id": "vm_fn_cuti",
+      "function_pali": "Cuti kicca",
+      "name_en": "Death Function",
+      "name_mm": "စုတိကိစ္စ (လက်ရှိဘဝမှ ရွေ့လျားချုပ်ပျောက်ခြင်း)",
+      "stage_order": 3,
+      "definition": {
+        "en": "The function of departing or falling away from the present existence at the final moment of a life span, performed by the same type of resultant consciousness as paṭisandhi and bhavaṅga in that life.",
+        "mm": "တစ်ဘဝတာ၏ နောက်ဆုံးခဏ၌ လက်ရှိဘဝမှ ရွေ့လျားချုပ်ပျောက်သွားသော စိတ်၏ လုပ်ငန်းကိစ္စဖြစ်သည်။ ထိုဘဝ၏ ပဋိသန္ဓေ၊ ဘဝင်စိတ်နှင့် အမျိုးအစားတူ ဝိပါက်စိတ်ကသာ ပြုလုပ်သည်။"
+      },
+      "citta_refs": [
+        { "id_89": 19, "id_121": 19, "role_note_mm": "အကုသလဝိပါက် သန္တီရဏ စုတိ" },
+        { "id_89": 27, "id_121": 27, "role_note_mm": "ကုသလဝိပါက် ဥပေက္ခာသဟဂုတ် သန္တီရဏ စုတိ" },
+        { "id_89": 39, "id_121": 39, "role_note_mm": "မဟာဝိပါက် (၁) စုတိ" },
+        { "id_89": 40, "id_121": 40, "role_note_mm": "မဟာဝိပါက် (၂) စုတိ" },
+        { "id_89": 41, "id_121": 41, "role_note_mm": "မဟာဝိပါက် (၃) စုတိ" },
+        { "id_89": 42, "id_121": 42, "role_note_mm": "မဟာဝိပါက် (၄) စုတိ" },
+        { "id_89": 43, "id_121": 43, "role_note_mm": "မဟာဝိပါက် (၅) စုတိ" },
+        { "id_89": 44, "id_121": 44, "role_note_mm": "မဟာဝိပါက် (၆) စုတိ" },
+        { "id_89": 45, "id_121": 45, "role_note_mm": "မဟာဝိပါက် (၇) စုတိ" },
+        { "id_89": 46, "id_121": 46, "role_note_mm": "မဟာဝိပါက် (၈) စုတိ" },
+        { "id_89": 60, "id_121": 60, "role_note_mm": "ရူပါဝစရဝိပါက် ပထမဈာန် စုတိ" },
+        { "id_89": 61, "id_121": 61, "role_note_mm": "ရူပါဝစရဝိပါက် ဒုတိယဈာန် စုတိ" },
+        { "id_89": 62, "id_121": 62, "role_note_mm": "ရူပါဝစရဝိပါက် တတိယဈာန် စုတိ" },
+        { "id_89": 63, "id_121": 63, "role_note_mm": "ရူပါဝစရဝိပါက် စတုတ္ထဈာန် စုတိ" },
+        { "id_89": 64, "id_121": 64, "role_note_mm": "ရူပါဝစရဝိပါက် ပဉ္စမဈာန် စုတိ" }
+      ],
+      "cetasika_ids": [1, 2, 3, 4, 5, 6, 7]
+    }
+  ],
+  "vithimutta_cittas": [
+    {
+      "vithimutta_id": "vm_c_01",
+      "id_89": 19,
+      "id_121": 19,
+      "pali": "upekkhāsahagataṃ santīraṇacittaṃ",
+      "en": "Investigating consciousness accompanied by equanimity (unwholesome resultant)",
+      "mm": "အကုသလဝိပါက် ဥပေက္ခာသဟဂုတ် သန္တီရဏစိတ်",
+      "functions": ["paṭisandhi", "bhavaṅga", "cuti", "santīraṇa", "tadārammaṇa"],
+      "vithimutta_role": {
+        "en": "Acts as rebirth-linking, life-continuum, and death consciousness in the unhappy sense-sphere planes (apāya) when unwholesome kamma matures at rebirth.",
+        "mm": "အကုသိုလ်ကံအကျိုးပေး၍ အပါယ်ဘုံ (၄ ဘုံ) ၌ ဖြစ်ရသူတို့အတွက် ပဋိသန္ဓေ၊ ဘဝင်နှင့် စုတိကိစ္စတို့ကို ပြုလုပ်သည်။"
+      },
+      "definition": {
+        "en": "A rootless unwholesome-resultant investigating consciousness with neutral feeling (upekkhā); within the vīthimutta scope it sustains life-continuity in unfortunate planes.",
+        "mm": "ဥပေက္ခာဝေဒနာနှင့်ယှဉ်သော အကုသလဝိပါက် သန္တီရဏစိတ်ဖြစ်ပြီး ဝီထိမုတ်ပိုင်းတွင် အပါယ်ဘဝအစဉ်ကို ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိအဖြစ် တည်တံ့စေသည်။"
+      },
+      "cetasika_ids": [1, 2, 3, 4, 5, 6, 7]
+    },
+    {
+      "vithimutta_id": "vm_c_02",
+      "id_89": 26,
+      "id_121": 26,
+      "pali": "somanassasahagataṃ santīraṇacittaṃ",
+      "en": "Investigating consciousness accompanied by joy (wholesome resultant)",
+      "mm": "ကုသလဝိပါက် သောမနဿသဟဂုတ် သန္တီရဏစိတ်",
+      "functions": ["santīraṇa", "tadārammaṇa"],
+      "vithimutta_role": {
+        "en": "In the manual's kicca classification, somanassa-santīraṇa performs investigation and registration (tadārammaṇa), whereas upekkhā-santīraṇa (id_89: 27) serves as rootless happy-plane rebirth/bhavaṅga/cuti.",
+        "mm": "လုပ်ငန်းကိစ္စခွဲခြားချက်အရ သောမနဿသန္တီရဏသည် သန္တီရဏနှင့် တဒါရုံကိစ္စသာ ပြုပြီး သုဂတိအဟိတ် ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိကိစ္စကိုမူ ဥပေက္ခာသန္တီရဏ (id_89: 27) က ပြုလုပ်သည်။"
+      },
+      "definition": {
+        "en": "A rootless wholesome-resultant consciousness accompanied by joy (somanassa) that investigates an exceedingly desirable object; contrasted with equanimous santīraṇa in vīthimutta rebirth/bhavaṅga duty.",
+        "mm": "အလွန်နှစ်မြို့ဖွယ် အာရုံကို ဆင်ခြင်သော ကုသလဝိပါက် သောမနဿသဟဂုတ်စိတ်ဖြစ်ပြီး ဝီထိမုတ် ပဋိသန္ဓေ/ဘဝင်/စုတိပိုင်းတွင် ဥပေက္ခာသန္တီရဏနှင့် ကွဲပြားစွာ မှတ်သားရသည်။"
+      },
+      "cetasika_ids": [1, 2, 3, 4, 5, 6, 7]
+    },
+    {
+      "vithimutta_id": "vm_c_03",
+      "id_89": 27,
+      "id_121": 27,
+      "pali": "upekkhāsahagataṃ santīraṇacittaṃ",
+      "en": "Investigating consciousness accompanied by equanimity (wholesome resultant)",
+      "mm": "ကုသလဝိပါက် ဥပေက္ခာသဟဂုတ် သန္တီရဏစိတ်",
+      "functions": ["paṭisandhi", "bhavaṅga", "cuti", "santīraṇa", "tadārammaṇa"],
+      "vithimutta_role": {
+        "en": "Serves as rebirth-linking, life-continuum, and death consciousness for rootless fortunate beings (such as congenitally blind/deaf/disabled beings in happy planes).",
+        "mm": "သုဂတိဘုံ၌ အဟိတ်ပုဂ္ဂိုလ်အဖြစ် ဖြစ်ရသူတို့အတွက် ပဋိသန္ဓေ၊ ဘဝင်နှင့် စုတိကိစ္စတို့ကို ပြုလုပ်သည်။"
+      },
+      "definition": {
+        "en": "A rootless wholesome-resultant consciousness with equanimity (upekkhā) that functions as paṭisandhi, bhavaṅga, and cuti for rootless fortunate rebirths.",
+        "mm": "ဥပေက္ခာဝေဒနာနှင့်ယှဉ်သော ကုသလဝိပါက် သန္တီရဏစိတ်ဖြစ်ပြီး သုဂတိအဟိတ်ဘဝတို့၌ ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိအဖြစ် ဖြစ်ပေါ်သည်။"
+      },
+      "cetasika_ids": [1, 2, 3, 4, 5, 6, 7]
+    },
+    {
+      "vithimutta_id": "vm_c_04",
+      "id_89": 39,
+      "id_121": 39,
+      "pali": "somanassasahagataṃ ñāṇasampayutta asaṅkhārikamekaṃ",
+      "en": "One resultant sense-sphere consciousness, accompanied by joy, associated with knowledge, and unprompted.",
+      "mm": "မဟာဝိပါက်စိတ် - သောမနဿသဟဂုတ် ဉာဏသမ္ပယုတ် အသင်္ခါရိကစိတ်",
+      "functions": ["paṭisandhi", "bhavaṅga", "cuti", "tadārammaṇa"],
+      "vithimutta_role": {
+        "en": "Three-rooted (tihetuka) sense-sphere resultant performing rebirth-linking, life-continuum, and death in fortunate realms.",
+        "mm": "တိဟိတ်ကောင်းကျိုးဖြစ်သော မဟာဝိပါက်စိတ်အဖြစ် ကာမသုဂတိဘဝ၌ ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိကိစ္စ ပြုသည်။"
+      },
+      "definition": {
+        "en": "A beautiful sense-sphere resultant consciousness with joy, knowledge, and unprompted arising (3 roots), functioning in the vīthimutta sequence as paṭisandhi, bhavaṅga, and cuti.",
+        "mm": "သောမနဿဝေဒနာ၊ ဉာဏသမ္ပယုတ်၊ အသင်္ခါရိကတို့နှင့်ယှဉ်သော တိဟိတ်မဟာဝိပါက်စိတ်ဖြစ်ပြီး ဝီထိမုတ်အဖြစ် ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိကိစ္စတို့ကို ဆောင်ရွက်သည်။"
+      },
+      "cetasika_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33]
+    },
+    {
+      "vithimutta_id": "vm_c_05",
+      "id_89": 40,
+      "id_121": 40,
+      "pali": "somanassasahagataṃ ñāṇasampayutta sasaṅkhārikamekaṃ",
+      "en": "One resultant sense-sphere consciousness, accompanied by joy, associated with knowledge, and prompted.",
+      "mm": "မဟာဝိပါက်စိတ် - သောမနဿသဟဂုတ် ဉာဏသမ္ပယုတ် သသင်္ခါရိကစိတ်",
+      "functions": ["paṭisandhi", "bhavaṅga", "cuti", "tadārammaṇa"],
+      "vithimutta_role": {
+        "en": "Three-rooted prompted sense-sphere resultant serving as paṭisandhi, bhavaṅga, and cuti in fortunate rebirths.",
+        "mm": "သသင်္ခါရိကအားဖြင့် ဖြစ်သော တိဟိတ်မဟာဝိပါက်စိတ်အဖြစ် ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိကိစ္စ ပြုသည်။"
+      },
+      "definition": {
+        "en": "A beautiful sense-sphere resultant consciousness with joy, knowledge, and prompted arising (3 roots), functioning in the vīthimutta sequence as paṭisandhi, bhavaṅga, and cuti.",
+        "mm": "သောမနဿဝေဒနာ၊ ဉာဏသမ္ပယုတ်၊ သသင်္ခါရိကတို့နှင့်ယှဉ်သော တိဟိတ်မဟာဝိပါက်စိတ်ဖြစ်ပြီး ဝီထိမုတ်အဖြစ် ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိကိစ္စတို့ကို ဆောင်ရွက်သည်။"
+      },
+      "cetasika_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]
+    },
+    {
+      "vithimutta_id": "vm_c_06",
+      "id_89": 60,
+      "id_121": 60,
+      "pali": "1-jhana resultant consciousness of the fine-material sphere (rūpāvacaravipāka)",
+      "en": "One resultant fine-material-sphere consciousness of the first jhāna, accompanied by joy.",
+      "mm": "ရူပါဝစရဝိပါက် ပထမဈာန်စိတ် (သောမနဿသဟဂုတ်)",
+      "functions": ["paṭisandhi", "bhavaṅga", "cuti"],
+      "vithimutta_role": {
+        "en": "Fine-material jhāna resultant functioning exclusively as paṭisandhi, bhavaṅga, and cuti in its corresponding fine-material plane (without tadārammaṇa).",
+        "mm": "ရူပဘုံ၌ ပထမဈာန်ကံကြောင့် ဖြစ်ရသူတို့အတွက် ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိ (၃) မျိုးလုံးကို ပြုလုပ်သည်။ (တဒါရုံကိစ္စ မရှိပါ။)"
+      },
+      "definition": {
+        "en": "A first-jhāna fine-material resultant consciousness with joy; in the vīthimutta framework it performs rebirth-linking, life-continuum, and death in the fine-material sphere.",
+        "mm": "သောမနဿဝေဒနာနှင့်ယှဉ်သော ပထမဈာန် ရူပါဝစရဝိပါက်စိတ်ဖြစ်ပြီး ရူပဘုံဘဝအစဉ်၌ ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိကိစ္စတို့ကို ပြုလုပ်သည်။"
+      },
+      "cetasika_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33]
+    },
+    {
+      "vithimutta_id": "vm_c_07",
+      "id_89": 64,
+      "id_121": 64,
+      "pali": "5-jhana resultant consciousness of the fine-material sphere (rūpāvacaravipāka)",
+      "en": "One resultant fine-material-sphere consciousness of the fifth jhāna, accompanied by equanimity.",
+      "mm": "ရူပါဝစရဝိပါက် ပဉ္စမဈာန်စိတ် (ဥပေက္ခာသဟဂုတ်)",
+      "functions": ["paṭisandhi", "bhavaṅga", "cuti"],
+      "vithimutta_role": {
+        "en": "Fifth-jhāna fine-material resultant with equanimity, serving as paṭisandhi, bhavaṅga, and cuti in corresponding fine-material planes (including Vehapphala).",
+        "mm": "ဥပေက္ခာဝေဒနာနှင့်ယှဉ်သော ပဉ္စမဈာန် ရူပါဝစရဝိပါက်စိတ်ဖြစ်ပြီး သက်ဆိုင်ရာ ရူပဘုံ (ဝေဟပ္ဖိုလ် စသည်) ၌ ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိကိစ္စ ပြုသည်။"
+      },
+      "definition": {
+        "en": "A fifth-jhāna fine-material resultant consciousness accompanied by equanimity; in the vīthimutta framework it performs rebirth-linking, life-continuum, and death in the fine-material sphere.",
+        "mm": "ဥပေက္ခာဝေဒနာနှင့်ယှဉ်သော ပဉ္စမဈာန် ရူပါဝစရဝိပါက်စိတ်ဖြစ်ပြီး ရူပဘုံဘဝအစဉ်၌ ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိကိစ္စတို့ကို ပြုလုပ်သည်။"
+      },
+      "cetasika_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+    }
+  ]
+}

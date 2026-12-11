@@ -1,0 +1,432 @@
+{
+  "source": "A Comprehensive Manual of Abhidhamma (Bodhi, ed.) - Chapter IV: Compendium of the Cognitive Process (Vīthisaṅgahavibhāgo)",
+  "chapter": {
+    "number": 4,
+    "pali": "Vīthisaṅgahavibhāgo",
+    "en": "Compendium of the Cognitive Process",
+    "mm": "ဝီထိပိုင်း"
+  },
+  "linked_files": {
+    "cittas": "001_abhidhamma_cittas_89_121_enriched.json",
+    "cetasikas": "002_abhidhamma_cetasikas_52_enriched.json",
+    "pakinnaka": "003_abhidhamma_pakinnaka_enriched.json"
+  },
+  "vithi_stages": [
+    {
+      "stage_id": "VITHI_01",
+      "code": "atita_bhavanga",
+      "pali": "Atītabhavaṅga",
+      "en": "Past Bhavaṅga (Past Life-Continuum)",
+      "mm": "အတီတဘဝင် (လွန်သွားသော ဘဝင်စိတ်)",
+      "definition": {
+        "en": "The undisturbed stream of life-continuum consciousness flowing passively before an external sense-object impinges on a sense faculty; in a 17-moment sense-door process, the object's materiality (rūpa) has already persisted for one thought-moment here.",
+        "mm": "အာရုံတစ်ခု ဒွါရ၌ မထင်မီ ဖြစ်ပေါ်နေသော ပကတိ ဘဝင်စိတ်အစဉ်ဖြစ်သည်။ ရုပ်အာရုံ ၁၇ ခဏသက်တမ်းရှိသော ပဉ္စဒွါရဝီထိတွင် ဤအတီတဘဝင်ခဏ၌ ရုပ်အာရုံသည် တစ်ခဏ ကြာညောင်းပြီးဖြစ်သည်။"
+      },
+      "linked_ids": {
+        "citta_id_89": [39, 40, 41, 42, 43, 44, 45, 46, 19, 26, 27],
+        "citta_id_121": [39, 40, 41, 42, 43, 44, 45, 46, 19, 26, 27],
+        "cetasika_ids": [1, 2, 3, 4, 5, 6, 7],
+        "pakinnaka_refs": {
+          "kicca": "patisandhi_bhavanga_cuti",
+          "dvara": "dvāra_vimutta",
+          "vatthu": "hadaya_vatthu"
+        }
+      }
+    },
+    {
+      "stage_id": "VITHI_02",
+      "code": "bhavanga_calana",
+      "pali": "Bhavaṅgacalana",
+      "en": "Vibrating Bhavaṅga (Arresting/Vibrating Life-Continuum)",
+      "mm": "ဘဝင်္ဂစလန (လှုပ်ရှားသော ဘဝင်စိတ်)",
+      "definition": {
+        "en": "The moment when the passive bhavaṅga stream vibrates in response to an incoming object entering the sense-door or mind-door, signaling a disruption to the unbroken flow of life-continuum.",
+        "mm": "ဒွါရသို့ ကျရောက်လာသော အာရုံကြောင့် ငြိမ်သက်စွာ စီးဆင်းနေသော ဘဝင်စိတ်အစဉ် လှုပ်ရှားသွားသော ခဏဖြစ်သည်။"
+      },
+      "linked_ids": {
+        "citta_id_89": [39, 40, 41, 42, 43, 44, 45, 46, 19, 26, 27],
+        "citta_id_121": [39, 40, 41, 42, 43, 44, 45, 46, 19, 26, 27],
+        "cetasika_ids": [1, 2, 3, 4, 5, 6, 7],
+        "pakinnaka_refs": {
+          "kicca": "patisandhi_bhavanga_cuti",
+          "dvara": "dvāra_vimutta",
+          "vatthu": "hadaya_vatthu"
+        }
+      }
+    },
+    {
+      "stage_id": "VITHI_03",
+      "code": "bhavangupaccheda",
+      "pali": "Bhavaṅgupaccheda",
+      "en": "Bhavaṅga Arrest (Cutting Off the Life-Continuum)",
+      "mm": "ဘဝင်္ဂုပစ္ဆေဒ (ဘဝင်ပြတ်သောစိတ်)",
+      "definition": {
+        "en": "The final bhavaṅga moment that cuts off or interrupts the continuity of the bhavaṅga stream just before the adverting consciousness (āvajjana) arises to engage the object.",
+        "mm": "အာရုံကို လှည့်ပေးမည့် အာဝဇ္ဇန်းစိတ် မဖြစ်ပေါ်မီ ဘဝင်စိတ်အစဉ်ကို ဖြတ်တောက်ပေးသော နောက်ဆုံး ဘဝင်စိတ်ခဏဖြစ်သည်။"
+      },
+      "linked_ids": {
+        "citta_id_89": [39, 40, 41, 42, 43, 44, 45, 46, 19, 26, 27],
+        "citta_id_121": [39, 40, 41, 42, 43, 44, 45, 46, 19, 26, 27],
+        "cetasika_ids": [1, 2, 3, 4, 5, 6, 7],
+        "pakinnaka_refs": {
+          "kicca": "patisandhi_bhavanga_cuti",
+          "dvara": "dvāra_vimutta",
+          "vatthu": "hadaya_vatthu"
+        }
+      }
+    },
+    {
+      "stage_id": "VITHI_04",
+      "code": "pancadvaravajjana",
+      "pali": "Pañcadvārāvajjana",
+      "en": "Five-Sense-Door Adverting Consciousness",
+      "mm": "ပဉ္စဒွါရာဝဇ္ဇန်းစိတ် (ပဉ္စဒွါရသို့ အာရုံလှည့်ပေးသောစိတ်)",
+      "definition": {
+        "en": "A rootless functional consciousness accompanied by equanimity that adverts to a sense-object arriving at one of the five physical sense doors (eye, ear, nose, tongue, or body).",
+        "mm": "စက္ခု၊ သောတ၊ ဃာန၊ ဇိဝှါ၊ ကာယ ဟူသော ပဉ္စဒွါရတို့၌ ကျရောက်လာသော အာရုံသို့ စိတ်ကို လှည့်ပေးသော ဥပေက္ခာသဟဂုတ် အဟိတ်ကြိယာစိတ်ဖြစ်သည်။"
+      },
+      "linked_ids": {
+        "citta_id_89": [28],
+        "citta_id_121": [28],
+        "cetasika_ids": [1, 2, 3, 4, 5, 6, 7, 8],
+        "pakinnaka_refs": {
+          "vedana_group": "upekkha",
+          "hetu_group": "ahetuka",
+          "kicca": "avajjana",
+          "dvara": "pancadvara",
+          "vatthu": "hadaya_vatthu"
+        }
+      }
+    },
+    {
+      "stage_id": "VITHI_05",
+      "code": "pancavinnana",
+      "pali": "Pañcaviññāṇa (Dassana, Savana, Ghāyana, Sāyana, Phusana)",
+      "en": "Fivefold Sense Consciousness (Seeing, Hearing, Smelling, Tasting, Body-touching)",
+      "mm": "ပဉ္စဝိညာဏ်စိတ်များ (မြင်စိတ်၊ ကြားစိတ်၊ နံစိတ်၊ စားစိတ်၊ ထိစိတ်)",
+      "definition": {
+        "en": "Rootless resultant consciousnesses performing the respective functions of seeing (cakkhu), hearing (sota), smelling (ghāna), tasting (jivhā), and touching bodily impressions (kāya), arising as wholesome (kusala-vipāka) or unwholesome (akusala-vipāka) results.",
+        "mm": "ကုသလဝိပါက် သို့မဟုတ် အကုသလဝိပါက် အဟိတ်စိတ်များဖြစ်ပြီး အဆင်းကို မြင်ခြင်း၊ အသံကို ကြားခြင်း၊ အနံ့ကို နံခြင်း၊ အရသာကို လျက်သိခြင်း၊ ဖောဋ္ဌဗ္ဗကို ထိသိခြင်း ဟူသော သက်ဆိုင်ရာ ကိစ္စများကို ပြုကြသည်။"
+      },
+      "linked_ids": {
+        "citta_id_89": [13, 14, 15, 16, 17, 20, 21, 22, 23, 24],
+        "citta_id_121": [13, 14, 15, 16, 17, 20, 21, 22, 23, 24],
+        "cetasika_ids": [1, 2, 3, 4, 5, 6, 7],
+        "pakinnaka_refs": {
+          "vedana_group": "upekkha_sukha_dukkha",
+          "hetu_group": "ahetuka",
+          "kicca": "dassana_savana_ghayana_sayana_phusana",
+          "dvara": "pancadvara",
+          "vatthu": "pasada_rupa_1_to_5"
+        }
+      }
+    },
+    {
+      "stage_id": "VITHI_06",
+      "code": "sampaticchana",
+      "pali": "Sampaṭicchana",
+      "en": "Receiving Consciousness",
+      "mm": "သမ္ပဋိစ္ဆိုင်းစိတ် (အာရုံကို လက်ခံသောစိတ်)",
+      "definition": {
+        "en": "A rootless resultant consciousness accompanied by equanimity that immediately receives the sense-object apprehended by any of the five sense consciousnesses.",
+        "mm": "စက္ခုဝိညာဏ် စသော ပဉ္စဝိညာဏ်တစ်ခုခုက မြင်သိ၊ ကြားသိပြီးနောက် ထိုအာရုံကို လက်ခံသော ဥပေက္ခာသဟဂုတ် အဟိတ်ဝိပါက်စိတ်ဖြစ်သည်။"
+      },
+      "linked_ids": {
+        "citta_id_89": [18, 25],
+        "citta_id_121": [18, 25],
+        "cetasika_ids": [1, 2, 3, 4, 5, 6, 7],
+        "pakinnaka_refs": {
+          "vedana_group": "upekkha",
+          "hetu_group": "ahetuka",
+          "kicca": "sampaticchana",
+          "dvara": "pancadvara",
+          "vatthu": "hadaya_vatthu"
+        }
+      }
+    },
+    {
+      "stage_id": "VITHI_07",
+      "code": "santirana",
+      "pali": "Santīraṇa",
+      "en": "Investigating Consciousness",
+      "mm": "သန္တီရဏစိတ် (အာရုံကို ဆင်ခြင်စုံစမ်းသောစိတ်)",
+      "definition": {
+        "en": "A rootless resultant consciousness that examines or investigates the received sense-object; arises with equanimity for undesirable or moderately desirable objects, and with joy for exceedingly desirable wholesome-resultant objects.",
+        "mm": "သမ္ပဋိစ္ဆိုင်းစိတ် လက်ခံပြီးသော အာရုံကို ဆင်ခြင်စုံစမ်းသော အဟိတ်ဝိပါက်စိတ်ဖြစ်သည်။ အကုသလဝိပါက်နှင့် ဣဋ္ဌမဇ္ဈတ္တ ကုသလဝိပါက်တို့တွင် ဥပေက္ခာနှင့်ယှဉ်၍ အတိဣဋ္ဌ ကုသလဝိပါက်တွင် သောမနဿနှင့်ယှဉ်သည်။"
+      },
+      "linked_ids": {
+        "citta_id_89": [19, 26, 27],
+        "citta_id_121": [19, 26, 27],
+        "cetasika_ids": [1, 2, 3, 4, 5, 6, 7],
+        "pakinnaka_refs": {
+          "vedana_group": "upekkha_somanassa",
+          "hetu_group": "ahetuka",
+          "kicca": "santirana",
+          "dvara": "pancadvara_manodvara",
+          "vatthu": "hadaya_vatthu"
+        }
+      }
+    },
+    {
+      "stage_id": "VITHI_08",
+      "code": "votthapana",
+      "pali": "Voṭṭhapana (Manodvārāvajjana performing determining)",
+      "en": "Determining Consciousness",
+      "mm": "ဝုဋ္ဌောစိတ် (အာရုံကို ဆုံးဖြတ်ပိုင်းခြားသောစိတ်)",
+      "definition": {
+        "en": "The mind-door adverting consciousness (manodvārāvajjana) when performing the determining function at the close of a five-sense-door process, deciding or fixing the object prior to javana.",
+        "mm": "ပဉ္စဒွါရဝီထိ၏ အဆုံးပိုင်းတွင် ဇောစိတ်မဖြစ်မီ အာရုံကို ဆုံးဖြတ်ပိုင်းခြားပေးသော မနောဒွါရာဝဇ္ဇန်းစိတ်၏ ဝုဋ္ဌောကိစ္စဖြစ်သည်။"
+      },
+      "linked_ids": {
+        "citta_id_89": [29],
+        "citta_id_121": [29],
+        "cetasika_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+        "pakinnaka_refs": {
+          "vedana_group": "upekkha",
+          "hetu_group": "ahetuka",
+          "kicca": "votthapana",
+          "dvara": "pancadvara_end_manodvara",
+          "vatthu": "hadaya_vatthu"
+        }
+      }
+    },
+    {
+      "stage_id": "VITHI_09",
+      "code": "manodvaravajjana",
+      "pali": "Manodvārāvajjana",
+      "en": "Mind-Door Adverting Consciousness",
+      "mm": "မနောဒွါရာဝဇ္ဇန်းစိတ် (မနောဒွါရသို့ အာရုံလှည့်ပေးသောစိတ်)",
+      "definition": {
+        "en": "A rootless functional consciousness accompanied by equanimity that adverts to objects presenting themselves directly at the mind-door, initiating a mind-door cognitive process.",
+        "mm": "မနောဒွါရ၌ ထင်လာသော အာရုံတို့သို့ စိတ်ကို လှည့်ပေးသော ဥပေက္ခာသဟဂုတ် အဟိတ်ကြိယာစိတ်ဖြစ်ပြီး မနောဒွါရဝီထိကို စတင်ဖြစ်ပေါ်စေသည်။"
+      },
+      "linked_ids": {
+        "citta_id_89": [29],
+        "citta_id_121": [29],
+        "cetasika_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+        "pakinnaka_refs": {
+          "vedana_group": "upekkha",
+          "hetu_group": "ahetuka",
+          "kicca": "avajjana",
+          "dvara": "manodvara",
+          "vatthu": "hadaya_vatthu"
+        }
+      }
+    },
+    {
+      "stage_id": "VITHI_10",
+      "code": "javana",
+      "pali": "Javana",
+      "en": "Javana (Impulsion)",
+      "mm": "ဇောစိတ် (အရှိန်အဟုန်ဖြင့် ဖြစ်ပေါ်သောစိတ်)",
+      "definition": {
+        "en": "The active phase of a cognitive process—typically running for seven moments in mundane processes—where wholesome (kusala), unwholesome (akusala), or functional (kiriyā) consciousnesses actively experience the object and generate kammic potency (for kusala and akusala).",
+        "mm": "ဝီထိစဉ်အတွင်း ပုံမှန်အားဖြင့် ခုနစ်ကြိမ် ဖြစ်ပေါ်သော အဆင့်ဖြစ်သည်။ ကုသိုလ်၊ အကုသိုလ် သို့မဟုတ် ကြိယာစိတ်များက အာရုံကို အပြည့်အဝ ခံစားသိရှိပြီး ကုသိုလ်/အကုသိုလ် ဇောများက ကံစွမ်းအားကို ဖြစ်ပေါ်စေသည်။"
+      },
+      "linked_ids": {
+        "citta_id_89": [
+          1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+          30,
+          31, 32, 33, 34, 35, 36, 37, 38,
+          47, 48, 49, 50, 51, 52, 53, 54,
+          55, 56, 57, 58, 59,
+          65, 66, 67, 68, 69,
+          70, 71, 72, 73,
+          78, 79, 80, 81,
+          82, 83, 84, 85
+        ],
+        "citta_id_121": [
+          1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+          30,
+          31, 32, 33, 34, 35, 36, 37, 38,
+          47, 48, 49, 50, 51, 52, 53, 54,
+          55, 56, 57, 58, 59,
+          65, 66, 67, 68, 69,
+          70, 71, 72, 73,
+          78, 79, 80, 81,
+          82, 83, 84, 85,
+          90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101
+        ],
+        "cetasika_ids": [1, 2, 3, 4, 5, 6, 7],
+        "pakinnaka_refs": {
+          "vedana_group": "somanassa_domanassa_upekkha_sukha",
+          "hetu_group": "ahetuka_sahetuka",
+          "kicca": "javana",
+          "dvara": "pancadvara_manodvara",
+          "vatthu": "hadaya_vatthu_and_arupa_namas"
+        }
+      }
+    },
+    {
+      "stage_id": "VITHI_11",
+      "code": "tadarammana",
+      "pali": "Tadārammaṇa",
+      "en": "Tadārammaṇa (Registering Consciousness)",
+      "mm": "တဒါရမ္မဏစိတ် (ဇော၏အာရုံကို မှတ်သားယူငင်သောစိတ်)",
+      "definition": {
+        "en": "Up to two resultant sense-sphere consciousnesses (santīraṇa or mahāvipāka) that arise immediately after javana in sense-sphere processes, taking the same object as the preceding javana before the mind subsides into bhavaṅga.",
+        "mm": "ကာမာဝစရဝီထိများ၌ ဇောစိတ် ချုပ်ပြီးနောက် (ဘဝင်သို့ ပြန်မကျမီ) ဇော၏ အာရုံကိုပင် ဆက်လက် မှတ်သားယူငင်၍ တစ်ကြိမ် သို့မဟုတ် နှစ်ကြိမ် ဖြစ်ပေါ်သော သန္တီရဏနှင့် မဟာဝိပါက်စိတ်များဖြစ်သည်။"
+      },
+      "linked_ids": {
+        "citta_id_89": [19, 26, 27, 39, 40, 41, 42, 43, 44, 45, 46],
+        "citta_id_121": [19, 26, 27, 39, 40, 41, 42, 43, 44, 45, 46],
+        "cetasika_ids": [1, 2, 3, 4, 5, 6, 7],
+        "pakinnaka_refs": {
+          "vedana_group": "somanassa_upekkha",
+          "hetu_group": "ahetuka_tihetuka_dvihetuka",
+          "kicca": "tadarammana",
+          "dvara": "pancadvara_manodvara",
+          "vatthu": "hadaya_vatthu"
+        }
+      }
+    }
+  ],
+  "vithi_process_types": [
+    {
+      "vithi_id": "VITHI_TYPE_01",
+      "code": "atamahanta_pancadvara",
+      "pali": "Atimahantārammaṇa Pañcadvāravīthi",
+      "en": "Great Sense-Door Process (Very Great Object)",
+      "mm": "အတိမဟန္တာရုံ ပဉ္စဒွါရဝီထိ (အလွန်ကြီးမားထင်ရှားသော အာရုံဝီထိ)",
+      "moment_count": 17,
+      "sequence_codes": [
+        "atita_bhavanga",
+        "atita_bhavanga",
+        "bhavanga_calana",
+        "bhavangupaccheda",
+        "pancadvaravajjana",
+        "pancavinnana",
+        "sampaticchana",
+        "santirana",
+        "votthapana",
+        "javana",
+        "javana",
+        "javana",
+        "javana",
+        "javana",
+        "javana",
+        "javana",
+        "tadarammana",
+        "tadarammana"
+      ],
+      "definition": {
+        "en": "A complete 17-moment sense-door process in which a very clear sense-object enters at the past bhavaṅga stage, runs through adverting, fivefold sense consciousness, receiving, investigating, determining, seven javana moments, and two registering moments before returning to bhavaṅga.",
+        "mm": "အလွန်ထင်ရှားသော ပဉ္စာရုံသည် အတီတဘဝင်ခဏ၌ ကျရောက်ပြီး အာဝဇ္ဇန်း၊ ပဉ္စဝိညာဏ်၊ သမ္ပဋိစ္ဆိုင်း၊ သန္တီရဏ၊ ဝုဋ္ဌော၊ ဇော (၇) ကြိမ်နှင့် တဒါရမ္မဏ (၂) ကြိမ် အစုံအလင် ဖြစ်ပေါ်၍ ဘဝင်သို့ ပြန်ကျသော ဝီထိစဉ်ဖြစ်သည်။"
+      },
+      "linked_stage_ids": [
+        "VITHI_01",
+        "VITHI_02",
+        "VITHI_03",
+        "VITHI_04",
+        "VITHI_05",
+        "VITHI_06",
+        "VITHI_07",
+        "VITHI_08",
+        "VITHI_10",
+        "VITHI_11"
+      ]
+    },
+    {
+      "vithi_id": "VITHI_TYPE_02",
+      "code": "mahanta_pancadvara",
+      "pali": "Mahantārammaṇa Pañcadvāravīthi",
+      "en": "Great Sense-Door Process (Great Object without Tadārammaṇa)",
+      "mm": "မဟန္တာရုံ ပဉ္စဒွါရဝီထိ (တဒါရမ္မဏမပါဘဲ ဇောအဆုံး ဘဝင်ကျသော ဝီထိ)",
+      "sequence_codes": [
+        "bhavanga_calana",
+        "bhavangupaccheda",
+        "pancadvaravajjana",
+        "pancavinnana",
+        "sampaticchana",
+        "santirana",
+        "votthapana",
+        "javana"
+      ],
+      "definition": {
+        "en": "A sense-door process where the object's impact persists through seven javana moments but lacks sufficient strength or conditions for registering (tadārammaṇa), subsiding directly into bhavaṅga after javana.",
+        "mm": "ဇောခုနစ်ကြိမ်အထိ ဖြစ်ပေါ်သော်လည်း တဒါရမ္မဏ ဖြစ်ရန် အားနည်းခြင်း သို့မဟုတ် အခြေအနေမပေးခြင်းကြောင့် ဇောအဆုံး၌ ဘဝင်သို့ တိုက်ရိုက်ပြန်ကျသော ပဉ္စဒွါရဝီထိဖြစ်သည်။"
+      },
+      "linked_stage_ids": [
+        "VITHI_02",
+        "VITHI_03",
+        "VITHI_04",
+        "VITHI_05",
+        "VITHI_06",
+        "VITHI_07",
+        "VITHI_08",
+        "VITHI_10"
+      ]
+    },
+    {
+      "vithi_id": "VITHI_TYPE_03",
+      "code": "paritta_pancadvara",
+      "pali": "Parittārammaṇa Pañcadvāravīthi",
+      "en": "Slight Sense-Door Process (Terminating at Determining)",
+      "mm": "ပရိတ္တာရုံ ပဉ္စဒွါရဝီထိ (ဝုဋ္ဌောအဆုံး ဘဝင်ကျသော ဝီထိ)",
+      "sequence_codes": [
+        "bhavanga_calana",
+        "bhavangupaccheda",
+        "pancadvaravajjana",
+        "pancavinnana",
+        "sampaticchana",
+        "santirana",
+        "votthapana"
+      ],
+      "definition": {
+        "en": "A slight sense-door process whose object fades before reaching javana, terminating after the determining consciousness (voṭṭhapana) and falling back into bhavaṅga.",
+        "mm": "အာရုံသည် ဇောအဆင့်သို့ မရောက်မီ အားပျော့ချုပ်ပျောက်သွားသဖြင့် ဝုဋ္ဌောစိတ်ဖြစ်ပြီးနောက် ဘဝင်သို့ ပြန်ကျသော ပဉ္စဒွါရဝီထိဖြစ်သည်။"
+      },
+      "linked_stage_ids": [
+        "VITHI_02",
+        "VITHI_03",
+        "VITHI_04",
+        "VITHI_05",
+        "VITHI_06",
+        "VITHI_07",
+        "VITHI_08"
+      ]
+    },
+    {
+      "vithi_id": "VITHI_TYPE_04",
+      "code": "atipparitta_pancadvara",
+      "pali": "Atipparittārammaṇa Pañcadvāravīthi",
+      "en": "Very Slight Sense-Door Process (Futile / Bhavaṅga Vibration Only)",
+      "mm": "အတိပရိတ္တာရုံ ပဉ္စဒွါရဝီထိ (ဘဝင်လှုပ်ရုံသာ ရှိသော ဝီထိ)",
+      "sequence_codes": [
+        "bhavanga_calana"
+      ],
+      "definition": {
+        "en": "A very slight sense-object barely disturbs the bhavaṅga stream (bhavaṅgacalana) without even arresting bhavaṅga or giving rise to a full cognitive process.",
+        "mm": "အလွန်သေးငယ်အားနည်းသော အာရုံဖြစ်၍ ဘဝင်လှုပ်ရှားရုံမျှသာ ဖြစ်ပြီး ဝီထိစိတ်အစဉ် မဖြစ်ပေါ်ဘဲ ဘဝင်ဆက်လက်စီးဆင်းသွားသော အခြေအနေဖြစ်သည်။"
+      },
+      "linked_stage_ids": [
+        "VITHI_02"
+      ]
+    },
+    {
+      "vithi_id": "VITHI_TYPE_05",
+      "code": "manodvara_vithi",
+      "pali": "Manodvāravīthi",
+      "en": "Mind-Door Cognitive Process",
+      "mm": "မနောဒွါရဝီထိ (မနောဒွါရ၌ ဖြစ်ပေါ်သော ဝီထိစဉ်)",
+      "sequence_codes": [
+        "bhavanga_calana",
+        "bhavangupaccheda",
+        "manodvaravajjana",
+        "javana",
+        "tadarammana"
+      ],
+      "definition": {
+        "en": "A cognitive process occurring at the mind-door—whether independent or following a sense-door process—consisting of bhavaṅga vibration, bhavaṅga arrest, mind-door adverting, javana (mundane, jhāna, or path/fruition), and registering (when applicable).",
+        "mm": "ပဉ္စဒွါရဝီထိနောက်ဆက်တွဲ သို့မဟုတ် သီးခြားအားဖြင့် မနောဒွါရ၌ ဖြစ်ပေါ်သော ဝီထိစဉ်ဖြစ်သည်။ ဘဝင်လှုပ်၊ ဘဝင်ပြတ်၊ မနောဒွါရာဝဇ္ဇန်း၊ ဇောနှင့် သက်ဆိုင်ရာအခါ တဒါရမ္မဏတို့ ဖြစ်ပေါ်သည်။"
+      },
+      "linked_stage_ids": [
+        "VITHI_02",
+        "VITHI_03",
+        "VITHI_09",
+        "VITHI_10",
+        "VITHI_11"
+      ]
+    }
+  ]
+}

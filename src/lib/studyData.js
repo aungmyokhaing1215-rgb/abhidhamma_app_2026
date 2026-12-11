@@ -3,6 +3,7 @@ import {
   getEnrichedCitta,
   getEnrichedCittas89,
   getExamSummary,
+  getPakinnakaGuideData,
   getParicchedaByNumber,
 } from "./abhidhammaLoader";
 import { toMyanmarDigits } from "./content";
@@ -68,6 +69,40 @@ function buildSearchEntries() {
       id: "terms",
       label: "တရား",
     };
+
+    if (chapter.number === 3) {
+      const guide = getPakinnakaGuideData();
+      for (const item of guide.items) {
+        const myanmar = item.nameMy || item.paliMyanmar;
+        const paliRoman = item.paliRoman;
+        const paliMyanmar = item.paliMyanmar;
+        if (!myanmar && !paliRoman && !paliMyanmar) continue;
+
+        const dedupeKey = [
+          chapter.number,
+          myanmar,
+          paliRoman,
+          paliMyanmar,
+        ].join("|");
+        if (seen.has(dedupeKey)) continue;
+        seen.add(dedupeKey);
+
+        entries.push({
+          id: "3-pakinnaka-" + item.id,
+          chapterNumber: chapter.number,
+          chapterName: chapter.nameMyanmar,
+          typeId: meta.id,
+          typeLabel: "ပကိဏ်းအကျယ်",
+          myanmar,
+          paliRoman,
+          paliMyanmar,
+          enriched: null,
+          pakinnaka: item,
+        });
+      }
+      continue;
+    }
+
     const leaves = [];
     collectLeaves(chapter.structured, leaves);
     if (chapter.number === 7) {
@@ -192,6 +227,25 @@ function enrichedSearchText(enriched) {
   return parts.filter(Boolean).join(" ");
 }
 
+function pakinnakaSearchText(item) {
+  if (!item) return "";
+  return [
+    item.nameMy,
+    item.nameEn,
+    item.paliMyanmar,
+    item.paliRoman,
+    item.meaningMy,
+    item.meaningEn,
+    item.associatedCittasMy,
+    item.associatedCittasEn,
+    item.note,
+    item.categoryType,
+    item.code,
+  ]
+    .filter(Boolean)
+    .join(" ");
+}
+
 export function searchTerms(query, filter = "all", limit = 30) {
   const needle = normalize(query);
   if (!needle) return [];
@@ -208,6 +262,7 @@ export function searchTerms(query, filter = "all", limit = 30) {
         entry.paliRoman,
         entry.paliMyanmar,
         enrichedSearchText(entry.enriched),
+        pakinnakaSearchText(entry.pakinnaka),
       ].join(" "),
     );
     const context = normalize(
@@ -262,8 +317,14 @@ export function buildFlashcards(count = 12) {
       front: entry.paliRoman,
       frontMyanmar: entry.paliMyanmar,
       back: entry.myanmar || entry.paliMyanmar,
-      definition: entry.enriched?.definition?.mm ?? "",
-      definitionEn: entry.enriched?.definition?.en ?? "",
+      definition:
+        entry.enriched?.definition?.mm ??
+        entry.pakinnaka?.meaningMy ??
+        "",
+      definitionEn:
+        entry.enriched?.definition?.en ??
+        entry.pakinnaka?.meaningEn ??
+        "",
       chapter: entry.chapterName,
       typeLabel: entry.typeLabel,
       chapterNumber: entry.chapterNumber,

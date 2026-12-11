@@ -1,0 +1,354 @@
+{
+  "source": "A Comprehensive Manual of Abhidhamma (Bodhi, ed.) - Chapter VIII: Compendium of Conditionality (Paccayasaṅgaha)",
+  "book_title": {
+    "en": "A Comprehensive Manual of Abhidhamma",
+    "mm": "အဘိဓမ္မာလက်စွဲကျမ်း (ဘိက္ခုဗောဓိ တည်းဖြတ်)"
+  },
+  "chapter": {
+    "number": 8,
+    "pali": "Paccayasaṅgaha",
+    "en": "Compendium of Conditionality",
+    "mm": "ပစ္စည်းပိုင်း"
+  },
+  "foreign_key_reference": {
+    "target_file": "001_abhidhamma_cittas_89_121_enriched_4.json",
+    "primary_keys": [
+      "id_89",
+      "id_121"
+    ],
+    "description": {
+      "en": "Maps each Chapter VIII conditionality category to related cittas via id_89 and id_121 references in 001_abhidhamma_cittas_89_121_enriched_4.json.",
+      "mm": "001_abhidhamma_cittas_89_121_enriched_4.json ဖိုင်ရှိ id_89 နှင့် id_121 တို့ကို foreign-key ပုံစံ တိုက်ရိုက်ချိတ်ဆက်ထားသော ညွှန်းဆိုမှုစနစ်ဖြစ်သည်။"
+    }
+  },
+  "counts": {
+    "paccaya_entries_included": 4,
+    "paṭiccasamuppāda_links_standard": 12,
+    "paṭṭhāna_conditions_standard": 24
+  },
+  "citta_index": {
+    "unwholesome_all": {
+      "id_89_range": [1, 12],
+      "id_121_range": [1, 12],
+      "label_pali": "Akusalacittāni",
+      "label_en": "Unwholesome consciousnesses",
+      "label_mm": "အကုသိုလ်စိတ် (၁၂) ပါး"
+    },
+    "wholesome_mahakusala": {
+      "id_89_range": [23, 30],
+      "id_121_range": [23, 30],
+      "label_pali": "Mahākusalacittāni",
+      "label_en": "Sense-sphere wholesome consciousnesses",
+      "label_mm": "မဟာကုသိုလ်စိတ် (၈) ပါး"
+    },
+    "wholesome_rupavacara_jhana": {
+      "id_89_range": [55, 59],
+      "id_121_range": [55, 59],
+      "label_pali": "Rūpāvacarakusalacittāni",
+      "label_en": "Fine-material sphere wholesome consciousnesses",
+      "label_mm": "ရူပါဝစရကုသိုလ်စိတ် (၅) ပါး"
+    },
+    "wholesome_arupavacara_jhana": {
+      "id_89_range": [60, 63],
+      "id_121_range": [60, 63],
+      "label_pali": "Arūpāvacarakusalacittāni",
+      "label_en": "Immaterial sphere wholesome consciousnesses",
+      "label_mm": "အရူပါဝစရကုသိုလ်စိတ် (၄) ပါး"
+    },
+    "lokuttara_magga": {
+      "id_89_range": [81, 84],
+      "id_121_range": [81, 100],
+      "label_pali": "Lokuttaramaggacittāni",
+      "label_en": "Supramundane path consciousnesses",
+      "label_mm": "လောကုတ္တရာမဂ်စိတ်များ"
+    },
+    "all_cittas_89": {
+      "id_89_range": [1, 89],
+      "id_121_range": [1, 121],
+      "label_pali": "Sabbe cittā",
+      "label_en": "All consciousnesses (89 / 121 scheme)",
+      "label_mm": "စိတ်အားလုံး (၈၉ / ၁၂၁ တွက်)"
+    }
+  },
+  "paccaya_categories": [
+    {
+      "id_paccaya": 1,
+      "division": {
+        "pali": "Paṭiccasamuppādanaya",
+        "en": "Method of Dependent Origination",
+        "mm": "ပဋိစ္စသမုပ္ပါဒ်နည်း"
+      },
+      "pali": "Avijjāpaccayā saṅkhārā",
+      "en": "Ignorance as condition for volitional formations",
+      "mm": "အဝိဇ္ဇာကြောင့် သင်္ခါရ ဖြစ်ခြင်း",
+      "count": 12,
+      "items": {
+        "pali": [
+          "Avijjā",
+          "Saṅkhārā",
+          "Viññāṇa",
+          "Nāmarūpa",
+          "Saḷāyatana",
+          "Phassa",
+          "Vedanā",
+          "Taṇhā",
+          "Upādāna",
+          "Bhava",
+          "Jāti",
+          "Jarāmaraṇa"
+        ],
+        "en": [
+          "Ignorance",
+          "Volitional formations",
+          "Consciousness",
+          "Mentality-materiality",
+          "Six sense bases",
+          "Contact",
+          "Feeling",
+          "Craving",
+          "Clinging",
+          "Becoming",
+          "Birth",
+          "Aging and death"
+        ],
+        "mm": [
+          "အဝိဇ္ဇာ",
+          "သင်္ခါရ",
+          "ဝိညာဏ်",
+          "နာမ်ရုပ်",
+          "သဠာယတန",
+          "ဖဿ",
+          "ဝေဒနာ",
+          "တဏှာ",
+          "ဥပါဒါန်",
+          "ဘဝ",
+          "ဇာတိ",
+          "ဇရာမရဏ"
+        ]
+      },
+      "definition": {
+        "en": "Explains how conditioned existence arises in a continuous cycle of cause and effect across past, present, and future periods.",
+        "mm": "အတိတ်၊ ပစ္စုပ္ပန်၊ အနာဂတ် ကာလသုံးပါးအတွင်း အကြောင်းနှင့် အကျိုး အဆက်မပြတ် ဖြစ်ပေါ်ပုံကို ပြသသော ပဋိစ္စသမုပ္ပါဒ်တရားဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "unwholesome_all",
+          "wholesome_mahakusala",
+          "all_cittas_89"
+        ],
+        "related_id_89": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 23, 24, 25, 26, 27, 28, 29, 30],
+        "related_id_121": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 23, 24, 25, 26, 27, 28, 29, 30],
+        "related_cetasikas_pali": [
+          "Moha",
+          "Cetanā",
+          "Lobha",
+          "Phassa",
+          "Vedanā"
+        ],
+        "related_cetasikas_en": [
+          "Delusion",
+          "Volition",
+          "Greed",
+          "Contact",
+          "Feeling"
+        ],
+        "related_cetasikas_mm": [
+          "မောဟ",
+          "စေတနာ",
+          "လောဘ",
+          "ဖဿ",
+          "ဝေဒနာ"
+        ]
+      }
+    },
+    {
+      "id_paccaya": 2,
+      "division": {
+        "pali": "Paṭṭhānanaya",
+        "en": "Method of Conditional Relations (Paṭṭhāna)",
+        "mm": "ပဋ္ဌာန်းပစ္စည်းနည်း"
+      },
+      "pali": "Hetupaccayo",
+      "en": "Root condition",
+      "mm": "ဟိတ်ပစ္စည်း",
+      "count": 6,
+      "items": {
+        "pali": [
+          "Lobha",
+          "Dosa",
+          "Moha",
+          "Alobha",
+          "Adosa",
+          "Amoha"
+        ],
+        "en": [
+          "Greed root",
+          "Hatred root",
+          "Delusion root",
+          "Non-greed root",
+          "Non-hatred root",
+          "Non-delusion root"
+        ],
+        "mm": [
+          "လောဘဟိတ်",
+          "ဒေါသဟိတ်",
+          "မောဟဟိတ်",
+          "အလောဘဟိတ်",
+          "အဒေါသဟိတ်",
+          "အမောဟဟိတ်"
+        ]
+      },
+      "definition": {
+        "en": "Six root factors (three unwholesome, three wholesome/indeterminate) that stabilize and firmly ground associated mental states like deep roots of a tree.",
+        "mm": "သစ်ပင်၏ အမြစ်ကဲ့သို့ ယှဉ်ဖက်စိတ်စေတသိက်တို့ကို အာရုံ၌ ခိုင်မြဲတည်တံ့စေသော ဟိတ်တရား (၆) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "unwholesome_all",
+          "wholesome_mahakusala",
+          "wholesome_rupavacara_jhana",
+          "lokuttara_magga"
+        ],
+        "related_id_89": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 23, 24, 25, 26, 27, 28, 29, 30, 55, 56, 57, 58, 59, 81, 82, 83, 84],
+        "related_id_121": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 23, 24, 25, 26, 27, 28, 29, 30, 55, 56, 57, 58, 59, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100],
+        "related_cetasikas_pali": [
+          "Lobha",
+          "Dosa",
+          "Moha",
+          "Alobha",
+          "Adosa",
+          "Paññā"
+        ],
+        "related_cetasikas_en": [
+          "Greed",
+          "Hatred",
+          "Delusion",
+          "Non-greed",
+          "Non-hatred",
+          "Wisdom"
+        ],
+        "related_cetasikas_mm": [
+          "လောဘ",
+          "ဒေါသ",
+          "မောဟ",
+          "အလောဘ",
+          "အဒေါသ",
+          "ပညာ"
+        ]
+      }
+    },
+    {
+      "id_paccaya": 3,
+      "division": {
+        "pali": "Paṭṭhānanaya",
+        "en": "Method of Conditional Relations (Paṭṭhāna)",
+        "mm": "ပဋ္ဌာန်းပစ္စည်းနည်း"
+      },
+      "pali": "Ārammaṇapaccayo",
+      "en": "Object condition",
+      "mm": "အာရမ္မဏပစ္စည်း",
+      "count": 6,
+      "items": {
+        "pali": [
+          "Rūpārammaṇa",
+          "Saddārammaṇa",
+          "Gandhārammaṇa",
+          "Rasārammaṇa",
+          "Phoṭṭhabbārammaṇa",
+          "Dhammārammaṇa"
+        ],
+        "en": [
+          "Visible object",
+          "Sound object",
+          "Odor object",
+          "Taste object",
+          "Tangible object",
+          "Mental / dhamma object"
+        ],
+        "mm": [
+          "ရူပါရုံ",
+          "သဒ္ဒါရုံ",
+          "ဂန္ဓာရုံ",
+          "ရသာရုံ",
+          "ဖောဋ္ဌဗ္ဗာရုံ",
+          "ဓမ္မာရုံ"
+        ]
+      },
+      "definition": {
+        "en": "Condition wherein an object supports consciousness and mental factors in apprehending or cognizing it.",
+        "mm": "စိတ်နှင့် စေတသိက်တို့က သိမှတ်အာရုံပြုရာ၌ အမှီပြုရာ အာရုံအဖြစ် ကျေးဇူးပြုသော ပစ္စည်းဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "all_cittas_89"
+        ],
+        "related_id_89": "all_1_to_89",
+        "related_id_121": "all_1_to_121",
+        "related_cetasikas_pali": [
+          "Manasikāra",
+          "Saññā",
+          "Vedanā"
+        ],
+        "related_cetasikas_en": [
+          "Attention",
+          "Perception",
+          "Feeling"
+        ],
+        "related_cetasikas_mm": [
+          "မနသိကာရ",
+          "သညာ",
+          "ဝေဒနာ"
+        ]
+      }
+    },
+    {
+      "id_paccaya": 4,
+      "division": {
+        "pali": "Paṭṭhānanaya",
+        "en": "Method of Conditional Relations (Paṭṭhāna)",
+        "mm": "ပဋ္ဌာန်းပစ္စည်းနည်း"
+      },
+      "pali": "Kammapaccayo",
+      "en": "Kamma condition",
+      "mm": "ကမ္မပစ္စည်း",
+      "count": 2,
+      "items": {
+        "pali": [
+          "Saha-jāta kamma",
+          "Nānakkhaṇika kamma"
+        ],
+        "en": [
+          "Co-nascent volitional kamma",
+          "Asynchronous past volitional kamma"
+        ],
+        "mm": [
+          "သဟဇာတကံ",
+          "နာနက္ခဏိကကံ"
+        ]
+      },
+      "definition": {
+        "en": "Volition (cetanā) assisting either simultaneously with co-arisen mental/material states or from a past moment in producing vipāka results.",
+        "mm": "စေတနာတရားက အတူဖြစ်တရားတို့ကို ကျေးဇူးပြုခြင်းနှင့် ရှေးအခါက ပြုခဲ့သော ကံစေတနာက နောင်အခါ ဝိပါက်အကျိုးကို ဖြစ်စေခြင်းတို့ကို ပြသော ပစ္စည်းဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "unwholesome_all",
+          "wholesome_mahakusala",
+          "wholesome_rupavacara_jhana",
+          "wholesome_arupavacara_jhana"
+        ],
+        "related_id_89": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 23, 24, 25, 26, 27, 28, 29, 30, 55, 56, 57, 58, 59, 60, 61, 62, 63],
+        "related_id_121": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 23, 24, 25, 26, 27, 28, 29, 30, 55, 56, 57, 58, 59, 60, 61, 62, 63],
+        "related_cetasikas_pali": [
+          "Cetanā"
+        ],
+        "related_cetasikas_en": [
+          "Volition"
+        ],
+        "related_cetasikas_mm": [
+          "စေတနာ"
+        ]
+      }
+    }
+  ]
+}

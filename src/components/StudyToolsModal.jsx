@@ -108,9 +108,11 @@ function SearchPanel({ onOpenChapter }) {
                 {entry.paliMyanmar && entry.paliRoman ? " · " : ""}
                 {entry.paliMyanmar}
               </span>
-              {entry.enriched?.definition?.mm ? (
+              {entry.enriched?.definition?.mm ||
+              entry.pakinnaka?.meaningMy ? (
                 <span className="myanmar-text mt-1 line-clamp-1 block text-[10px] text-slate-600">
-                  {entry.enriched.definition.mm}
+                  {entry.enriched?.definition?.mm ||
+                    entry.pakinnaka?.meaningMy}
                 </span>
               ) : null}
             </span>

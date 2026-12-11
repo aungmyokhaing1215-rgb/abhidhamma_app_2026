@@ -1,0 +1,430 @@
+{
+  "source": "A Comprehensive Manual of Abhidhamma (Bodhi, ed.) - Chapter IX: Compendium of Meditation Subjects (Kammaṭṭhānasaṅgaha)",
+  "book_title": {
+    "en": "A Comprehensive Manual of Abhidhamma",
+    "mm": "အဘိဓမ္မာလက်စွဲကျမ်း (ဘိက္ခုဗောဓိ တည်းဖြတ်)"
+  },
+  "chapter": {
+    "number": 9,
+    "pali": "Kammaṭṭhānasaṅgaha",
+    "en": "Compendium of Meditation Subjects",
+    "mm": "ကမ္မဋ္ဌာန်းပိုင်း"
+  },
+  "foreign_key_reference": {
+    "target_file": "001_abhidhamma_cittas_89_121_enriched_4.json",
+    "primary_keys": [
+      "id_89",
+      "id_121"
+    ],
+    "description": {
+      "en": "Maps each Chapter IX meditation category to related cittas via id_89 and id_121 references in 001_abhidhamma_cittas_89_121_enriched_4.json.",
+      "mm": "001_abhidhamma_cittas_89_121_enriched_4.json ဖိုင်ရှိ id_89 နှင့် id_121 တို့ကို foreign-key ပုံစံ တိုက်ရိုက်ချိတ်ဆက်ထားသော ညွှန်းဆိုမှုစနစ်ဖြစ်သည်။"
+    }
+  },
+  "counts": {
+    "kammatthana_entries_included": 5,
+    "samatha_subjects_standard": 40,
+    "visuddhi_stages_standard": 7
+  },
+  "citta_index": {
+    "wholesome_mahakusala": {
+      "id_89_range": [23, 30],
+      "id_121_range": [23, 30],
+      "label_pali": "Mahākusalacittāni",
+      "label_en": "Sense-sphere wholesome consciousnesses",
+      "label_mm": "မဟာကုသိုလ်စိတ် (၈) ပါး"
+    },
+    "wholesome_rupavacara_jhana": {
+      "id_89_range": [55, 59],
+      "id_121_range": [55, 59],
+      "label_pali": "Rūpāvacarakusalacittāni",
+      "label_en": "Fine-material sphere wholesome consciousnesses",
+      "label_mm": "ရူပါဝစရကုသိုလ်စိတ် (၅) ပါး"
+    },
+    "wholesome_arupavacara_jhana": {
+      "id_89_range": [60, 63],
+      "id_121_range": [60, 63],
+      "label_pali": "Arūpāvacarakusalacittāni",
+      "label_en": "Immaterial sphere wholesome consciousnesses",
+      "label_mm": "အရူပါဝစရကုသိုလ်စိတ် (၄) ပါး"
+    },
+    "lokuttara_magga": {
+      "id_89_range": [81, 84],
+      "id_121_range": [81, 100],
+      "label_pali": "Lokuttaramaggacittāni",
+      "label_en": "Supramundane path consciousnesses",
+      "label_mm": "လောကုတ္တရာမဂ်စိတ်များ"
+    }
+  },
+  "kammatthana_categories": [
+    {
+      "id_kammatthana": 1,
+      "division": {
+        "pali": "Samathakammaṭṭhāna",
+        "en": "Tranquility Meditation Subjects",
+        "mm": "သမထကမ္မဋ္ဌာန်း"
+      },
+      "pali": "Dasa kasiṇāni",
+      "en": "Ten kasiṇa devices",
+      "mm": "ကသိုဏ်း (၁၀) ပါး",
+      "count": 10,
+      "items": {
+        "pali": [
+          "Paṭhavīkasiṇa",
+          "Āpokasiṇa",
+          "Tejokasiṇa",
+          "Vāyokasiṇa",
+          "Nīlakasiṇa",
+          "Pītakasiṇa",
+          "Lohitakasiṇa",
+          "Odātakasiṇa",
+          "Ālokakasiṇa",
+          "Ākāsakasiṇa"
+        ],
+        "en": [
+          "Earth kasiṇa",
+          "Water kasiṇa",
+          "Fire kasiṇa",
+          "Air kasiṇa",
+          "Blue-green kasiṇa",
+          "Yellow kasiṇa",
+          "Red kasiṇa",
+          "White kasiṇa",
+          "Light kasiṇa",
+          "Limited space kasiṇa"
+        ],
+        "mm": [
+          "ပထဝီကသိုဏ်း",
+          "အာပေါကသိုဏ်း",
+          "တေဇောကသိုဏ်း",
+          "ဝါယောကသိုဏ်း",
+          "နီလကသိုဏ်း",
+          "ပီတကသိုဏ်း",
+          "လောဟိတကသိုဏ်း",
+          "ဩဒါတကသိုဏ်း",
+          "အာလောကကသိုဏ်း",
+          "အာကာသကသိုဏ်း"
+        ]
+      },
+      "definition": {
+        "en": "External visual meditation devices capable of producing access concentration (upacāra) and full jhāna absorption up to the fifth jhāna.",
+        "mm": "ဥပစာသမာဓိနှင့် ပဉ္စမဈာန်အထိ ဈာန်သမာပတ်များကို ဖြစ်ပေါ်စေနိုင်သော ကသိုဏ်းကမ္မဋ္ဌာန်း (၁၀) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "wholesome_mahakusala",
+          "wholesome_rupavacara_jhana"
+        ],
+        "related_id_89": [23, 24, 25, 26, 27, 28, 29, 30, 55, 56, 57, 58, 59],
+        "related_id_121": [23, 24, 25, 26, 27, 28, 29, 30, 55, 56, 57, 58, 59],
+        "related_cetasikas_pali": [
+          "Vitakka",
+          "Vicāra",
+          "Pīti",
+          "Vedanā",
+          "Ekaggatā",
+          "Sati",
+          "Paññā"
+        ],
+        "related_cetasikas_en": [
+          "Initial application",
+          "Sustained application",
+          "Zest",
+          "Feeling",
+          "One-pointedness",
+          "Mindfulness",
+          "Wisdom"
+        ],
+        "related_cetasikas_mm": [
+          "ဝိတက္က",
+          "ဝိစာရ",
+          "ပီတိ",
+          "ဝေဒနာ",
+          "ဧကဂ္ဂတာ",
+          "သတိ",
+          "ပညာ"
+        ]
+      }
+    },
+    {
+      "id_kammatthana": 2,
+      "division": {
+        "pali": "Samathakammaṭṭhāna",
+        "en": "Tranquility Meditation Subjects",
+        "mm": "သမထကမ္မဋ္ဌာန်း"
+      },
+      "pali": "Dasa anussatiyo",
+      "en": "Ten recollections",
+      "mm": "အနုဿတိ (၁၀) ပါး",
+      "count": 10,
+      "items": {
+        "pali": [
+          "Buddhānussati",
+          "Dhammānussati",
+          "Saṅghānussati",
+          "Sīlānussati",
+          "Cāgānussati",
+          "Devatānussati",
+          "Maraṇānussati",
+          "Kāyagatāsati",
+          "Ānāpānassati",
+          "Upasamānussati"
+        ],
+        "en": [
+          "Recollection of the Buddha",
+          "Recollection of the Dhamma",
+          "Recollection of the Saṅgha",
+          "Recollection of virtue",
+          "Recollection of generosity",
+          "Recollection of deities",
+          "Mindfulness of death",
+          "Mindfulness occupied with the body",
+          "Mindfulness of breathing",
+          "Recollection of peace (Nibbāna)"
+        ],
+        "mm": [
+          "ဗုဒ္ဓါနုဿတိ",
+          "ဓမ္မာနုဿတိ",
+          "သံဃာနုဿတိ",
+          "သီလာနုဿတိ",
+          "စာဂါနုဿတိ",
+          "ဒေဝတာနုဿတိ",
+          "မရဏာနုဿတိ",
+          "ကာယဂတာသတိ",
+          "အာနာပါနဿတိ",
+          "ဥပသမာနုဿတိ"
+        ]
+      },
+      "definition": {
+        "en": "Ten recollections cultivating joy, confidence, and mindfulness; eight yield upacāra concentration while kāyagatāsati and ānāpānassati can reach jhāna.",
+        "mm": "သဒ္ဓါ၊ သတိနှင့် ပီတိကို ပွားများစေသော အနုဿတိ (၁၀) ပါးဖြစ်ပြီး အာနာပါနဿတိနှင့် ကာယဂတာသတိတို့သည် ဈာန်သို့ ရောက်နိုင်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "wholesome_mahakusala",
+          "wholesome_rupavacara_jhana"
+        ],
+        "related_id_89": [23, 24, 25, 26, 27, 28, 29, 30, 55, 56, 57, 58, 59],
+        "related_id_121": [23, 24, 25, 26, 27, 28, 29, 30, 55, 56, 57, 58, 59],
+        "related_cetasikas_pali": [
+          "Saddhā",
+          "Sati",
+          "Pīti",
+          "Ekaggatā",
+          "Paññā"
+        ],
+        "related_cetasikas_en": [
+          "Faith",
+          "Mindfulness",
+          "Zest",
+          "One-pointedness",
+          "Wisdom"
+        ],
+        "related_cetasikas_mm": [
+          "သဒ္ဓါ",
+          "သတိ",
+          "ပီတိ",
+          "ဧကဂ္ဂတာ",
+          "ပညာ"
+        ]
+      }
+    },
+    {
+      "id_kammatthana": 3,
+      "division": {
+        "pali": "Samathakammaṭṭhāna",
+        "en": "Tranquility Meditation Subjects",
+        "mm": "သမထကမ္မဋ္ဌာန်း"
+      },
+      "pali": "Cattāro appamaññāyo",
+      "en": "Four boundless states / divine abodes (brahmavihāra)",
+      "mm": "အပ္ပမညာ / ဗြဟ္မဝိဟာရတရား (၄) ပါး",
+      "count": 4,
+      "items": {
+        "pali": [
+          "Mettā",
+          "Karuṇā",
+          "Muditā",
+          "Upekkhā"
+        ],
+        "en": [
+          "Loving-kindness",
+          "Compassion",
+          "Appreciative joy",
+          "Equanimity"
+        ],
+        "mm": [
+          "မေတ္တာ",
+          "ကရုဏာ",
+          "မုဒိတာ",
+          "ဥပေက္ခာ"
+        ]
+      },
+      "definition": {
+        "en": "Four noble attitudes directed toward boundless beings; mettā, karuṇā, and muditā reach up to the fourth jhāna while upekkhā pertains to the fifth jhāna.",
+        "mm": "သတ္တဝါအပေါင်းအပေါ် ခွဲခြားမှုမရှိ ပွားများအပ်သော ဗြဟ္မဝိဟာရတရား (၄) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "wholesome_mahakusala",
+          "wholesome_rupavacara_jhana"
+        ],
+        "related_id_89": [23, 24, 25, 26, 27, 28, 29, 30, 55, 56, 57, 58, 59],
+        "related_id_121": [23, 24, 25, 26, 27, 28, 29, 30, 55, 56, 57, 58, 59],
+        "related_cetasikas_pali": [
+          "Adosa",
+          "Karuṇā",
+          "Muditā",
+          "Tatramajjhattatā",
+          "Ekaggatā"
+        ],
+        "related_cetasikas_en": [
+          "Non-hatred / loving-kindness",
+          "Compassion",
+          "Appreciative joy",
+          "Equanimity",
+          "One-pointedness"
+        ],
+        "related_cetasikas_mm": [
+          "အဒေါသ / မေတ္တာ",
+          "ကရုဏာ",
+          "မုဒိတာ",
+          "တတြမဇ္ဈတ္တတာ",
+          "ဧကဂ္ဂတာ"
+        ]
+      }
+    },
+    {
+      "id_kammatthana": 4,
+      "division": {
+        "pali": "Samathakammaṭṭhāna",
+        "en": "Tranquility Meditation Subjects",
+        "mm": "သမထကမ္မဋ္ဌာန်း"
+      },
+      "pali": "Cattāro āruppā",
+      "en": "Four immaterial meditation subjects",
+      "mm": "အရူပကမ္မဋ္ဌာန်း (၄) ပါး",
+      "count": 4,
+      "items": {
+        "pali": [
+          "Ākāsānañcāyatana",
+          "Viññāṇañcāyatana",
+          "Ākiñcaññāyatana",
+          "Nevasaññānāsaññāyatana"
+        ],
+        "en": [
+          "Base of boundless space",
+          "Base of boundless consciousness",
+          "Base of nothingness",
+          "Base of neither-perception-nor-non-perception"
+        ],
+        "mm": [
+          "အာကာသာနဉ္စာယတနဈာန်ကမ္မဋ္ဌာန်း",
+          "ဝိညာဏဉ္စာယတနဈာန်ကမ္မဋ္ဌာန်း",
+          "အာကိဉ္စညာယတနဈာန်ကမ္မဋ္ဌာန်း",
+          "နေဝသညာနာသညာယတနဈာန်ကမ္မဋ္ဌာန်း"
+        ]
+      },
+      "definition": {
+        "en": "Four refined immaterial meditative attainments developed beyond the fine-material sphere by overcoming materiality perceptions.",
+        "mm": "ရူပါဝစရဈာန်ကို အခြေခံ၍ ရုပ်သညာကို လွန်မြောက်ကာ ပွားများအပ်သော အရူပါဝစရဈာန်ကမ္မဋ္ဌာန်း (၄) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "wholesome_arupavacara_jhana"
+        ],
+        "related_id_89": [60, 61, 62, 63],
+        "related_id_121": [60, 61, 62, 63],
+        "related_cetasikas_pali": [
+          "Vedanā",
+          "Ekaggatā",
+          "Sati",
+          "Paññā"
+        ],
+        "related_cetasikas_en": [
+          "Feeling",
+          "One-pointedness",
+          "Mindfulness",
+          "Wisdom"
+        ],
+        "related_cetasikas_mm": [
+          "ဝေဒနာ",
+          "ဧကဂ္ဂတာ",
+          "သတိ",
+          "ပညာ"
+        ]
+      }
+    },
+    {
+      "id_kammatthana": 5,
+      "division": {
+        "pali": "Vipassanākammaṭṭhāna",
+        "en": "Insight Meditation / Seven Purifications (Visuddhi)",
+        "mm": "ဝိပဿနာကမ္မဋ္ဌာန်း / ဝိသုဒ္ဓိ (၇) ပါး"
+      },
+      "pali": "Satta visuddhiyo",
+      "en": "Seven stages of purification leading to Nibbāna",
+      "mm": "ဝိသုဒ္ဓိ (၇) ပါး",
+      "count": 7,
+      "items": {
+        "pali": [
+          "Sīlavisuddhi",
+          "Cittavisuddhi",
+          "Diṭṭhivisuddhi",
+          "Kaṅkhāvitaraṇavisuddhi",
+          "Maggāmaggañāṇadassanavisuddhi",
+          "Paṭipadāñāṇadassanavisuddhi",
+          "Ñāṇadassanavisuddhi"
+        ],
+        "en": [
+          "Purification of virtue",
+          "Purification of mind",
+          "Purification of view",
+          "Purification by overcoming doubt",
+          "Purification by knowledge and vision of what is and is not the path",
+          "Purification by knowledge and vision of the way",
+          "Purification by knowledge and vision (path knowledge)"
+        ],
+        "mm": [
+          "သီလဝိသုဒ္ဓိ",
+          "စိတ္တဝိသုဒ္ဓိ",
+          "ဒိဋ္ဌိဝိသုဒ္ဓိ",
+          "ကင်္ခါဝိတရဏဝိသုဒ္ဓိ",
+          "မဂ္ဂါမဂ္ဂဉာဏဒဿနဝိသုဒ္ဓိ",
+          "ပဋိပဒါဉာဏဒဿနဝိသုဒ္ဓိ",
+          "ဉာဏဒဿနဝိသုဒ္ဓိ"
+        ]
+      },
+      "definition": {
+        "en": "Progressive sequence of purifications from moral conduct and concentration to insight knowledge and supramundane path realization.",
+        "mm": "သီလ၊ သမာဓိမှသည် ဝိပဿနာဉာဏ်နှင့် မဂ်ဉာဏ်အဆင့်ဆင့် စင်ကြယ်သွားသော ဝိသုဒ္ဓိ (၇) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "wholesome_mahakusala",
+          "lokuttara_magga"
+        ],
+        "related_id_89": [23, 24, 25, 26, 27, 28, 29, 30, 81, 82, 83, 84],
+        "related_id_121": [23, 24, 25, 26, 27, 28, 29, 30, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100],
+        "related_cetasikas_pali": [
+          "Sīla (virati)",
+          "Ekaggatā",
+          "Sati",
+          "Paññā"
+        ],
+        "related_cetasikas_en": [
+          "Abstinences",
+          "One-pointedness",
+          "Mindfulness",
+          "Wisdom"
+        ],
+        "related_cetasikas_mm": [
+          "ဝိရတီစေတသိက်များ",
+          "ဧကဂ္ဂတာ",
+          "သတိ",
+          "ပညာ"
+        ]
+      }
+    }
+  ]
+}

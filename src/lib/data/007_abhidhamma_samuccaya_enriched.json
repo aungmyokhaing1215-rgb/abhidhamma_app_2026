@@ -1,0 +1,1172 @@
+{
+  "source": "A Comprehensive Manual of Abhidhamma (Bodhi, ed.) - Chapter VII: Compendium of Categories (Samuccayasaṅgaha)",
+  "book_title": {
+    "en": "A Comprehensive Manual of Abhidhamma",
+    "mm": "အဘိဓမ္မာလက်စွဲကျမ်း (ဘိက္ခုဗောဓိ တည်းဖြတ်)"
+  },
+  "chapter": {
+    "number": 7,
+    "pali": "Samuccayasaṅgaha",
+    "en": "Compendium of Categories",
+    "mm": "သမုစ္စည်းပိုင်း"
+  },
+  "foreign_key_reference": {
+    "target_file": "001_abhidhamma_cittas_89_121_enriched_4.json",
+    "primary_keys": [
+      "id_89",
+      "id_121"
+    ],
+    "description": {
+      "en": "Maps each Samuccaya category to related cittas via id_89 and id_121 references in 001_abhidhamma_cittas_89_121_enriched_4.json.",
+      "mm": "001_abhidhamma_cittas_89_121_enriched_4.json ဖိုင်ရှိ id_89 နှင့် id_121 တို့ကို foreign-key ပုံစံ တိုက်ရိုက်ချိတ်ဆက်ထားသော ညွှန်းဆိုမှုစနစ်ဖြစ်သည်။"
+    }
+  },
+  "counts": {
+    "main_divisions": 4,
+    "samuccaya_categories_included": 15,
+    "bodhipakkhiya_total_standard": 37,
+    "khandha_standard": 5,
+    "ayatana_standard": 12,
+    "dhatu_standard": 18,
+    "sacca_standard": 4
+  },
+  "citta_index": {
+    "unwholesome_lobha_mula": {
+      "id_89_range": [1, 8],
+      "id_121_range": [1, 8],
+      "label_pali": "Lobhamūlacittāni",
+      "label_en": "Greed-rooted consciousnesses",
+      "label_mm": "လောဘမူစိတ် (၈) ပါး"
+    },
+    "unwholesome_dosa_mula": {
+      "id_89_range": [9, 10],
+      "id_121_range": [9, 10],
+      "label_pali": "Dosamūlacittāni",
+      "label_en": "Hatred-rooted consciousnesses",
+      "label_mm": "ဒေါသမူစိတ် (၂) ပါး"
+    },
+    "unwholesome_moha_mula": {
+      "id_89_range": [11, 12],
+      "id_121_range": [11, 12],
+      "label_pali": "Mohamūlacittāni",
+      "label_en": "Delusion-rooted consciousnesses",
+      "label_mm": "မောဟမူစိတ် (၂) ပါး"
+    },
+    "unwholesome_all": {
+      "id_89_range": [1, 12],
+      "id_121_range": [1, 12],
+      "label_pali": "Akusalacittāni",
+      "label_en": "Unwholesome consciousnesses",
+      "label_mm": "အကုသိုလ်စိတ် (၁၂) ပါး"
+    },
+    "wholesome_mahakusala": {
+      "id_89_range": [23, 30],
+      "id_121_range": [23, 30],
+      "label_pali": "Mahākusalacittāni",
+      "label_en": "Sense-sphere wholesome consciousnesses",
+      "label_mm": "မဟာကုသိုလ်စိတ် (၈) ပါး"
+    },
+    "wholesome_rupavacara_jhana": {
+      "id_89_range": [55, 59],
+      "id_121_range": [55, 59],
+      "label_pali": "Rūpāvacarakusalacittāni",
+      "label_en": "Fine-material sphere wholesome consciousnesses",
+      "label_mm": "ရူပါဝစရကုသိုလ်စိတ် (၅) ပါး"
+    },
+    "lokuttara_magga": {
+      "id_89_range": [81, 84],
+      "id_121_range": [81, 100],
+      "label_pali": "Lokuttaramaggacittāni",
+      "label_en": "Supramundane path consciousnesses",
+      "label_mm": "လောကုတ္တရာမဂ်စိတ်များ"
+    },
+    "lokuttara_phala": {
+      "id_89_range": [85, 88],
+      "id_121_range": [101, 120],
+      "label_pali": "Lokuttaraphalacittāni",
+      "label_en": "Supramundane fruition consciousnesses",
+      "label_mm": "လောကုတ္တရာဖိုလ်စိတ်များ"
+    },
+    "all_cittas_89": {
+      "id_89_range": [1, 89],
+      "id_121_range": [1, 121],
+      "label_pali": "Sabbe cittā",
+      "label_en": "All consciousnesses (89 / 121 scheme)",
+      "label_mm": "စိတ်အားလုံး (၈၉ / ၁၂၁ တွက်)"
+    }
+  },
+  "samuccaya_categories": [
+    {
+      "id_samuccaya": 1,
+      "division": {
+        "pali": "Akusalasaṅgaha",
+        "en": "Unwholesome Categories",
+        "mm": "အကုသိုလ်တရားစုအုပ်စု"
+      },
+      "pali": "cattāro āsavā",
+      "en": "Four cankers / taints",
+      "mm": "အာသဝတရား (၄) ပါး",
+      "count": 4,
+      "items": {
+        "pali": [
+          "Kāmāsava",
+          "Bhavāsava",
+          "Diṭṭhāsava",
+          "Avijjāsava"
+        ],
+        "en": [
+          "Canker of sensuality",
+          "Canker of becoming / existence",
+          "Canker of wrong view",
+          "Canker of ignorance"
+        ],
+        "mm": [
+          "ကာမာသဝ",
+          "ဘဝါသဝ",
+          "ဒိဋ္ဌာသဝ",
+          "အဝိဇ္ဇာသဝ"
+        ]
+      },
+      "definition": {
+        "en": "Deep-seated defilements that steep and intoxicate mental states from the beginningless round of rebirth.",
+        "mm": "သံသရာအစဉ်၌ စိတ်သန္တာန်ကို ယစ်မူးစေတတ်သော အခြေခံအကုသိုလ်အာသဝတရား (၄) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "unwholesome_lobha_mula",
+          "unwholesome_moha_mula"
+        ],
+        "related_id_89": [1, 2, 3, 4, 5, 6, 7, 8, 11, 12],
+        "related_id_121": [1, 2, 3, 4, 5, 6, 7, 8, 11, 12],
+        "related_cetasikas_pali": [
+          "Lobha",
+          "Diṭṭhi",
+          "Moha"
+        ],
+        "related_cetasikas_en": [
+          "Greed",
+          "Wrong view",
+          "Delusion"
+        ],
+        "related_cetasikas_mm": [
+          "လောဘ",
+          "ဒိဋ္ဌိ",
+          "မောဟ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 2,
+      "division": {
+        "pali": "Akusalasaṅgaha",
+        "en": "Unwholesome Categories",
+        "mm": "အကုသိုလ်တရားစုအုပ်စု"
+      },
+      "pali": "cattāro upādānā",
+      "en": "Four kinds of clinging / attachment",
+      "mm": "ဥပါဒါန်တရား (၄) ပါး",
+      "count": 4,
+      "items": {
+        "pali": [
+          "Kāmupādāna",
+          "Diṭṭhupādāna",
+          "Sīlabbatupādāna",
+          "Attavādupādāna"
+        ],
+        "en": [
+          "Sensual clinging",
+          "Clinging to views",
+          "Clinging to rules and rituals",
+          "Clinging to a doctrine of self"
+        ],
+        "mm": [
+          "ကာမုပါဒါန်",
+          "ဒိဋ္ဌုပါဒါန်",
+          "သီလဗ္ဗတုပါဒါန်",
+          "အတ္တဝါဒုပါဒါန်"
+        ]
+      },
+      "definition": {
+        "en": "Strong forms of grasping and attachment that fuel rebirth and perpetuate conditioned existence.",
+        "mm": "ဘဝသစ်ကို ဖြစ်စေတတ်သော ပြင်းထန်စွာ စွဲလမ်းမှု ဥပါဒါန်တရား (၄) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "unwholesome_lobha_mula"
+        ],
+        "related_id_89": [1, 2, 3, 4, 5, 6, 7, 8],
+        "related_id_121": [1, 2, 3, 4, 5, 6, 7, 8],
+        "related_cetasikas_pali": [
+          "Lobha",
+          "Diṭṭhi"
+        ],
+        "related_cetasikas_en": [
+          "Greed",
+          "Wrong view"
+        ],
+        "related_cetasikas_mm": [
+          "လောဘ",
+          "ဒိဋ္ဌိ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 3,
+      "division": {
+        "pali": "Akusalasaṅgaha",
+        "en": "Unwholesome Categories",
+        "mm": "အကုသိုလ်တရားစုအုပ်စု"
+      },
+      "pali": "satta anusayā",
+      "en": "Seven latent tendencies / underlying inclinations",
+      "mm": "အနုသယတရား (၇) ပါး",
+      "count": 7,
+      "items": {
+        "pali": [
+          "Kāmarāgānusaya",
+          "Paṭighānusaya",
+          "Diṭṭhānusaya",
+          "Vicikicchānusaya",
+          "Mānānusaya",
+          "Bhavarāgānusaya",
+          "Avijjānusaya"
+        ],
+        "en": [
+          "Latent lust for sensuality",
+          "Latent aversion / ill will",
+          "Latent wrong view",
+          "Latent doubt",
+          "Latent conceit",
+          "Latent lust for existence",
+          "Latent ignorance"
+        ],
+        "mm": [
+          "ကာမရာဂါနုသယ",
+          "ပဋိဃာနုသယ",
+          "ဒိဋ္ဌာနုသယ",
+          "ဝိစိကိစ္ဆာနုသယ",
+          "မာနာနုသယ",
+          "ဘဝရာဂါနုသယ",
+          "အဝိဇ္ဇာနုသယ"
+        ]
+      },
+      "definition": {
+        "en": "Dormant defilements lying accumulated in the mental continuum that rise to the surface whenever suitable conditions arise.",
+        "mm": "သင့်လျော်သော အကြောင်းတိုက်ဆိုင်သည့်အခါ ထကြွဖြစ်ပေါ်လာနိုင်သော ကိန်းအောင်းတတ်သည့် အနုသယကိလေသာ (၇) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "unwholesome_all"
+        ],
+        "related_id_89": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        "related_id_121": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        "related_cetasikas_pali": [
+          "Lobha",
+          "Dosa",
+          "Diṭṭhi",
+          "Vicikicchā",
+          "Māna",
+          "Moha"
+        ],
+        "related_cetasikas_en": [
+          "Greed",
+          "Hatred",
+          "Wrong view",
+          "Doubt",
+          "Conceit",
+          "Delusion"
+        ],
+        "related_cetasikas_mm": [
+          "လောဘ",
+          "ဒေါသ",
+          "ဒိဋ္ဌိ",
+          "ဝိစိကိစ္ဆာ",
+          "မာန",
+          "မောဟ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 4,
+      "division": {
+        "pali": "Akusalasaṅgaha",
+        "en": "Unwholesome Categories",
+        "mm": "အကုသိုလ်တရားစုအုပ်စု"
+      },
+      "pali": "dasa saṃyojanāni (suttantika)",
+      "en": "Ten fetters according to the Suttanta method",
+      "mm": "သုတ္တန္တနည်းအရ သံယောဇဉ်တရား (၁၀) ပါး",
+      "count": 10,
+      "items": {
+        "pali": [
+          "Kāmarāgasaṃyojana",
+          "Paṭighasaṃyojana",
+          "Mānasaṃyojana",
+          "Diṭṭhisaṃyojana",
+          "Vicikicchāsaṃyojana",
+          "Sīlabbataparāmāsasaṃyojana",
+          "Bhavarāgasaṃyojana",
+          "Issāsaṃyojana",
+          "Macchariyasaṃyojana",
+          "Avijjāsaṃyojana"
+        ],
+        "en": [
+          "Sensual lust",
+          "Ill will / Aversion",
+          "Conceit",
+          "Wrong view",
+          "Doubt",
+          "Adherence to rules and rituals",
+          "Lust for existence",
+          "Envy",
+          "Avarice",
+          "Ignorance"
+        ],
+        "mm": [
+          "ကာမရာဂသံယောဇဉ်",
+          "ပဋိဃသံယောဇဉ်",
+          "မာနသံယောဇဉ်",
+          "ဒိဋ္ဌိသံယောဇဉ်",
+          "ဝိစိကိစ္ဆာသံယောဇဉ်",
+          "သီလဗ္ဗတပရာမာသသံယောဇဉ်",
+          "ဘဝရာဂသံယောဇဉ်",
+          "ဣဿာသံယောဇဉ်",
+          "မစ္ဆရိယသံယောဇဉ်",
+          "အဝိဇ္ဇာသံယောဇဉ်"
+        ]
+      },
+      "definition": {
+        "en": "Unwholesome mental factors that bind beings to the cycle of rebirth (saṃsāra) and are progressively abandoned along the four supramundane paths (magga).",
+        "mm": "သတ္တဝါတို့ကို သံသရာ၌ ချည်နှောင်ထားတတ်သော အကုသိုလ်သဘောတရားများဖြစ်ပြီး မဂ်ဉာဏ်အဆင့်ဆင့်ဖြင့် ပယ်စွန့်ရသော တရားစုဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "unwholesome_all"
+        ],
+        "related_id_89": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        "related_id_121": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        "related_cetasikas_pali": [
+          "Lobha",
+          "Dosa",
+          "Māna",
+          "Diṭṭhi",
+          "Vicikicchā",
+          "Issā",
+          "Macchariya",
+          "Moha"
+        ],
+        "related_cetasikas_en": [
+          "Greed",
+          "Hatred",
+          "Conceit",
+          "Wrong view",
+          "Doubt",
+          "Envy",
+          "Avarice",
+          "Delusion"
+        ],
+        "related_cetasikas_mm": [
+          "လောဘ",
+          "ဒေါသ",
+          "မာန",
+          "ဒိဋ္ဌိ",
+          "ဝိစိကိစ္ဆာ",
+          "ဣဿာ",
+          "မစ္ဆရိယ",
+          "မောဟ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 5,
+      "division": {
+        "pali": "Akusalasaṅgaha",
+        "en": "Unwholesome Categories",
+        "mm": "အကုသိုလ်တရားစုအုပ်စု"
+      },
+      "pali": "cha nīvaraṇāni",
+      "en": "Six hindrances obstructing wholesome states and meditative absorption",
+      "mm": "ကုသိုလ်တရားနှင့် ဈာန်သမာပတ်တို့ကို ပိတ်ပင်တားဆီးတတ်သော နီဝရဏတရား (၆) ပါး",
+      "count": 6,
+      "items": {
+        "pali": [
+          "Kāmacchandanīvaraṇa",
+          "Byāpādanīvaraṇa",
+          "Thīnamiddhanīvaraṇa",
+          "Uddhaccakukkuccanīvaraṇa",
+          "Vicikicchānīvaraṇa",
+          "Avijjānīvaraṇa"
+        ],
+        "en": [
+          "Sensual desire",
+          "Ill will",
+          "Sloth and torpor",
+          "Restlessness and worry",
+          "Doubt",
+          "Ignorance"
+        ],
+        "mm": [
+          "ကာမစ္ဆန္ဒနီဝရဏ",
+          "ဗျာပါဒနီဝရဏ",
+          "ထီနမိဒ္ဓနီဝရဏ",
+          "ဥဒ္ဓစ္စကုက္ကုစ္စနီဝရဏ",
+          "ဝိစိကိစ္ဆာနီဝရဏ",
+          "အဝိဇ္ဇာနီဝရဏ"
+        ]
+      },
+      "definition": {
+        "en": "Mental obstacles that cover and hinder clarity of mind, concentration (samādhi), and insight wisdom (vipassanā).",
+        "mm": "စိတ်၏ကြည်လင်မှု၊ သမာဓိနှင့် ဝိပဿနာဉာဏ်ဖြစ်ပေါ်မှုကို ဖုံးလွှမ်းပိတ်ပင်တားဆီးတတ်သော အကုသိုလ်တရားများဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "unwholesome_all"
+        ],
+        "related_id_89": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        "related_id_121": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        "related_cetasikas_pali": [
+          "Lobha",
+          "Dosa",
+          "Thīna",
+          "Middha",
+          "Uddhacca",
+          "Kukkucca",
+          "Vicikicchā",
+          "Moha"
+        ],
+        "related_cetasikas_en": [
+          "Greed",
+          "Hatred",
+          "Sloth",
+          "Torpor",
+          "Restlessness",
+          "Worry",
+          "Doubt",
+          "Delusion"
+        ],
+        "related_cetasikas_mm": [
+          "လောဘ",
+          "ဒေါသ",
+          "ထီန",
+          "မိဒ္ဓ",
+          "ဥဒ္ဓစ္စ",
+          "ကုက္ကုစ္စ",
+          "ဝိစိကိစ္ဆာ",
+          "မောဟ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 6,
+      "division": {
+        "pali": "Missakasaṅgaha",
+        "en": "Mixed / Wholesome Categories",
+        "mm": "ကုသိုလ်နှင့် ရောနှောတရားစုအုပ်စု"
+      },
+      "pali": "pañca jhānaṅgāni",
+      "en": "Five factors of meditative absorption (jhāna)",
+      "mm": "ဈာန်အင်္ဂါ (၅) ပါး",
+      "count": 5,
+      "items": {
+        "pali": [
+          "Vitakka",
+          "Vicāra",
+          "Pīti",
+          "Sukha",
+          "Ekaggatā"
+        ],
+        "en": [
+          "Initial application",
+          "Sustained application",
+          "Zest / Rapture",
+          "Blissful happiness",
+          "One-pointedness"
+        ],
+        "mm": [
+          "ဝိတက်",
+          "ဝိစာရ",
+          "ပီတိ",
+          "သုခ",
+          "ဧကဂ္ဂတာ"
+        ]
+      },
+      "definition": {
+        "en": "Constituent mental factors that anchor and elevate consciousness in fine-material jhānas, progressively refined across jhāna stages.",
+        "mm": "ရူပါဝစရဈာန်စိတ်များ၌ စိတ်ကို အာရုံ၌ သက်ဝင်တည်ကြည်စေသော အင်္ဂါတရားများဖြစ်ပြီး ဈာန်အဆင့်အလိုက် အဆင့်ဆင့် သိမ်မွေ့သွားသည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "wholesome_rupavacara_jhana"
+        ],
+        "related_id_89": [55, 56, 57, 58, 59],
+        "related_id_121": [55, 56, 57, 58, 59],
+        "related_cetasikas_pali": [
+          "Vitakka",
+          "Vicāra",
+          "Pīti",
+          "Vedanā",
+          "Ekaggatā"
+        ],
+        "related_cetasikas_en": [
+          "Initial application",
+          "Sustained application",
+          "Zest / Rapture",
+          "Feeling",
+          "One-pointedness"
+        ],
+        "related_cetasikas_mm": [
+          "ဝိတက္က",
+          "ဝိစာရ",
+          "ပီတိ",
+          "ဝေဒနာ",
+          "ဧကဂ္ဂတာ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 7,
+      "division": {
+        "pali": "Missakasaṅgaha",
+        "en": "Mixed / Wholesome Categories",
+        "mm": "ကုသိုလ်နှင့် ရောနှောတရားစုအုပ်စု"
+      },
+      "pali": "pañca indriyāni (kusalamissaka)",
+      "en": "Five controlling faculties in wholesome and mixed contexts",
+      "mm": "ကုသိုလ်နှင့် မိဿကဆိုင်ရာ ဣန္ဒြေ (၅) ပါး",
+      "count": 5,
+      "items": {
+        "pali": [
+          "Saddhindriya",
+          "Vīriyindriya",
+          "Satindriya",
+          "Samādhindriya",
+          "Paññindriya"
+        ],
+        "en": [
+          "Faculty of faith / confidence",
+          "Faculty of energy / effort",
+          "Faculty of mindfulness",
+          "Faculty of concentration",
+          "Faculty of wisdom"
+        ],
+        "mm": [
+          "သဒ္ဓိန္ဒြေ",
+          "ဝီရိယိန္ဒြေ",
+          "သတိန္ဒြေ",
+          "သမာဓိန္ဒြေ",
+          "ပညိန္ဒြေ"
+        ]
+      },
+      "definition": {
+        "en": "Leading wholesome mental faculties governing confidence, effort, mindfulness, concentration, and wisdom in wholesome consciousnesses.",
+        "mm": "ကုသိုလ်စိတ်များ၌ ယုံကြည်မှု၊ ဝီရိယ၊ သတိ၊ သမာဓိ၊ ပညာတို့ကို အစိုးရစွာ ဦးဆောင်တတ်သော ဣန္ဒြေတရား (၅) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "wholesome_mahakusala",
+          "wholesome_rupavacara_jhana",
+          "lokuttara_magga"
+        ],
+        "related_id_89": [23, 24, 25, 26, 27, 28, 29, 30, 55, 56, 57, 58, 59, 81, 82, 83, 84],
+        "related_id_121": [23, 24, 25, 26, 27, 28, 29, 30, 55, 56, 57, 58, 59, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100],
+        "related_cetasikas_pali": [
+          "Saddhā",
+          "Viriya",
+          "Sati",
+          "Ekaggatā",
+          "Paññā"
+        ],
+        "related_cetasikas_en": [
+          "Faith",
+          "Energy",
+          "Mindfulness",
+          "One-pointedness",
+          "Wisdom"
+        ],
+        "related_cetasikas_mm": [
+          "သဒ္ဓါ",
+          "ဝီရိယ",
+          "သတိ",
+          "ဧကဂ္ဂတာ",
+          "ပညာ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 8,
+      "division": {
+        "pali": "Bodhipakkhiyasaṅgaha",
+        "en": "Requisites of Enlightenment",
+        "mm": "ဗောဓိပက္ခိယတရားအုပ်စု"
+      },
+      "pali": "cattāro satipaṭṭhānā",
+      "en": "Four foundations of mindfulness",
+      "mm": "သတိပဋ္ဌာန်တရား (၄) ပါး",
+      "count": 4,
+      "items": {
+        "pali": [
+          "Kāyānupassanā satipaṭṭhāna",
+          "Vedanānupassanā satipaṭṭhāna",
+          "Cittānupassanā satipaṭṭhāna",
+          "Dhammānupassanā satipaṭṭhāna"
+        ],
+        "en": [
+          "Contemplation of the body",
+          "Contemplation of feelings",
+          "Contemplation of consciousness",
+          "Contemplation of mental objects / dhammas"
+        ],
+        "mm": [
+          "ကာယာနုပဿနာ သတိပဋ္ဌာန်",
+          "ဝေဒနာနုပဿနာ သတိပဋ္ဌာန်",
+          "စိတ္တာနုပဿနာ သတိပဋ္ဌာန်",
+          "ဓမ္မာနုပဿနာ သတိပဋ္ဌာန်"
+        ]
+      },
+      "definition": {
+        "en": "Direct mindfulness applied systematically to body, feeling, mind, and dhamma categories as the path leading to purity and awakening.",
+        "mm": "ကာယ၊ ဝေဒနာ၊ စိတ်၊ ဓမ္မဟူသော အာရုံတို့၌ သတိကို ခိုင်မြဲစွာ စိုက်ထူရှုမှတ်သော သတိပဋ္ဌာန်တရား (၄) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "wholesome_mahakusala",
+          "lokuttara_magga"
+        ],
+        "related_id_89": [23, 24, 25, 26, 27, 28, 29, 30, 81, 82, 83, 84],
+        "related_id_121": [23, 24, 25, 26, 27, 28, 29, 30, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100],
+        "related_cetasikas_pali": [
+          "Sati",
+          "Paññā"
+        ],
+        "related_cetasikas_en": [
+          "Mindfulness",
+          "Wisdom"
+        ],
+        "related_cetasikas_mm": [
+          "သတိ",
+          "ပညာ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 9,
+      "division": {
+        "pali": "Bodhipakkhiyasaṅgaha",
+        "en": "Requisites of Enlightenment",
+        "mm": "ဗောဓိပက္ခိယတရားအုပ်စု"
+      },
+      "pali": "cattāro sammappadhānā",
+      "en": "Four right efforts",
+      "mm": "သမ္မပ္ပဓာန်တရား (၄) ပါး",
+      "count": 4,
+      "items": {
+        "pali": [
+          "Saṃvarappadhāna",
+          "Pahānappadhāna",
+          "Bhāvanāppadhāna",
+          "Anurakkhaṇāppadhāna"
+        ],
+        "en": [
+          "Effort to restrain unarisen unwholesome states",
+          "Effort to abandon arisen unwholesome states",
+          "Effort to develop unarisen wholesome states",
+          "Effort to maintain arisen wholesome states"
+        ],
+        "mm": [
+          "သံဝရပ္ပဓာန် (မဖြစ်သေးသော အကုသိုလ်ကို မဖြစ်စေရန် စောင့်စည်းခြင်း)",
+          "ပဟာနပ္ပဓာန် (ဖြစ်ပြီးသော အကုသိုလ်ကို ပယ်စွန့်ခြင်း)",
+          "ဘာဝနာပ္ပဓာန် (မဖြစ်သေးသော ကုသိုလ်ကို ဖြစ်ပွားစေခြင်း)",
+          "အနုရက္ခဏာပ္ပဓာန် (ဖြစ်ပြီးသော ကုသိုလ်ကို တည်တံ့စေခြင်း)"
+        ]
+      },
+      "definition": {
+        "en": "Fourfold right exertion (viriya) directed at preventing and abandoning unwholesome states while cultivating and preserving wholesome states.",
+        "mm": "အကုသိုလ်ကို ပယ်ရှားစောင့်စည်း၍ ကုသိုလ်ကို ဖြစ်ပွားတည်တံ့စေသော လုံ့လဝီရိယ သမ္မပ္ပဓာန်တရား (၄) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "wholesome_mahakusala",
+          "lokuttara_magga"
+        ],
+        "related_id_89": [23, 24, 25, 26, 27, 28, 29, 30, 81, 82, 83, 84],
+        "related_id_121": [23, 24, 25, 26, 27, 28, 29, 30, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100],
+        "related_cetasikas_pali": [
+          "Viriya"
+        ],
+        "related_cetasikas_en": [
+          "Energy"
+        ],
+        "related_cetasikas_mm": [
+          "ဝီရိယ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 10,
+      "division": {
+        "pali": "Bodhipakkhiyasaṅgaha",
+        "en": "Requisites of Enlightenment",
+        "mm": "ဗောဓိပက္ခိယတရားအုပ်စု"
+      },
+      "pali": "cattāro iddhipādā",
+      "en": "Four bases of spiritual success / power",
+      "mm": "ဣဒ္ဓိပါဒ်တရား (၄) ပါး",
+      "count": 4,
+      "items": {
+        "pali": [
+          "Chandiddhipāda",
+          "Vīriyiddhipāda",
+          "Cittiddhipāda",
+          "Vīmaṃsiddhipāda"
+        ],
+        "en": [
+          "Basis of success through zeal / desire-to-do",
+          "Basis of success through energy",
+          "Basis of success through consciousness",
+          "Basis of success through investigation / wisdom"
+        ],
+        "mm": [
+          "ဆန္ဒိဒ္ဓိပါဒ်",
+          "ဝီရိယိဒ္ဓိပါဒ်",
+          "စိတ္တိဒ္ဓိပါဒ်",
+          "ဝီမံသိဒ္ဓိပါဒ်"
+        ]
+      },
+      "definition": {
+        "en": "Dominant factors of zeal, energy, mind, and investigation that bring spiritual attainment and enlightenment to fulfillment.",
+        "mm": "ကုသိုလ်ဈာန်မဂ်ဖိုလ် ပြီးမြောက်အောင်မြင်စေတတ်သော ဆန္ဒ၊ ဝီရိယ၊ စိတ္တ၊ ဝီမံသ ဣဒ္ဓိပါဒ်တရား (၄) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "wholesome_rupavacara_jhana",
+          "lokuttara_magga"
+        ],
+        "related_id_89": [55, 56, 57, 58, 59, 81, 82, 83, 84],
+        "related_id_121": [55, 56, 57, 58, 59, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100],
+        "related_cetasikas_pali": [
+          "Chanda",
+          "Viriya",
+          "Paññā"
+        ],
+        "related_cetasikas_en": [
+          "Desire to act",
+          "Energy",
+          "Wisdom"
+        ],
+        "related_cetasikas_mm": [
+          "ဆန္ဒ",
+          "ဝီရိယ",
+          "ပညာ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 11,
+      "division": {
+        "pali": "Bodhipakkhiyasaṅgaha",
+        "en": "Requisites of Enlightenment",
+        "mm": "ဗောဓိပက္ခိယတရားအုပ်စု"
+      },
+      "pali": "satta bojjhaṅgā",
+      "en": "Seven factors of enlightenment",
+      "mm": "ဗောဇ္ဈင်တရား (၇) ပါး",
+      "count": 7,
+      "items": {
+        "pali": [
+          "Satisambojjhaṅga",
+          "Dhammavicayasambojjhaṅga",
+          "Vīriyasambojjhaṅga",
+          "Pītisambojjhaṅga",
+          "Passaddhisambojjhaṅga",
+          "Samādhisambojjhaṅga",
+          "Upekkhāsambojjhaṅga"
+        ],
+        "en": [
+          "Mindfulness enlightenment factor",
+          "Investigation-of-states enlightenment factor",
+          "Energy enlightenment factor",
+          "Zest / rapture enlightenment factor",
+          "Tranquility enlightenment factor",
+          "Concentration enlightenment factor",
+          "Equanimity enlightenment factor"
+        ],
+        "mm": [
+          "သတိသမ္ဗောဇ္ဈင်",
+          "ဓမ္မဝိစယသမ္ဗောဇ္ဈင်",
+          "ဝီရိယသမ္ဗောဇ္ဈင်",
+          "ပီတိသမ္ဗောဇ္ဈင်",
+          "ပဿဒ္ဓိသမ္ဗောဇ္ဈင်",
+          "သမာဓိသမ္ဗောဇ္ဈင်",
+          "ဥပေက္ခာသမ္ဗောဇ္ဈင်"
+        ]
+      },
+      "definition": {
+        "en": "Seven constituent factors of awakening that ripen realization and culminate in enlightenment.",
+        "mm": "သစ္စာလေးပါးကို သိမြင်ခြင်း (ဗောဓိ) ဉာဏ်သို့ ရောက်စေတတ်သော ဗောဇ္ဈင်တရား (၇) ပါး ဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "wholesome_mahakusala",
+          "lokuttara_magga"
+        ],
+        "related_id_89": [23, 24, 25, 26, 27, 28, 29, 30, 81, 82, 83, 84],
+        "related_id_121": [23, 24, 25, 26, 27, 28, 29, 30, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100],
+        "related_cetasikas_pali": [
+          "Sati",
+          "Paññā",
+          "Viriya",
+          "Pīti",
+          "Kāyapassaddhi",
+          "Ekaggatā",
+          "Tatramajjhattatā"
+        ],
+        "related_cetasikas_en": [
+          "Mindfulness",
+          "Wisdom",
+          "Energy",
+          "Zest",
+          "Tranquility of mental body",
+          "One-pointedness",
+          "Equanimity"
+        ],
+        "related_cetasikas_mm": [
+          "သတိ",
+          "ပညာ",
+          "ဝီရိယ",
+          "ပီတိ",
+          "ကာယပဿဒ္ဓိ",
+          "ဧကဂ္ဂတာ",
+          "တတြမဇ္ဈတ္တတာ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 12,
+      "division": {
+        "pali": "Bodhipakkhiyasaṅgaha",
+        "en": "Requisites of Enlightenment",
+        "mm": "ဗောဓိပက္ခိယတရားအုပ်စု"
+      },
+      "pali": "aṭṭha ariyaṭṭhaṅgikamagga",
+      "en": "Noble Eightfold Path",
+      "mm": "အရိယမဂ္ဂင် (၈) ပါး",
+      "count": 8,
+      "items": {
+        "pali": [
+          "Sammādiṭṭhi",
+          "Sammāsaṅkappa",
+          "Sammāvācā",
+          "Sammākammanta",
+          "Sammā-ājīva",
+          "Sammāvāyāma",
+          "Sammāsati",
+          "Sammāsamādhi"
+        ],
+        "en": [
+          "Right view",
+          "Right intention",
+          "Right speech",
+          "Right action",
+          "Right livelihood",
+          "Right effort",
+          "Right mindfulness",
+          "Right concentration"
+        ],
+        "mm": [
+          "သမ္မာဒိဋ္ဌိ",
+          "သမ္မာသင်္ကပ္ပ",
+          "သမ္မာဝါစာ",
+          "သမ္မာကမ္မန္တ",
+          "သမ္မာအာဇီဝ",
+          "သမ္မာဝါယာမ",
+          "သမ္မာသတိ",
+          "သမ္မာသမာဓိ"
+        ]
+      },
+      "definition": {
+        "en": "The eightfold path factors leading to awakening and cessation of suffering, present concurrently in supramundane path consciousness (lokuttara magga).",
+        "mm": "နိဗ္ဗာန်သို့ မျက်မှောက်ပြုစေနိုင်သော မဂ္ဂင်တရား (၈) ပါးဖြစ်ပြီး လောကုတ္တရာမဂ်စိတ်၌ တစ်ပြိုင်နက် ပြည့်စုံစွာ ဖြစ်ပေါ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "lokuttara_magga"
+        ],
+        "related_id_89": [81, 82, 83, 84],
+        "related_id_121": [81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100],
+        "related_cetasikas_pali": [
+          "Paññā",
+          "Vitakka",
+          "Sammāvācā",
+          "Sammākammanta",
+          "Sammā-ājīva",
+          "Viriya",
+          "Sati",
+          "Ekaggatā"
+        ],
+        "related_cetasikas_en": [
+          "Wisdom",
+          "Initial application",
+          "Right speech",
+          "Right action",
+          "Right livelihood",
+          "Energy",
+          "Mindfulness",
+          "One-pointedness"
+        ],
+        "related_cetasikas_mm": [
+          "ပညာ",
+          "ဝိတက္က",
+          "သမ္မာဝါစာ",
+          "သမ္မာကမ္မန္တ",
+          "သမ္မာအာဇီဝ",
+          "ဝီရိယ",
+          "သတိ",
+          "ဧကဂ္ဂတာ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 13,
+      "division": {
+        "pali": "Sabbasaṅgaha",
+        "en": "All-Encompassing Categories",
+        "mm": "သဗ္ဗသင်္ဂဟတရားစုအုပ်စု"
+      },
+      "pali": "pañcakkhandhā",
+      "en": "Five aggregates of existence",
+      "mm": "ခန္ဓာ (၅) ပါး",
+      "count": 5,
+      "items": {
+        "pali": [
+          "Rūpakkhandha",
+          "Vedanākkhandha",
+          "Saññākkhandha",
+          "Saṅkhārakkhandha",
+          "Viññāṇakkhandha"
+        ],
+        "en": [
+          "Aggregate of materiality",
+          "Aggregate of feeling",
+          "Aggregate of perception",
+          "Aggregate of mental formations",
+          "Aggregate of consciousness"
+        ],
+        "mm": [
+          "ရူပက္ခန္ဓာ",
+          "ဝေဒနာက္ခန္ဓာ",
+          "သညာက္ခန္ဓာ",
+          "သင်္ခါရက္ခန္ဓာ",
+          "ဝိညာဏက္ခန္ဓာ"
+        ]
+      },
+      "definition": {
+        "en": "The comprehensive classification of conditioned phenomena (saṅkhāra dhamma) into material form and four mental aggregates.",
+        "mm": "သင်္ခါရတရားအားလုံးကို ရုပ်အုပ်စုနှင့် စိတ်စေတသိက်အုပ်စု (၄) ခုအဖြစ် အကျုံးဝင်စွာ ခွဲခြားပြသသော တရားစုဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "all_cittas_89"
+        ],
+        "related_id_89": "all_1_to_89",
+        "related_id_121": "all_1_to_121",
+        "related_cetasikas_pali": [
+          "Vedanā",
+          "Saññā",
+          "Cetanā"
+        ],
+        "related_cetasikas_en": [
+          "Feeling",
+          "Perception",
+          "Volition"
+        ],
+        "related_cetasikas_mm": [
+          "ဝေဒနာ",
+          "သညာ",
+          "စေတနာ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 14,
+      "division": {
+        "pali": "Sabbasaṅgaha",
+        "en": "All-Encompassing Categories",
+        "mm": "သဗ္ဗသင်္ဂဟတရားစုအုပ်စု"
+      },
+      "pali": "dvādasāyatanāni",
+      "en": "Twelve sense bases (āyatana)",
+      "mm": "အာယတန (၁၂) ပါး",
+      "count": 12,
+      "items": {
+        "pali": [
+          "Cakkhāyatana",
+          "Rūpāyatana",
+          "Sotāyatana",
+          "Saddāyatana",
+          "Ghānāyatana",
+          "Gandhāyatana",
+          "Jivhāyatana",
+          "Rasāyatana",
+          "Kāyāyatana",
+          "Phoṭṭhabbāyatana",
+          "Manāyatana",
+          "Dhammāyatana"
+        ],
+        "en": [
+          "Eye base",
+          "Visible form base",
+          "Ear base",
+          "Sound base",
+          "Nose base",
+          "Odor base",
+          "Tongue base",
+          "Taste base",
+          "Body base",
+          "Tangible object base",
+          "Mind base",
+          "Mental object / dhamma base"
+        ],
+        "mm": [
+          "စက္ခာယတန",
+          "ရူပါယတန",
+          "သောတာယတန",
+          "သဒ္ဒါယတန",
+          "ဃာနာယတန",
+          "ဂန္ဓာယတန",
+          "ဇိဝှါယတန",
+          "ရသာယတန",
+          "ကာယာယတန",
+          "ဖောဋ္ဌဗ္ဗာယတန",
+          "မနာယတန",
+          "ဓမ္မာယတန"
+        ]
+      },
+      "definition": {
+        "en": "Twelve spheres serving as doors and objects for cognitive processes, encompassing all conditioned and unconditioned dhammas.",
+        "mm": "သိမှုဖြစ်စဉ်အတွက် ကြောင်းနှင့် အာရုံအဖြစ် ဆောင်ရွက်သော အာယတန (၁၂) ပါးဖြစ်ပြီး ပရမတ္ထတရားအားလုံးကို ခြုံငုံမိသည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "all_cittas_89"
+        ],
+        "related_id_89": "all_1_to_89",
+        "related_id_121": "all_1_to_121",
+        "related_cetasikas_pali": [
+          "Vedanā",
+          "Saññā",
+          "Cetanā"
+        ],
+        "related_cetasikas_en": [
+          "Feeling",
+          "Perception",
+          "Volition"
+        ],
+        "related_cetasikas_mm": [
+          "ဝေဒနာ",
+          "သညာ",
+          "စေတနာ"
+        ]
+      }
+    },
+    {
+      "id_samuccaya": 15,
+      "division": {
+        "pali": "Sabbasaṅgaha",
+        "en": "All-Encompassing Categories",
+        "mm": "သဗ္ဗသင်္ဂဟတရားစုအုပ်စု"
+      },
+      "pali": "aṭṭhārasa dhātuyo",
+      "en": "Eighteen elements (dhātu)",
+      "mm": "ဓာတ် (၁၈) ပါး",
+      "count": 18,
+      "items": {
+        "pali": [
+          "Cakkhuviññāṇadhātu",
+          "Rūpadhātu",
+          "Sotaviññāṇadhātu",
+          "Saddadhātu",
+          "Ghānaviññāṇadhātu",
+          "Gandhadhātu",
+          "Jivhāviññāṇadhātu",
+          "Rasadhātu",
+          "Kāyaviññāṇadhātu",
+          "Phoṭṭhabbadhātu",
+          "Cakkhudhātu",
+          "Sotadhātu",
+          "Ghānadhātu",
+          "Jivhādhātu",
+          "Kāyadhātu",
+          "Manodhātu",
+          "Manoviññāṇadhātu",
+          "Dhammadhātu"
+        ],
+        "en": [
+          "Eye-consciousness element",
+          "Visible form element",
+          "Ear-consciousness element",
+          "Sound element",
+          "Nose-consciousness element",
+          "Odor element",
+          "Tongue-consciousness element",
+          "Taste element",
+          "Body-consciousness element",
+          "Tangible object element",
+          "Eye element",
+          "Ear element",
+          "Nose element",
+          "Tongue element",
+          "Body element",
+          "Mind element",
+          "Mind-consciousness element",
+          "Mental object / dhamma element"
+        ],
+        "mm": [
+          "စက္ခုဝိညာဏဓာတ်",
+          "ရူပဓာတ်",
+          "သောတဝိညာဏဓာတ်",
+          "သဒ္ဒဓာတ်",
+          "ဃာနဝိညာဏဓာတ်",
+          "ဂန္ဓဓာတ်",
+          "ဇိဝှါဝိညာဏဓာတ်",
+          "ရသဓာတ်",
+          "ကာယဝိညာဏဓာတ်",
+          "ဖောဋ္ဌဗ္ဗဓာတ်",
+          "စက္ခုဓာတ်",
+          "သောတဓာတ်",
+          "ဃာနဓာတ်",
+          "ဇိဝှါဓာတ်",
+          "ကာယဓာတ်",
+          "မနောဓာတ်",
+          "မနောဝိညာဏဓာတ်",
+          "ဓမ္မဓာတ်"
+        ]
+      },
+      "definition": {
+        "en": "Eighteen fundamental elements analyzing cognitive faculties, sense objects, consciousness elements, and dhammas without postulating an underlying self.",
+        "mm": "အတ္တသဘောမရှိဘဲ သိမှု၊ အာရုံနှင့် ဓမ္မသဘာဝများကို အခြေခံဓာတ် (၁၈) ပါးဖြင့် အသေးစိတ်ခွဲခြမ်းပြသော တရားစုဖြစ်သည်။"
+      },
+      "links": {
+        "citta_index_keys": [
+          "all_cittas_89"
+        ],
+        "related_id_89": "all_1_to_89",
+        "related_id_121": "all_1_to_121",
+        "related_cetasikas_pali": [
+          "Vedanā",
+          "Saññā",
+          "Cetanā"
+        ],
+        "related_cetasikas_en": [
+          "Feeling",
+          "Perception",
+          "Volition"
+        ],
+        "related_cetasikas_mm": [
+          "ဝေဒနာ",
+          "သညာ",
+          "စေတနာ"
+        ]
+      }
+    }
+  ]
+}

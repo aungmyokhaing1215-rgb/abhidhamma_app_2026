@@ -1,6 +1,13 @@
 import { useEffect, useState } from "react";
 import { ArrowRightIcon, CloseIcon } from "./Icons";
 import CittaEnrichedDetails from "./CittaEnrichedDetails";
+import PakinnakaEnrichedPanel from "./PakinnakaEnrichedPanel";
+import VithiEnrichedPanel from "./VithiEnrichedPanel";
+import VithimuttaEnrichedPanel from "./VithimuttaEnrichedPanel";
+import RupaEnrichedPanel from "./RupaEnrichedPanel";
+import SamuccayaEnrichedPanel from "./SamuccayaEnrichedPanel";
+import PaccayaEnrichedPanel from "./PaccayaEnrichedPanel";
+import KammatthanaEnrichedPanel from "./KammatthanaEnrichedPanel";
 import { getEnrichedCitta, getParicchedaByNumber } from "../lib/abhidhammaLoader";
 import { toMyanmarDigits } from "../lib/content";
 import { BOOKMARK_KEY, notifyProgressChange } from "../lib/progress";
@@ -1006,6 +1013,132 @@ export default function ChapterExplorer({ chapterNumber, onBack, onNavigate }) {
             <span aria-hidden="true">❡</span>
             ပါဠိတော်နှင့် ဂါထာများ
           </button>
+          {chapter.number === 3 ? (
+            <button
+              type="button"
+              role="tab"
+              id="chapter-tab-pakinnaka"
+              aria-selected={activeTab === "pakinnaka"}
+              aria-controls="chapter-panel-pakinnaka"
+              onClick={() => setActiveTab("pakinnaka")}
+              className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition ${
+                activeTab === "pakinnaka"
+                  ? "bg-gold-500/15 text-gold-300 shadow-[inset_0_0_0_1px_rgba(234,179,8,0.3)]"
+                  : "text-slate-400 hover:bg-slate-800/60 hover:text-white"
+              }`}
+            >
+              <span aria-hidden="true">✦</span>
+              ပကိဏ်းအကျယ်
+            </button>
+          ) : null}
+          {chapter.number === 4 ? (
+            <button
+              type="button"
+              role="tab"
+              id="chapter-tab-vithi"
+              aria-selected={activeTab === "vithi"}
+              aria-controls="chapter-panel-vithi"
+              onClick={() => setActiveTab("vithi")}
+              className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition ${
+                activeTab === "vithi"
+                  ? "bg-gold-500/15 text-gold-300 shadow-[inset_0_0_0_1px_rgba(234,179,8,0.3)]"
+                  : "text-slate-400 hover:bg-slate-800/60 hover:text-white"
+              }`}
+            >
+              <span aria-hidden="true">⌁</span>
+              ဝီထိအကျယ်
+            </button>
+          ) : null}
+          {chapter.number === 5 ? (
+            <button
+              type="button"
+              role="tab"
+              id="chapter-tab-vithimutta"
+              aria-selected={activeTab === "vithimutta"}
+              aria-controls="chapter-panel-vithimutta"
+              onClick={() => setActiveTab("vithimutta")}
+              className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition ${
+                activeTab === "vithimutta"
+                  ? "bg-gold-500/15 text-gold-300 shadow-[inset_0_0_0_1px_rgba(234,179,8,0.3)]"
+                  : "text-slate-400 hover:bg-slate-800/60 hover:text-white"
+              }`}
+            >
+              <span aria-hidden="true">◌</span>
+              ဝီထိမုတ်အကျယ်
+            </button>
+          ) : null}
+          {chapter.number === 6 ? (
+            <button
+              type="button"
+              role="tab"
+              id="chapter-tab-rupa"
+              aria-selected={activeTab === "rupa"}
+              aria-controls="chapter-panel-rupa"
+              onClick={() => setActiveTab("rupa")}
+              className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition ${
+                activeTab === "rupa"
+                  ? "bg-gold-500/15 text-gold-300 shadow-[inset_0_0_0_1px_rgba(234,179,8,0.3)]"
+                  : "text-slate-400 hover:bg-slate-800/60 hover:text-white"
+              }`}
+            >
+              <span aria-hidden="true">▦</span>
+              ရုပ်အကျယ်
+            </button>
+          ) : null}
+          {chapter.number === 7 ? (
+            <button
+              type="button"
+              role="tab"
+              id="chapter-tab-samuccaya"
+              aria-selected={activeTab === "samuccaya"}
+              aria-controls="chapter-panel-samuccaya"
+              onClick={() => setActiveTab("samuccaya")}
+              className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition ${
+                activeTab === "samuccaya"
+                  ? "bg-gold-500/15 text-gold-300 shadow-[inset_0_0_0_1px_rgba(234,179,8,0.3)]"
+                  : "text-slate-400 hover:bg-slate-800/60 hover:text-white"
+              }`}
+            >
+              <span aria-hidden="true">✧</span>
+              သမုစ္စည်းအကျယ်
+            </button>
+          ) : null}
+          {chapter.number === 8 ? (
+            <button
+              type="button"
+              role="tab"
+              id="chapter-tab-paccaya"
+              aria-selected={activeTab === "paccaya"}
+              aria-controls="chapter-panel-paccaya"
+              onClick={() => setActiveTab("paccaya")}
+              className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition ${
+                activeTab === "paccaya"
+                  ? "bg-gold-500/15 text-gold-300 shadow-[inset_0_0_0_1px_rgba(234,179,8,0.3)]"
+                  : "text-slate-400 hover:bg-slate-800/60 hover:text-white"
+              }`}
+            >
+              <span aria-hidden="true">⛓</span>
+              ပစ္စည်းအကျယ်
+            </button>
+          ) : null}
+          {chapter.number === 9 ? (
+            <button
+              type="button"
+              role="tab"
+              id="chapter-tab-kammatthana"
+              aria-selected={activeTab === "kammatthana"}
+              aria-controls="chapter-panel-kammatthana"
+              onClick={() => setActiveTab("kammatthana")}
+              className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition ${
+                activeTab === "kammatthana"
+                  ? "bg-gold-500/15 text-gold-300 shadow-[inset_0_0_0_1px_rgba(234,179,8,0.3)]"
+                  : "text-slate-400 hover:bg-slate-800/60 hover:text-white"
+              }`}
+            >
+              <span aria-hidden="true">☸</span>
+              ကမ္မဋ္ဌာန်းအကျယ်
+            </button>
+          ) : null}
         </div>
 
         <div className="mt-4">
@@ -1022,7 +1155,9 @@ export default function ChapterExplorer({ chapterNumber, onBack, onNavigate }) {
                 onSelect={setSelectedItem}
               />
             </div>
-          ) : (
+          ) : null}
+
+          {activeTab === "pali" ? (
             <div
               role="tabpanel"
               id="chapter-panel-pali"
@@ -1038,7 +1173,77 @@ export default function ChapterExplorer({ chapterNumber, onBack, onNavigate }) {
                 onToggleBookmark={toggleBookmark}
               />
             </div>
-          )}
+          ) : null}
+
+          {activeTab === "pakinnaka" && chapter.number === 3 ? (
+            <div
+              role="tabpanel"
+              id="chapter-panel-pakinnaka"
+              aria-labelledby="chapter-tab-pakinnaka"
+            >
+              <PakinnakaEnrichedPanel />
+            </div>
+          ) : null}
+
+          {activeTab === "vithi" && chapter.number === 4 ? (
+            <div
+              role="tabpanel"
+              id="chapter-panel-vithi"
+              aria-labelledby="chapter-tab-vithi"
+            >
+              <VithiEnrichedPanel />
+            </div>
+          ) : null}
+
+          {activeTab === "vithimutta" && chapter.number === 5 ? (
+            <div
+              role="tabpanel"
+              id="chapter-panel-vithimutta"
+              aria-labelledby="chapter-tab-vithimutta"
+            >
+              <VithimuttaEnrichedPanel />
+            </div>
+          ) : null}
+
+          {activeTab === "rupa" && chapter.number === 6 ? (
+            <div
+              role="tabpanel"
+              id="chapter-panel-rupa"
+              aria-labelledby="chapter-tab-rupa"
+            >
+              <RupaEnrichedPanel />
+            </div>
+          ) : null}
+
+          {activeTab === "samuccaya" && chapter.number === 7 ? (
+            <div
+              role="tabpanel"
+              id="chapter-panel-samuccaya"
+              aria-labelledby="chapter-tab-samuccaya"
+            >
+              <SamuccayaEnrichedPanel />
+            </div>
+          ) : null}
+
+          {activeTab === "paccaya" && chapter.number === 8 ? (
+            <div
+              role="tabpanel"
+              id="chapter-panel-paccaya"
+              aria-labelledby="chapter-tab-paccaya"
+            >
+              <PaccayaEnrichedPanel />
+            </div>
+          ) : null}
+
+          {activeTab === "kammatthana" && chapter.number === 9 ? (
+            <div
+              role="tabpanel"
+              id="chapter-panel-kammatthana"
+              aria-labelledby="chapter-tab-kammatthana"
+            >
+              <KammatthanaEnrichedPanel />
+            </div>
+          ) : null}
         </div>
       </section>
 

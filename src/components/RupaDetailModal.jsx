@@ -1,7 +1,11 @@
 import ModalShell from "./ModalShell";
 import { toMyanmarDigits } from "../lib/content";
+import {
+  openCetasikaDetail,
+  openCittaAnalyzer,
+} from "../lib/uiEvents";
 
-function IdChips({ label, ids }) {
+function IdChips({ label, ids, onSelect }) {
   if (!Array.isArray(ids) || ids.length === 0) return null;
   return (
     <div>
@@ -14,14 +18,25 @@ function IdChips({ label, ids }) {
         </span>
       </div>
       <div className="mt-1.5 flex max-h-24 flex-wrap gap-1 overflow-y-auto">
-        {ids.map((id) => (
-          <span
-            key={label + "-" + id}
-            className="rounded-md border border-slate-700/60 bg-slate-900/50 px-1.5 py-0.5 text-[10px] text-slate-400"
-          >
-            {String(id)}
-          </span>
-        ))}
+        {ids.map((id) =>
+          onSelect ? (
+            <button
+              key={label + "-" + id}
+              type="button"
+              onClick={() => onSelect(id)}
+              className="rounded-md border border-gold-500/30 bg-gold-500/10 px-1.5 py-0.5 text-[10px] text-gold-300 transition hover:border-gold-500/60"
+            >
+              {String(id)}
+            </button>
+          ) : (
+            <span
+              key={label + "-" + id}
+              className="rounded-md border border-slate-700/60 bg-slate-900/50 px-1.5 py-0.5 text-[10px] text-slate-400"
+            >
+              {String(id)}
+            </span>
+          ),
+        )}
       </div>
     </div>
   );
@@ -114,10 +129,15 @@ export default function RupaDetailModal({ rupa, origins, onClose }) {
             ဆက်စပ် တရားများ
           </p>
           <div className="mt-2 grid gap-3 sm:grid-cols-2">
-            <IdChips label="Citta IDs (89)" ids={rupa.linkedCittaIds89} />
+            <IdChips
+              label="Citta IDs (89)"
+              ids={rupa.linkedCittaIds89}
+              onSelect={openCittaAnalyzer}
+            />
             <IdChips
               label="Cetasika IDs"
               ids={rupa.linkedCetasikaIds}
+              onSelect={openCetasikaDetail}
             />
             <IdChips
               label="Vīthimutta IDs"

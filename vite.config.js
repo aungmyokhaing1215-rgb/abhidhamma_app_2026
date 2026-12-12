@@ -12,4 +12,33 @@ export default defineConfig({
   plugins: [react(),
     tailwindcss(),
   ],
+  build: {
+    chunkSizeWarningLimit: 900,
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [
+            {
+              name: 'vendor',
+              test: /node_modules[\\/]/,
+            },
+            {
+              debugName: 'data-files',
+              name: (moduleId) => {
+                const normalized = moduleId.replace(/\\/g, '/');
+                if (!normalized.includes('/src/lib/data/')) return null;
+                const fileName = normalized.split('/').pop() ?? '';
+                if (/^00[1-9]_.*\.json$/.test(fileName)) {
+                  return 'data-' + fileName.replace(/\.json$/, '').toLowerCase();
+                }
+                if (fileName.endsWith('.json')) return 'data-core';
+                return null;
+              },
+              test: /src[\\/]lib[\\/]data[\\/]/,
+            },
+          ],
+        },
+      },
+    },
+  },
 })

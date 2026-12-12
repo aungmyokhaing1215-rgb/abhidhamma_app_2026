@@ -1,7 +1,11 @@
 import ModalShell from "./ModalShell";
 import { toMyanmarDigits } from "../lib/content";
+import {
+  openCetasikaDetail,
+  openCittaAnalyzer,
+} from "../lib/uiEvents";
 
-function IdChips({ label, ids }) {
+function IdChips({ label, ids, onSelect }) {
   if (!Array.isArray(ids) || ids.length === 0) return null;
 
   return (
@@ -15,14 +19,25 @@ function IdChips({ label, ids }) {
         </span>
       </div>
       <div className="mt-1.5 flex max-h-24 flex-wrap gap-1 overflow-y-auto">
-        {ids.map((id) => (
-          <span
-            key={label + "-" + id}
-            className="rounded-md border border-slate-700/60 bg-slate-900/50 px-1.5 py-0.5 text-[10px] text-slate-400"
-          >
-            {toMyanmarDigits(id)}
-          </span>
-        ))}
+        {ids.map((id) =>
+          onSelect ? (
+            <button
+              key={label + "-" + id}
+              type="button"
+              onClick={() => onSelect(id)}
+              className="rounded-md border border-gold-500/30 bg-gold-500/10 px-1.5 py-0.5 text-[10px] text-gold-300 transition hover:border-gold-500/60 hover:text-gold-200"
+            >
+              {toMyanmarDigits(id)}
+            </button>
+          ) : (
+            <span
+              key={label + "-" + id}
+              className="rounded-md border border-slate-700/60 bg-slate-900/50 px-1.5 py-0.5 text-[10px] text-slate-400"
+            >
+              {toMyanmarDigits(id)}
+            </span>
+          ),
+        )}
       </div>
     </div>
   );
@@ -62,9 +77,13 @@ export default function VithimuttaDetailModal({ record, kind, onClose }) {
               </span>
             ) : null}
             {record.id89 != null ? (
-              <span className="rounded-full border border-gold-500/25 bg-gold-500/10 px-2.5 py-1 text-[10px] text-gold-300">
+              <button
+                type="button"
+                onClick={() => openCittaAnalyzer(record.id89)}
+                className="rounded-full border border-gold-500/25 bg-gold-500/10 px-2.5 py-1 text-[10px] text-gold-300 transition hover:border-gold-500/60"
+              >
                 id_89 {toMyanmarDigits(record.id89)}
-              </span>
+              </button>
             ) : null}
             {record.id121 != null && record.id121 !== record.id89 ? (
               <span className="rounded-full border border-slate-700/60 bg-slate-900/40 px-2.5 py-1 text-[10px] text-slate-400">
@@ -157,7 +176,11 @@ export default function VithimuttaDetailModal({ record, kind, onClose }) {
               ယှဉ်သော စေတသိက်
             </p>
             <div className="mt-2">
-              <IdChips label="Cetasika IDs" ids={record.cetasikaIds} />
+              <IdChips
+                label="Cetasika IDs"
+                ids={record.cetasikaIds}
+                onSelect={openCetasikaDetail}
+              />
             </div>
           </section>
         ) : null}

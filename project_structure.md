@@ -39,6 +39,8 @@ Abhiddhama_App/
 | `build` | `vite build` | Production build to `dist/` |
 | `lint` | `eslint .` | Lint all JS/JSX |
 | `preview` | `vite preview` | Serve the production build locally |
+| `test` | `node --test tests` | Automated data-integrity tests |
+| `validate:data` | `node scripts/validate-data.mjs` | Full enriched-data/cross-reference validation |
 
 ---
 
@@ -378,7 +380,8 @@ App Header actions
 | Key | Value | Used by |
 |---|---|---|
 | `abhidhamma:bookmarked-chapters:v1` | Array of chapter numbers | `ChapterExplorer`, `progress.js` |
-| `abhidhamma:study-score:v1` | `{ attempted, correct }` | `studyData.js`, `progress.js` |
+| `abhidhamma:bookmarked-sections:v1` | Array of `chapterNumber:sectionId` strings | `ChapterExplorer`, `progress.js` |
+| `abhidhamma:study-score:v1` | `{ attempted, correct, topics: { [topic]: { attempted, correct } } }` | `studyData.js`, `progress.js` |
 | `abhidhamma:meditation-sessions:v1` | Array of `{ id, minutes, completedAt }` | `UtilityModals` timer |
 
 Progress updates are broadcast through `window` event `abhidhamma:progress-changed` plus the browser `storage` event, keeping the dashboard progress bar in sync.
@@ -441,9 +444,9 @@ Chapter-1 visual items with `id_121` (detailed lokuttara) resolve to the expande
 
 ## 11. Current Limitations / Notes
 
-- **Large bundle:** the enriched JSON datasets are statically imported. Production JS is roughly 1.7 MB before gzip, so code-splitting/lazy loading is recommended for future work.
+- **Bundle:** enriched JSON is split into separate data chunks (largest ≈836 kB minified / ≈37 kB gzip) via Rolldown `codeSplitting`; the app index chunk is ≈215 kB. Further lazy-loading of chapter views is still possible.
 - **Paramattha detail:** the 4 Paramattha detail view is still a placeholder; chapter and cetasika detail experiences are implemented.
-- **Bookmark granularity:** chapters are bookmarked, not individual Pali sections. Progress labels reflect bookmarked chapters.
+- **Bookmark granularity:** both chapters and Pali sections can be bookmarked. Section bookmarks are stored as `chapter:section` keys.
 - **Chapter 7–9 reader:** these chapters are structured-term datasets and do not include full Pali passages; the Pali Reader shows summaries or a notice.
 - **Enriched data source differences:** the enriched citta dataset’s cetasika count/list may differ from the computed sampayoga rules. The analyzer shows enriched source data separately from the computed association count.
 - **Directory naming:** modals live in `src/components/`, not `src/components/modals/`.

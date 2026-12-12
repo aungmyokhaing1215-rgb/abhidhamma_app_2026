@@ -64,8 +64,16 @@ function CetasikaGroups({ groups, tone = "gold" }) {
   );
 }
 
-export default function CittaAnalyzerModal({ onClose }) {
-  const [selectedKey, setSelectedKey] = useState(choices[0]?.key ?? "1");
+export default function CittaAnalyzerModal({
+  onClose,
+  initialCittaId = null,
+}) {
+  const initialKey =
+    initialCittaId != null &&
+    choices.some((choice) => choice.key === String(initialCittaId))
+      ? String(initialCittaId)
+      : choices[0]?.key ?? "1";
+  const [selectedKey, setSelectedKey] = useState(initialKey);
   const [query, setQuery] = useState("");
 
   const filtered = useMemo(() => {
@@ -89,7 +97,7 @@ export default function CittaAnalyzerModal({ onClose }) {
   return (
     <ModalShell
       eyebrow="Citta · Cetasika Lab"
-      title="စိတ်သရုပ်ခွဲစက်"
+      title="သရုပ်ခွဲ"
       onClose={onClose}
       maxWidth="max-w-6xl"
     >

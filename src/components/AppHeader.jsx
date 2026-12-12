@@ -3,8 +3,8 @@ import { DharmachakraIcon } from "./Icons";
 
 const actions = [
   { id: "search", icon: "🔍", label: "ရှာဖွေရန်", hint: "Ctrl+K" },
-  { id: "daily", icon: "🌱", label: "အသိစေ့" },
-  { id: "analyzer", icon: "⚠️", label: "စိတ်သရုပ်ခွဲစက်" },
+  { id: "daily", icon: "🌱", label: "မှတ်ဉာဏ်စေ့" },
+  { id: "analyzer", icon: "⚠️", label: "သရုပ်ခွဲ" },
   { id: "timer", icon: "🧘", label: "တရားထိုင်ချိန်မှတ်" },
   {
     id: "guide",

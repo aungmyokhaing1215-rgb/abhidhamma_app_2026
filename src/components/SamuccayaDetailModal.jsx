@@ -1,7 +1,8 @@
 import ModalShell from "./ModalShell";
 import { toMyanmarDigits } from "../lib/content";
+import { openCittaAnalyzer } from "../lib/uiEvents";
 
-function LinkList({ title, items }) {
+function LinkList({ title, items, onSelect }) {
   if (!Array.isArray(items) || items.length === 0) return null;
   return (
     <div>
@@ -9,14 +10,25 @@ function LinkList({ title, items }) {
         {title}
       </p>
       <div className="mt-1.5 flex max-h-24 flex-wrap gap-1 overflow-y-auto">
-        {items.map((item, index) => (
-          <span
-            key={title + "-" + index}
-            className="rounded-md border border-slate-700/60 bg-slate-900/50 px-1.5 py-0.5 text-[10px] text-slate-400"
-          >
-            {typeof item === "number" ? toMyanmarDigits(item) : String(item)}
-          </span>
-        ))}
+        {items.map((item, index) =>
+          onSelect && typeof item === "number" ? (
+            <button
+              key={title + "-" + index}
+              type="button"
+              onClick={() => onSelect(item)}
+              className="rounded-md border border-gold-500/30 bg-gold-500/10 px-1.5 py-0.5 text-[10px] text-gold-300 transition hover:border-gold-500/60"
+            >
+              {toMyanmarDigits(item)}
+            </button>
+          ) : (
+            <span
+              key={title + "-" + index}
+              className="rounded-md border border-slate-700/60 bg-slate-900/50 px-1.5 py-0.5 text-[10px] text-slate-400"
+            >
+              {typeof item === "number" ? toMyanmarDigits(item) : String(item)}
+            </span>
+          ),
+        )}
       </div>
     </div>
   );
@@ -127,10 +139,12 @@ export default function SamuccayaDetailModal({
             <LinkList
               title="Citta IDs (89)"
               items={relatedCitta89}
+              onSelect={openCittaAnalyzer}
             />
             <LinkList
               title="Citta IDs (121)"
               items={relatedCitta121}
+              onSelect={openCittaAnalyzer}
             />
             <LinkList
               title="Cetasikas (Pali)"

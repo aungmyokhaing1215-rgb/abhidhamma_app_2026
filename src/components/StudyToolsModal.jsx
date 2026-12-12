@@ -108,10 +108,12 @@ function SearchPanel({ onOpenChapter }) {
                 {entry.paliMyanmar && entry.paliRoman ? " · " : ""}
                 {entry.paliMyanmar}
               </span>
-              {entry.enriched?.definition?.mm ||
+              {entry.summary ||
+              entry.enriched?.definition?.mm ||
               entry.pakinnaka?.meaningMy ? (
                 <span className="myanmar-text mt-1 line-clamp-1 block text-[10px] text-slate-600">
-                  {entry.enriched?.definition?.mm ||
+                  {entry.summary ||
+                    entry.enriched?.definition?.mm ||
                     entry.pakinnaka?.meaningMy}
                 </span>
               ) : null}
@@ -271,7 +273,12 @@ function QuizPanel() {
   const answer = (optionIndex) => {
     if (answered) return;
     setSelectedIndex(optionIndex);
-    setScore(recordStudyAnswer(question.options[optionIndex].correct));
+    setScore(
+      recordStudyAnswer(
+        question.options[optionIndex].correct,
+        question.topic,
+      ),
+    );
   };
 
   const next = () => {

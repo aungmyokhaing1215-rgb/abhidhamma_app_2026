@@ -161,7 +161,7 @@ function DailyDhammaModal({ onClose }) {
   return (
     <ModalShell
       eyebrow="Daily Dhamma Seed"
-      title="အသိစေ့"
+      title="မှတ်ဉာဏ်စေ့"
       onClose={onClose}
       maxWidth="max-w-3xl"
     >
@@ -514,7 +514,7 @@ const ABOUT_STEPS = [
   },
   {
     step: "၃",
-    title: "စိတ်သရုပ်ခွဲစက်",
+    title: "သရုပ်ခွဲ",
     detail:
       "စိတ်တစ်ပါးကို ရွေးပြီး ယှဉ်သော စေတသိက်များ၊ ဝေဒနာ၊ ဟိတ်၊ ကိစ္စ၊ ဒွါရတို့ကို တွက်ချက်ကြည့်နိုင်သည်။",
   },

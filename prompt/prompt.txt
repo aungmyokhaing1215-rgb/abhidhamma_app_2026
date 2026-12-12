@@ -22,8 +22,8 @@ Create the main `App.jsx` and layout components:
    - Left: Golden Dharmachakra (ဓမ္မစကြာ) icon + Title "အဘိဓမ္မတ္ထသင်္ဂဟ" + Subtitle "Visual Guide System | ပရိယတ် (၉) ပရိစ္ဆေဒ Dashboard & Interactive Visual Guides".
    - Action Pill Buttons Row:
      - `🔍 ရှာဖွေရန် (Ctrl+K)` (Opens Global Search Modal)
-     - `🌱 အသိစေ့` (Daily Dhamma / Quick Insight Modal)
-     - `⚠️ စိတ်သရုပ်ခွဲစက်` (Interactive Citta-Cetasika Analyzer)
+     - `🌱 မှတ်ဉာဏ်စေ့` (Daily Dhamma / Quick Insight Modal)
+     - `⚠️ သရုပ်ခွဲ` (Interactive Citta-Cetasika Analyzer)
      - `🧘 တရားထိုင်ချိန်မှတ်` (Meditation Timer Modal)
      - `🪙 Citta & Cetasika Guide` (Highlighted Gold Pill Button)
      - `📖 ကျမ်းကိုးစာအုပ်များ` (References Modal)
@@ -93,12 +93,12 @@ Now let's create the `ChapterExplorer.jsx` component when a user selects any Par
 Write clean, modular React code for `ChapterExplorer.jsx`.
 
 -------------------------------
-Part 4: Interactive Educational Tools (စိတ်သရုပ်ခွဲစက်၊ Concept Map နှင့် Quiz/Flashcards)
+Part 4: Interactive Educational Tools (သရုပ်ခွဲ၊ Concept Map နှင့် Quiz/Flashcards)
 (Header တွင်ပါဝင်သော လုပ်ဆောင်ချက်များနှင့် ပညာရေးစနစ်များ ပြည့်စုံစေရန် ဤ Prompt ကို ပေးပါ။)
 
 Now let's build the interactive educational tools triggered from the Top Action Bar and Concept Map Banner:
 
-1. **`CittaAnalyzerModal.jsx` (စိတ်သရုပ်ခွဲစက် - Interactive Citta-Cetasika Lab)**:
+1. **`CittaAnalyzerModal.jsx` (သရုပ်ခွဲ - Interactive Citta-Cetasika Lab)**:
    - Allows students to pick a Citta (e.g., လောဘမူ ပထမစိတ် or မဟာကုသိုလ် ပထမစိတ်) and automatically computes/displays:
      - Associated Cetasikas count & list (သမ္ပယောဂ/သင်္ဂဟနည်း အရ ယှဉ်သော စေတသိက်များ).
      - Vedanā (ဝေဒနာ), Hetu (ဟိတ်), Kicca (ကိစ္စ), and Dvāra (ဒွါရ) properties.
@@ -112,12 +112,12 @@ Create these three components with cohesive Deep Navy & Gold styling.
 
 -----------------------------
 
-Part 5: အသိစေ့ (Daily Insight)၊ တရားထိုင်ချိန်မှတ် (Meditation Timer) နှင့် Final Integration
+Part 5: မှတ်ဉာဏ်စေ့ (Daily Insight)၊ တရားထိုင်ချိန်မှတ် (Meditation Timer) နှင့် Final Integration
 (နောက်ဆုံးအနေဖြင့် ကျန်ရှိနေသော Utility Modal များနှင့် အားလုံးကို တစ်စုတစ်စည်းတည်း ချိတ်ဆက်ရန် ဤ Prompt ကို ပေးပါ။)
 Finally, let's complete the remaining utility modals from the header bar and integrate everything cleanly into `App.jsx`:
 
 1. **`UtilityModals.jsx`**:
-   - **အသိစေ့ (Daily Dhamma Seed)**: Displays a random Abhidhamma Gatha (ပါဠိ + အနက်/အနှစ်ချုပ်) from the JSON datasets with a "နောက်တစ်ပုဒ် (Next Seed)" button and Copy button.
+   - **မှတ်ဉာဏ်စေ့ (Daily Dhamma Seed)**: Displays a random Abhidhamma Gatha (ပါဠိ + အနက်/အနှစ်ချုပ်) from the JSON datasets with a "နောက်တစ်ပုဒ် (Next Seed)" button and Copy button.
    - **တရားထိုင်ချိန်မှတ် (Meditation Timer)**: Minimalist countdown timer (5, 10, 15, 30, 45 mins) with a gentle Web Audio API singing-bowl chime sound when completed, plus session history saved in `localStorage`.
    - **ကျမ်းကိုးစာအုပ်များ & အကြောင်း (References & About)**: Lists classical Theravada sources (အဘိဓမ္မတ္ထသင်္ဂဟပါဠိ၊ ဝိဘာဝိနီဋီကာ၊ သင်္ဂြိုဟ်ဘာသာဋီကာ) and app usage guide.
 2. **Final `App.jsx` Integration**:
@@ -187,4 +187,19 @@ First, inspect `src/lib/data/002_abhidhamma_cetasikas_52_enriched.json`, `src/li
 
 ### 5. Deliverables
 - List which existing files were updated and which new component/helper files were created.
-- Keep code clean, modular in React + Tailwind CSS, and free of runtime errors when `002_abhidhamma_cetasikas_52_enriched.json` is loaded.
+- Keep code clean, modular in React + Tailwind CSS, and free of runtime errors when `002_abhidhamma_cetasikas_52_enriched.json` is loaded. 
+----------------- 
+၀၀၈/၀၀၉ အထိ integrate ပြီးပါပြီ။ နောက်ထပ် update လုပ်သင့်တာတွေက —
+
+1. **Global Search ကို enriched data အားလုံးအထိ တိုးချဲ့ရန်** — လက်ရှိ search တွင် 001 citta နှင့် 003 pakiṇṇaka သာ အဓိကပါသည်။ 002 cetasika၊ 004–009 enriched items များကိုပါ ထည့်ပြီး definition/meaning ဖြင့် ရှာနိုင်အောင် လုပ်ရန်။
+2. **Cross-linking** — 004–009 ထဲက `citta_ids`၊ `cetasika_ids` များကို click လုပ်လျှင် Citta Analyzer/Cetasika Detail သို့ တိုက်ရိုက်ရောက်အောင် ချိတ်ဆက်ရန်။
+3. **Flashcards/Quiz ကို enriched datasets အားလုံးမှ ထုတ်ယူရန်** — အထူးသဖြင့် 007/008/009 စာရင်းများမှ “ဤတရားက ဘယ်အစုထဲပါသလဲ” မေးခွန်းများ ထည့်ရန်။
+4. **Progress ပိုတိကျစေရန်** — chapter bookmark အစား section/item bookmark၊ category အလိုက် quiz progress နှင့် dashboard breakdown ထည့်ရန်။
+5. **Performance** — JSON အားလုံးကို main bundle ထဲ ထည့်ထားသဖြင့် ~1.87 MB ရှိသည်။ Chapter/modal များကို lazy load/code-split လုပ်ရန်။
+6. **Data QA** — enriched cetasika count နှင့် analyzer computed count ကွဲနေမှုများ၊ samuccaya/paccaya/paccaya counts များကို source နှင့် တိုက်စစ်ရန်။
+7. **UX** — deep link/history၊ command palette၊ mobile tab overflow၊ breadcrumb နှင့် empty/error states များ ပိုကောင်းအောင် လုပ်ရန်။
+8. **Testing/CI** — Vitest/Playwright ဖြင့် loader normalization နှင့် critical flows များအတွက် test ထည့်ရန်။
+
+အရေးအကြီးဆုံး သုံးခုကို ရွေးရမည်ဆိုလျှင် — **(1) search coverage, (2) cross-linking, (3) code-splitting** ကို ဦးစားပေးလုပ်သင့်ပါသည်။ 
+
+---------------------

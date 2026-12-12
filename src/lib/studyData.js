@@ -1,10 +1,17 @@
 import {
   getAllParicchedas,
+  getCetasikaGuideData,
   getEnrichedCitta,
   getEnrichedCittas89,
   getExamSummary,
+  getKammatthanaGuideData,
   getPakinnakaGuideData,
   getParicchedaByNumber,
+  getPaccayaGuideData,
+  getRupaGuideData,
+  getSamuccayaGuideData,
+  getVithiGuideData,
+  getVithimuttaGuideData,
 } from "./abhidhammaLoader";
 import { toMyanmarDigits } from "./content";
 import { QUIZ_SCORE_KEY, notifyProgressChange } from "./progress";
@@ -60,6 +67,178 @@ function collectLeaves(value, output, keyHint = "") {
   }
 }
 
+const cetasikaGuide = getCetasikaGuideData();
+const vithiGuide = getVithiGuideData();
+const vithimuttaGuide = getVithimuttaGuideData();
+const rupaGuide = getRupaGuideData();
+const samuccayaGuide = getSamuccayaGuideData();
+const paccayaGuide = getPaccayaGuideData();
+const kammatthanaGuide = getKammatthanaGuideData();
+
+function collectCategoryItems(categories, chapter, typeLabel) {
+  return categories.flatMap((category) => {
+    const categoryEntry = {
+      id: "cat-" + chapter.number + "-" + category.id,
+      chapterNumber: chapter.number,
+      chapterName: chapter.nameMyanmar,
+      typeId: "terms",
+      typeLabel: "အစု · " + typeLabel,
+      myanmar: category.myanmar,
+      paliRoman: category.paliRoman,
+      paliMyanmar: "",
+      summary: category.definition?.mm ?? "",
+      contextText:
+        (category.division?.mm ?? "") + " " + (category.english ?? ""),
+    };
+
+    const itemEntries = (category.items ?? []).map((item, index) => ({
+      id:
+        "item-" +
+        chapter.number +
+        "-" +
+        category.id +
+        "-" +
+        index,
+      chapterNumber: chapter.number,
+      chapterName: chapter.nameMyanmar,
+      typeId: "terms",
+      typeLabel,
+      myanmar: item.mm || item.en || item.pali,
+      paliRoman: item.pali,
+      paliMyanmar: "",
+      summary: category.definition?.mm ?? "",
+      contextText: category.myanmar ?? "",
+    }));
+
+    return [categoryEntry, ...itemEntries];
+  });
+}
+
+function buildEnrichedChapterEntries(number, chapter) {
+  const base = {
+    chapterNumber: number,
+    chapterName: chapter.nameMyanmar,
+    typeId: "terms",
+  };
+
+  if (number === 2) {
+    return cetasikaGuide.cetasikas.map((item) => ({
+      ...base,
+      id: "2-cetasika-" + item.id,
+      typeId: "cetasika",
+      typeLabel: "စေတသိက်",
+      myanmar: item.myanmar,
+      paliRoman: item.paliRoman,
+      paliMyanmar: item.paliMyanmar,
+      summary: item.definition?.mm ?? item.shortDesc?.mm ?? "",
+      contextText: [item.category?.mm, item.subgroup?.mm]
+        .filter(Boolean)
+        .join(" "),
+    }));
+  }
+
+  if (number === 4) {
+    const stageEntries = vithiGuide.stages.map((stage) => ({
+      ...base,
+      id: "4-vithi-" + stage.stageId,
+      typeLabel: "ဝီထိအဆင့်",
+      myanmar: stage.myanmar,
+      paliRoman: stage.paliRoman,
+      paliMyanmar: "",
+      summary: stage.definition?.mm ?? "",
+      contextText: stage.code + " " + stage.english,
+    }));
+    const processEntries = vithiGuide.processTypes.map((process) => ({
+      ...base,
+      id: "4-process-" + process.processId,
+      typeLabel: "ဝီထိအမျိုးအစား",
+      myanmar: process.myanmar,
+      paliRoman: process.paliRoman,
+      paliMyanmar: "",
+      summary: process.definition?.mm ?? "",
+      contextText: process.code + " " + process.sequenceCodes.join(" "),
+    }));
+    return [...stageEntries, ...processEntries];
+  }
+
+  if (number === 5) {
+    const functionEntries = vithimuttaGuide.functions.map((item) => ({
+      ...base,
+      id: "5-vithimutta-fn-" + item.id,
+      typeLabel: "ဝီထိမုတ်ကိစ္စ",
+      myanmar: item.nameMm,
+      paliRoman: item.functionPali,
+      paliMyanmar: "",
+      summary: item.definition?.mm ?? "",
+      contextText: item.nameEn,
+    }));
+    const cittaEntries = vithimuttaGuide.cittas.map((item) => ({
+      ...base,
+      id: "5-vithimutta-citta-" + item.vithimuttaId,
+      typeLabel: "ဝီထိမုတ်စိတ်",
+      myanmar: item.myanmar,
+      paliRoman: item.paliRoman,
+      paliMyanmar: "",
+      summary: item.role?.mm ?? item.definition?.mm ?? "",
+      contextText: item.functions.join(" ") + " " + item.english,
+    }));
+    return [...functionEntries, ...cittaEntries];
+  }
+
+  if (number === 6) {
+    const originEntries = rupaGuide.origins.map((origin) => ({
+      ...base,
+      id: "6-origin-" + origin.id,
+      typeId: "rupa",
+      typeLabel: "ရုပ်ဖြစ်ပေါ်ရာ",
+      myanmar: origin.nameMm,
+      paliRoman: origin.paliRoman,
+      paliMyanmar: "",
+      summary: origin.definition?.mm ?? "",
+      contextText: origin.nameEn,
+    }));
+    const typeEntries = rupaGuide.types.map((rupa) => ({
+      ...base,
+      id: "6-rupa-" + rupa.id,
+      typeId: "rupa",
+      typeLabel: "ရုပ်",
+      myanmar: rupa.nameMm,
+      paliRoman: rupa.paliRoman,
+      paliMyanmar: "",
+      summary: rupa.definition?.mm ?? "",
+      contextText:
+        rupa.category + " " + rupa.origins.join(" ") + " " + rupa.nameEn,
+    }));
+    return [...originEntries, ...typeEntries];
+  }
+
+  if (number === 7) {
+    return collectCategoryItems(
+      samuccayaGuide.categories,
+      chapter,
+      "သမုစ္စည်း",
+    );
+  }
+
+  if (number === 8) {
+    return collectCategoryItems(
+      paccayaGuide.categories,
+      chapter,
+      "ပစ္စည်း",
+    );
+  }
+
+  if (number === 9) {
+    return collectCategoryItems(
+      kammatthanaGuide.categories,
+      chapter,
+      "ကမ္မဋ္ဌာန်း",
+    );
+  }
+
+  return [];
+}
+
 function buildSearchEntries() {
   const entries = [];
   const seen = new Set();
@@ -99,6 +278,24 @@ function buildSearchEntries() {
           enriched: null,
           pakinnaka: item,
         });
+      }
+      continue;
+    }
+
+    if ([2, 4, 5, 6, 7, 8, 9].includes(chapter.number)) {
+      for (const entry of buildEnrichedChapterEntries(
+        chapter.number,
+        chapter,
+      )) {
+        const dedupeKey = [
+          chapter.number,
+          entry.myanmar,
+          entry.paliRoman,
+          entry.paliMyanmar,
+        ].join("|");
+        if (seen.has(dedupeKey)) continue;
+        seen.add(dedupeKey);
+        entries.push(entry);
       }
       continue;
     }
@@ -263,6 +460,8 @@ export function searchTerms(query, filter = "all", limit = 30) {
         entry.paliMyanmar,
         enrichedSearchText(entry.enriched),
         pakinnakaSearchText(entry.pakinnaka),
+        entry.summary,
+        entry.contextText,
       ].join(" "),
     );
     const context = normalize(
@@ -320,6 +519,7 @@ export function buildFlashcards(count = 12) {
       definition:
         entry.enriched?.definition?.mm ??
         entry.pakinnaka?.meaningMy ??
+        entry.summary ??
         "",
       definitionEn:
         entry.enriched?.definition?.en ??
@@ -504,6 +704,74 @@ function buildCetasikaGroupQuestions() {
   return questions;
 }
 
+function buildCategoryCollectionQuestions() {
+  const questionGuides = [
+    { guide: samuccayaGuide, id: "samuccaya" },
+    { guide: paccayaGuide, id: "paccaya" },
+    { guide: kammatthanaGuide, id: "kammatthana" },
+  ];
+  const questions = [];
+
+  for (const { guide, id } of questionGuides) {
+    const categories = guide.categories.filter(
+      (category) => category.items.length >= 2,
+    );
+    if (categories.length === 0) continue;
+
+    const allItems = categories.flatMap((category) =>
+      category.items.map((item) => ({
+        label: item.mm || item.en || item.pali,
+        category,
+      })),
+    );
+
+    for (const category of categories) {
+      const members = category.items
+        .map((item) => item.mm || item.en || item.pali)
+        .filter(Boolean);
+      if (members.length < 2) continue;
+
+      const correct = members[Math.floor(Math.random() * members.length)];
+      const memberLabels = new Set(members);
+      const distractors = shuffle(
+        allItems
+          .filter((item) => !memberLabels.has(item.label))
+          .map((item) => item.label),
+      ).slice(0, 3);
+
+      if (distractors.length < 3) continue;
+
+      questions.push({
+        id: "category-member-" + id + "-" + category.id,
+        prompt:
+          category.myanmar + " တွင် ပါဝင်သော တရားကို ရွေးပါ။",
+        options: buildOptions(correct, distractors),
+        explanation:
+          correct + " သည် " + category.myanmar + " တွင် ပါဝင်သည်။",
+      });
+
+      const groupDistractors = shuffle(
+        categories
+          .filter((candidate) => candidate !== category)
+          .map((candidate) => candidate.myanmar),
+      ).slice(0, 3);
+
+      if (groupDistractors.length === 3) {
+        questions.push({
+          id: "category-group-" + id + "-" + category.id,
+          prompt:
+            "“" + correct + "” သည် မည်သည့် အစုတွင် ပါဝင်သနည်း?",
+          options: buildOptions(category.myanmar, groupDistractors),
+          explanation:
+            correct + " သည် " + category.myanmar + " တွင် ပါဝင်သည်။",
+        });
+      }
+    }
+  }
+
+  return questions;
+}
+
 function buildMeaningQuestions() {
   const pool = SEARCH_ENTRIES.filter(
     (entry) => entry.paliRoman && entry.myanmar,
@@ -593,16 +861,35 @@ function buildChapterQuestions() {
 
 let cachedQuiz = null;
 
+function topicForQuestion(question) {
+  const id = question.id ?? "";
+  if (id.startsWith("count-")) return "အရေအတွက်";
+  if (id.startsWith("set-member") || id.startsWith("set-group")) {
+    return "စေတသိက်အစု";
+  }
+  if (id.startsWith("meaning-")) return "ပါဠိအနက်";
+  if (id.startsWith("enriched-definition")) return "စိတ္တအဓိပ္ပာယ်";
+  if (id.startsWith("chapter-")) return "ပရိစ္ဆေဒ";
+  if (id.startsWith("category-")) return "အစုအမျိုးအစား";
+  return "အခြား";
+}
+
 export function buildQuiz(count = 10) {
   if (!cachedQuiz) {
-    cachedQuiz = shuffle([
-      ...buildCountQuestions(),
-      ...buildCetasikaSetQuestions(),
-      ...buildCetasikaGroupQuestions(),
-      ...buildMeaningQuestions(),
-      ...buildEnrichedDefinitionQuestions(),
-      ...buildChapterQuestions(),
-    ]);
+    cachedQuiz = shuffle(
+      [
+        ...buildCountQuestions(),
+        ...buildCetasikaSetQuestions(),
+        ...buildCetasikaGroupQuestions(),
+        ...buildMeaningQuestions(),
+        ...buildEnrichedDefinitionQuestions(),
+        ...buildCategoryCollectionQuestions(),
+        ...buildChapterQuestions(),
+      ].map((question) => ({
+        ...question,
+        topic: topicForQuestion(question),
+      })),
+    );
   }
   return cachedQuiz.slice(0, count);
 }
@@ -610,25 +897,37 @@ export function buildQuiz(count = 10) {
 export function readStudyScore() {
   try {
     if (typeof window === "undefined" || !window.localStorage) {
-      return { attempted: 0, correct: 0 };
+      return { attempted: 0, correct: 0, topics: {} };
     }
     const raw = window.localStorage.getItem(QUIZ_SCORE_KEY);
-    if (!raw) return { attempted: 0, correct: 0 };
+    if (!raw) return { attempted: 0, correct: 0, topics: {} };
     const parsed = JSON.parse(raw);
     return {
       attempted: Number(parsed?.attempted) || 0,
       correct: Number(parsed?.correct) || 0,
+      topics:
+        parsed?.topics && typeof parsed.topics === "object"
+          ? parsed.topics
+          : {},
     };
   } catch {
-    return { attempted: 0, correct: 0 };
+    return { attempted: 0, correct: 0, topics: {} };
   }
 }
 
-export function recordStudyAnswer(isCorrect) {
+export function recordStudyAnswer(isCorrect, topic = "အခြား") {
   const current = readStudyScore();
+  const topics = { ...(current.topics ?? {}) };
+  const previousTopic = topics[topic] ?? { attempted: 0, correct: 0 };
+  topics[topic] = {
+    attempted: previousTopic.attempted + 1,
+    correct: previousTopic.correct + (isCorrect ? 1 : 0),
+  };
+
   const next = {
     attempted: current.attempted + 1,
     correct: current.correct + (isCorrect ? 1 : 0),
+    topics,
   };
   try {
     if (typeof window !== "undefined" && window.localStorage) {
@@ -647,7 +946,7 @@ export function resetStudyScore() {
       window.localStorage.removeItem(QUIZ_SCORE_KEY);
       notifyProgressChange();
     }
-    return { attempted: 0, correct: 0 };
+    return { attempted: 0, correct: 0, topics: {} };
   } catch {
     return readStudyScore();
   }

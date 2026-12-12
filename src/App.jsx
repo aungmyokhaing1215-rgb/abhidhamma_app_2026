@@ -9,6 +9,9 @@ import ConceptMapModal from "./components/ConceptMapModal";
 import StudyToolsModal from "./components/StudyToolsModal";
 import UtilityModals from "./components/UtilityModals";
 import CetasikaGuide from "./components/CetasikaGuide";
+import CetasikaDetailModal from "./components/CetasikaDetailModal";
+import { getCetasikaById, getEnrichedCitta } from "./lib/abhidhammaLoader";
+import { OPEN_CETASIKA_EVENT, OPEN_CITTA_EVENT } from "./lib/uiEvents";
 import { findParamattha } from "./lib/content";
 import { getLearningProgress, PROGRESS_EVENT } from "./lib/progress";
 
@@ -114,7 +117,7 @@ function LearningProgress({ progress }) {
         </div>
       </div>
 
-      <div className="relative mt-4 grid gap-4 sm:grid-cols-2">
+      <div className="relative mt-4 grid gap-4 md:grid-cols-3">
         <ProgressRow
           label="Bookmarked Chapters"
           detail={
@@ -125,6 +128,17 @@ function LearningProgress({ progress }) {
           }
           percent={progress.bookmarkPercent}
           barClassName="bg-gradient-to-r from-gold-500 to-gold-300"
+        />
+        <ProgressRow
+          label="Bookmarked Sections"
+          detail={
+            "မှတ်သားထားသော အပိုင်း " +
+            progress.bookmarkedSections +
+            " / " +
+            progress.totalSections
+          }
+          percent={progress.sectionPercent}
+          barClassName="bg-gradient-to-r from-nibbana to-nibbana-soft"
         />
         <ProgressRow
           label="Quiz Score"
@@ -141,7 +155,30 @@ function LearningProgress({ progress }) {
         />
       </div>
 
-      {progress.bookmarkedChapters === 0 && progress.quizAttempted === 0 ? (
+      {progress.quizTopics.length ? (
+        <div className="relative mt-4 border-t border-slate-700/60 pt-3">
+          <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-500">
+            Quiz အမျိုးအစားအလိုက်
+          </p>
+          <div className="mt-2 flex flex-wrap gap-1.5">
+            {progress.quizTopics.map((entry) => (
+              <span
+                key={entry.topic}
+                className="myanmar-text inline-flex items-center gap-1.5 rounded-full border border-slate-700/60 bg-slate-900/40 px-2.5 py-1 text-[10px] text-slate-400"
+              >
+                {entry.topic}
+                <span className="font-semibold text-gold-300">
+                  {entry.correct}/{entry.attempted}
+                </span>
+              </span>
+            ))}
+          </div>
+        </div>
+      ) : null}
+
+      {progress.bookmarkedChapters === 0 &&
+      progress.bookmarkedSections === 0 &&
+      progress.quizAttempted === 0 ? (
         <p className="myanmar-text relative mt-3 text-[11px] text-slate-500">
           ပရိစ္ဆေဒတစ်ခုကို Bookmark လုပ်ခြင်း သို့မဟုတ် Quiz ဖြေဆိုခြင်းဖြင့်
           တိုးတက်မှုကို စတင်မှတ်တမ်းတင်နိုင်ပါသည်။
@@ -151,11 +188,41 @@ function LearningProgress({ progress }) {
   );
 }
 
+function parseAppHash(hash) {
+  const raw = String(hash ?? "").replace(/^#\/?/, "");
+
+  if (raw.startsWith("chapter/")) {
+    const number = Number(raw.split("/")[1]);
+    if (Number.isInteger(number) && number >= 1 && number <= 9) {
+      return { view: "chapter", chapter: number };
+    }
+  }
+
+  if (raw === "guide") return { view: "cetasika-guide" };
+
+  if (raw.startsWith("paramattha/")) {
+    const id = raw.split("/")[1];
+    if (id) return { view: "paramattha", paramattha: id };
+  }
+
+  return { view: "dashboard" };
+}
+
 export default function App() {
-  const [view, setView] = useState("dashboard");
-  const [selectedParamattha, setSelectedParamattha] = useState(null);
-  const [selectedPariccheda, setSelectedPariccheda] = useState(null);
+  const initialRoute =
+    typeof window !== "undefined"
+      ? parseAppHash(window.location.hash)
+      : { view: "dashboard" };
+  const [view, setView] = useState(initialRoute.view);
+  const [selectedParamattha, setSelectedParamattha] = useState(
+    initialRoute.paramattha ?? null,
+  );
+  const [selectedPariccheda, setSelectedPariccheda] = useState(
+    initialRoute.chapter ?? null,
+  );
   const [activeAction, setActiveAction] = useState(null);
+  const [analyzerCittaId, setAnalyzerCittaId] = useState(null);
+  const [linkedCetasikaId, setLinkedCetasikaId] = useState(null);
   const [progress, setProgress] = useState(() => getLearningProgress());
 
   useEffect(() => {
@@ -179,6 +246,60 @@ export default function App() {
     };
   }, []);
 
+  useEffect(() => {
+    const openLinkedCitta = (event) => {
+      const id = event.detail?.id;
+      if (id == null) return;
+      const enriched = getEnrichedCitta(id);
+      setAnalyzerCittaId(enriched?.id89 ?? id);
+      setActiveAction("analyzer");
+    };
+    const openLinkedCetasika = (event) => {
+      const id = event.detail?.id;
+      if (id == null) return;
+      setLinkedCetasikaId(id);
+    };
+
+    window.addEventListener(OPEN_CITTA_EVENT, openLinkedCitta);
+    window.addEventListener(OPEN_CETASIKA_EVENT, openLinkedCetasika);
+    return () => {
+      window.removeEventListener(OPEN_CITTA_EVENT, openLinkedCitta);
+      window.removeEventListener(OPEN_CETASIKA_EVENT, openLinkedCetasika);
+    };
+  }, []);
+
+  useEffect(() => {
+    const handleHashChange = () => {
+      const route = parseAppHash(window.location.hash);
+      setView(route.view);
+      setSelectedPariccheda(route.chapter ?? null);
+      setSelectedParamattha(route.paramattha ?? null);
+      setActiveAction(null);
+    };
+
+    window.addEventListener("hashchange", handleHashChange);
+    window.addEventListener("popstate", handleHashChange);
+    return () => {
+      window.removeEventListener("hashchange", handleHashChange);
+      window.removeEventListener("popstate", handleHashChange);
+    };
+  }, []);
+
+  useEffect(() => {
+    let hash = "#dashboard";
+    if (view === "chapter" && selectedPariccheda) {
+      hash = "#chapter/" + selectedPariccheda;
+    } else if (view === "cetasika-guide") {
+      hash = "#guide";
+    } else if (view === "paramattha" && selectedParamattha) {
+      hash = "#paramattha/" + selectedParamattha;
+    }
+
+    if (typeof window !== "undefined" && window.location.hash !== hash) {
+      window.history.pushState(null, "", hash);
+    }
+  }, [view, selectedPariccheda, selectedParamattha]);
+
   const openDashboard = () => {
     setView("dashboard");
     setSelectedParamattha(null);
@@ -191,6 +312,7 @@ export default function App() {
       setView("cetasika-guide");
       return;
     }
+    setAnalyzerCittaId(null);
     setActiveAction(id);
   };
 
@@ -204,7 +326,10 @@ export default function App() {
     setView("chapter");
   };
 
-  const closeModal = () => setActiveAction(null);
+  const closeModal = () => {
+    setActiveAction(null);
+    setAnalyzerCittaId(null);
+  };
 
   const openChapterFromSearch = (number) => {
     setActiveAction(null);
@@ -257,7 +382,11 @@ export default function App() {
       </main>
 
       {activeAction === "analyzer" ? (
-        <CittaAnalyzerModal onClose={closeModal} />
+        <CittaAnalyzerModal
+          key={analyzerCittaId ?? "default"}
+          initialCittaId={analyzerCittaId}
+          onClose={closeModal}
+        />
       ) : null}
 
       {activeAction === "conceptmap" ? (
@@ -281,6 +410,13 @@ export default function App() {
       activeAction === "references" ||
       activeAction === "about" ? (
         <UtilityModals mode={activeAction} onClose={closeModal} />
+      ) : null}
+
+      {linkedCetasikaId != null ? (
+        <CetasikaDetailModal
+          cetasika={getCetasikaById(linkedCetasikaId)}
+          onClose={() => setLinkedCetasikaId(null)}
+        />
       ) : null}
     </div>
   );

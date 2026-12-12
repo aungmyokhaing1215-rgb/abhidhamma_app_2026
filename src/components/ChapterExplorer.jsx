@@ -10,7 +10,12 @@ import PaccayaEnrichedPanel from "./PaccayaEnrichedPanel";
 import KammatthanaEnrichedPanel from "./KammatthanaEnrichedPanel";
 import { getEnrichedCitta, getParicchedaByNumber } from "../lib/abhidhammaLoader";
 import { toMyanmarDigits } from "../lib/content";
-import { BOOKMARK_KEY, notifyProgressChange } from "../lib/progress";
+import {
+  BOOKMARK_KEY,
+  notifyProgressChange,
+  readBookmarkedSections,
+  toggleSectionBookmark,
+} from "../lib/progress";
 
 const FONT_MIN = 14;
 const FONT_MAX = 24;
@@ -684,6 +689,9 @@ function PaliReader({
     (section) => section.paliMyanmar || section.paliRoman,
   );
   const hasRoman = chapter.sections.some((section) => section.paliRoman);
+  const [sectionBookmarks, setSectionBookmarks] = useState(() =>
+    readBookmarkedSections(),
+  );
 
   return (
     <div className="space-y-4">
@@ -783,6 +791,41 @@ function PaliReader({
                   </p>
                 ) : null}
               </div>
+              <button
+                type="button"
+                onClick={() => {
+                  const bookmarkId = section.id || section.titlePali;
+                  setSectionBookmarks(
+                    toggleSectionBookmark(chapter.number, bookmarkId),
+                  );
+                }}
+                aria-pressed={sectionBookmarks.includes(
+                  chapter.number +
+                    ":" +
+                    (section.id || section.titlePali),
+                )}
+                aria-label={
+                  (section.titleMyanmar || section.titlePali) +
+                  " ကို သိမ်းရန်"
+                }
+                className={`shrink-0 rounded-full border px-2.5 py-1 text-[10px] transition ${
+                  sectionBookmarks.includes(
+                    chapter.number +
+                      ":" +
+                      (section.id || section.titlePali),
+                  )
+                    ? "border-gold-500/40 bg-gold-500/15 text-gold-300"
+                    : "border-slate-700/70 bg-slate-800/60 text-slate-500 hover:text-white"
+                }`}
+              >
+                {sectionBookmarks.includes(
+                  chapter.number +
+                    ":" +
+                    (section.id || section.titlePali),
+                )
+                  ? "★ သိမ်းထားပြီး"
+                  : "☆ သိမ်းရန်"}
+              </button>
             </header>
 
             {section.paliMyanmar ? (

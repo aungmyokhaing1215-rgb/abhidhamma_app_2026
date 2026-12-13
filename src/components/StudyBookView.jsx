@@ -8,8 +8,9 @@ import {
   getStudyBooks,
   searchStudyBook,
 } from "../lib/studyBookLoader";
-import { getChapterTranslation } from "../lib/studyBookTranslations";
+import { getChapterTranslation, getPageTranslation } from "../lib/studyBookTranslations";
 import StudyBookTranslationModal from "./StudyBookTranslationModal";
+import StudyBookPageTranslationModal from "./StudyBookPageTranslationModal";
 import {
   addPageHighlight,
   addRecentSearch,
@@ -197,6 +198,7 @@ export default function StudyBookView({
   const [immersive, setImmersive] = useState(false);
   const [linkCopied, setLinkCopied] = useState(false);
   const [showTranslation, setShowTranslation] = useState(false);
+  const [showPageTranslation, setShowPageTranslation] = useState(false);
   const touchStartX = useRef(null);
   const fileInputRef = useRef(null);
   const [bookmarks, setBookmarks] = useState(() => readPageBookmarks());
@@ -285,6 +287,9 @@ export default function StudyBookView({
   }, [query]);
 
   const pageText = page?.text ?? "";
+  const pageTranslation = page
+    ? getPageTranslation(bookId, chapterNumber, page.number)
+    : null;
   const displayPageText = applyUserDictionary(
     pageText,
     userDictionary,
@@ -845,7 +850,15 @@ export default function StudyBookView({
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-1.5">
-              {chapterTranslation ? (
+              {pageTranslation ? (
+                <button
+                  type="button"
+                  onClick={() => setShowPageTranslation(true)}
+                  className="rounded-full border border-cetasika/30 bg-cetasika/10 px-2.5 py-1.5 text-[10px] text-cetasika-soft transition hover:bg-cetasika/15"
+                >
+                  ဤစာမျက်နှာ မြန်မာပြန်
+                </button>
+              ) : chapterTranslation ? (
                 <button
                   type="button"
                   onClick={() => setShowTranslation(true)}
@@ -1465,6 +1478,13 @@ export default function StudyBookView({
         <StudyBookTranslationModal
           translation={chapterTranslation}
           onClose={() => setShowTranslation(false)}
+        />
+      ) : null}
+
+      {showPageTranslation && pageTranslation ? (
+        <StudyBookPageTranslationModal
+          translation={pageTranslation}
+          onClose={() => setShowPageTranslation(false)}
         />
       ) : null}
     </div>

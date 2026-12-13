@@ -7,6 +7,7 @@ import chapter6 from "./data/study_book/mm/chapter6.json";
 import chapter7 from "./data/study_book/mm/chapter7.json";
 import chapter8 from "./data/study_book/mm/chapter8.json";
 import chapter9 from "./data/study_book/mm/chapter9.json";
+import bodhiChapter1Pages from "./data/study_book/mm/full/chapter1-bodhi-pages23-32.json";
 
 const translations = new Map([
   [1, chapter1],
@@ -20,6 +21,28 @@ const translations = new Map([
   [9, chapter9],
 ]);
 
+const pageTranslations = new Map();
+
+function indexPageTranslations(batch) {
+  if (!batch || !Array.isArray(batch.pages)) return;
+  for (const page of batch.pages) {
+    if (page?.pdfPage == null) continue;
+    pageTranslations.set(
+      batch.bookId + ":" + page.pdfPage,
+      {
+        ...page,
+        batchId: batch.batchId,
+        chapterNumber: batch.chapterNumber,
+        bookId: batch.bookId,
+        status: batch.status,
+        note: batch.note,
+      },
+    );
+  }
+}
+
+indexPageTranslations(bodhiChapter1Pages);
+
 export function getChapterTranslation(chapterNumber) {
   return translations.get(Number(chapterNumber)) ?? null;
 }
@@ -30,4 +53,21 @@ export function hasChapterTranslation(chapterNumber) {
 
 export function getTranslatedChapters() {
   return [...translations.keys()];
+}
+
+export function getPageTranslation(bookId, chapterNumber, pdfPage) {
+  const translation = pageTranslations.get(
+    bookId + ":" + Number(pdfPage),
+  );
+  if (!translation) return null;
+  return Number(translation.chapterNumber) === Number(chapterNumber)
+    ? translation
+    : null;
+}
+
+export function getTranslatedPageNumbers(bookId) {
+  return [...pageTranslations.keys()]
+    .filter((key) => key.startsWith(bookId + ":"))
+    .map((key) => Number(key.split(":")[1]))
+    .sort((a, b) => a - b);
 }

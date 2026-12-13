@@ -412,6 +412,8 @@ Before finishing any task:
 | Enriched citta display | `src/components/CittaEnrichedDetails.jsx` |
 | Concept map SVG | `src/components/ConceptMapModal.jsx` |
 | Search/flashcards/quiz UI | `src/components/StudyToolsModal.jsx` |
+| Study books reader | `src/components/StudyBookView.jsx` |
+| Study book Markdown loader | `src/lib/studyBookLoader.js` |
 | Daily seed/timer/references | `src/components/UtilityModals.jsx` |
 | Modal frame/escape/backdrop | `src/components/ModalShell.jsx` |
 | Data imports/normalization | `src/lib/abhidhammaLoader.js` |

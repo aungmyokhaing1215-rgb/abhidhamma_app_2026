@@ -28,6 +28,15 @@ export default defineConfig({
                 const normalized = moduleId.replace(/\\/g, '/');
                 if (!normalized.includes('/src/lib/data/')) return null;
                 const fileName = normalized.split('/').pop() ?? '';
+                if (fileName.includes('.md')) {
+                  return (
+                    'book-' +
+                    fileName
+                      .split('.')[0]
+                      .replace(/[^a-z0-9_-]/gi, '-')
+                      .toLowerCase()
+                  );
+                }
                 if (/^00[1-9]_.*\.json$/.test(fileName)) {
                   return 'data-' + fileName.replace(/\.json$/, '').toLowerCase();
                 }

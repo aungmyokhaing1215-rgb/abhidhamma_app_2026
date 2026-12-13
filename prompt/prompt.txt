@@ -203,3 +203,21 @@ First, inspect `src/lib/data/002_abhidhamma_cetasikas_52_enriched.json`, `src/li
 အရေးအကြီးဆုံး သုံးခုကို ရွေးရမည်ဆိုလျှင် — **(1) search coverage, (2) cross-linking, (3) code-splitting** ကို ဦးစားပေးလုပ်သင့်ပါသည်။ 
 
 ---------------------
+Study Book နှင့် ဆက်စပ်ပြီး လေ့လာသူ ပိုအဆင်ပြေစေရန် ထပ်ထည့်သင့်တာများ —
+
+1. **စာမျက်နှာ Bookmark နှင့် ဖတ်နေရာ ပြန်ဖွင့်ခြင်း** — လက်ရှိ chapter bookmark သာရှိသည်။ စာမျက်နှာတစ်ခုချင်း သိမ်းနိုင်ခြင်း၊ နောက်တစ်ကြိမ်ဖွင့်လျှင် နောက်ဆုံးဖတ်ခဲ့သောစာမျက်နှာသို့ အလိုအလျောက်ပြန်ရောက်ခြင်း ထည့်သင့်သည်။
+2. **မြန်မာဘာသာနှင့် တွဲဖက်ဖတ်နိုင်ခြင်း** — လက်ရှိ source များက English/Pali ဖြစ်သည်။ စာပိုဒ်အလိုက် မြန်မာပြန်ချက် (သို့) လက်ရှိ enriched မြန်မာအနှစ်ချုပ်ကို စာမျက်နှာနှင့် တိုက်ရိုက်ချိတ်ဆက်ပေးသင့်သည်။
+3. **အခန်းတွင်း TOC / Section Navigation** — ၉ အခန်း tab သာမက စာအုပ်ထဲက section/subheading များကိုပါ ရွေးနိုင်ရန်။ စာမျက်နှာ slider နှင့် “PDF page သို့သွား” လုပ်ဆောင်ချက်လည်း အထောက်အကူဖြစ်မည်။
+4. **Search ပိုကောင်းစေရန်** — စာအုပ်နှစ်အုပ်ပေါင်း ရှာခြင်း၊ chapter-scoped ရှာခြင်း၊ ရလဒ်တွင် keyword highlight နှင့် page jump ပြခြင်း၊ မကြာသေးက ရှာခဲ့သည်များ သိမ်းထားခြင်း။
+5. **အသုံးအနှုန်း Glossary ချိတ်ဆက်မှု** — စာသားထဲက Pali/English term ကို နှိပ်လျှင် Citta/Cetasika detail, glossary, သို့မဟုတ် Chapter Explorer သို့ တိုက်ရိုက်ရောက်စေခြင်း။
+6. **ဖတ်ရှုမှု အဆင်ပြေစေရန်** — line-height/font family ရွေးချယ်မှု၊ sepia/light reading mode၊ keyboard ← → ဖြင့် စာမျက်နှာလှန်ခြင်း၊ mobile swipe နှင့် စာမျက်နှာ progress % ပြသခြင်း။
+7. **Highlight နှင့် Personal Notes** — စာသားရွေးပြီး highlight/note သိမ်းနိုင်ခြင်း၊ note များကို localStorage သို့မဟုတ် export/import လုပ်နိုင်ခြင်း။
+8. **OCR/Data Quality ပြင်ဆင်ခြင်း** — PDF မှ ထုတ်ယူထားသော ပါဠိအက္ခရာ ပျက်ယွင်းမှုများ (`±`, `º`, mojibake) ကို correction dictionary ဖြင့် ပြန်ပြင်ခြင်း၊ page header/footer များ ဖယ်ရှားခြင်း။
+9. **Reading Progress နှင့် Quiz ချိတ်ဆက်မှု** — ဖတ်ပြီးစာမျက်နှာ % ၊ book တစ်အုပ်ချင်း progress နှင့် လက်ရှိဖတ်နေသော အခန်းအပေါ် အခြေခံသည့် quiz/flashcard များ ထည့်ခြင်း။
+10. **နှစ်အုပ် နှိုင်းယှဉ်ဖတ်ခြင်း** — Narada နှင့် Bodhi စာအုပ်နှစ်အုပ်ကို တူညီအခန်း/အကြောင်းအရာအလိုက် side-by-side ဖတ်နိုင်ခြင်း။
+
+ဦးစားပေးလုပ်သင့်တဲ့ ၃ ခုက — **page bookmark + resume**, **မြန်မာနှင့်တွဲဖက်ဖတ်နိုင်မှု**, **term/glossary cross-linking** ဖြစ်ပါသည်။ 
+----------------- 
+
+abhidhamma app project Conceptual framework
+

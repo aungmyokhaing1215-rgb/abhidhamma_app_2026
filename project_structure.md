@@ -83,6 +83,7 @@ src/
 │  ├─ CittaEnrichedDetails.jsx
 │  ├─ ConceptMapModal.jsx
 │  ├─ StudyToolsModal.jsx
+│  ├─ StudyBookView.jsx
 │  ├─ UtilityModals.jsx
 │  ├─ ModalShell.jsx
 │  └─ Icons.jsx
@@ -91,6 +92,7 @@ src/
    ├─ content.js
    ├─ cittaAnalyzer.js
    ├─ studyData.js
+   ├─ studyBookLoader.js
    ├─ progress.js
    └─ data/
       ├─ matika.json
@@ -112,7 +114,10 @@ src/
       ├─ 006_abhidhamma_rupa_enriched.json
       ├─ 007_abhidhamma_samuccaya_enriched.json
       ├─ 008_abhidhamma_paccaya_enriched.json
-      └─ 009_abhidhamma_kammatthana_enriched.json
+      ├─ 009_abhidhamma_kammatthana_enriched.json
+      └─ study_book/
+         ├─ abhidhamma.md
+         └─ Comprehensive-Manual-of-Abhidhamma.md
 ```
 
 > **Convention note:** The project keeps all modal components directly under `src/components/` rather than a separate `src/components/modals/` directory. `ModalShell.jsx` is the shared modal primitive.
@@ -130,6 +135,7 @@ src/
 | `dashboard` | Hero banner, Concept Map banner, learning progress, Pariccheda roadmap |
 | `chapter` | `ChapterExplorer` for the selected Pariccheda |
 | `cetasika-guide` | Full `CetasikaGuide` page |
+| `study-books` | Lazy-loaded `StudyBookView` reader |
 | `paramattha` | Placeholder detail view for a selected Paramattha |
 
 Navigation helpers:
@@ -148,6 +154,7 @@ Navigation helpers:
 | `search` | `StudyToolsModal` (Search tab) |
 | `daily`, `timer`, `references`, `about` | `UtilityModals` with matching mode |
 | `guide` | Not a modal; opens `cetasika-guide` view |
+| `studybook` | Not a modal; opens lazy `study-books` view |
 
 `Ctrl+K` / `Cmd+K` opens global search. `Escape`, backdrop click, and the × button close modals through `ModalShell`.
 
@@ -203,6 +210,7 @@ Navigation helpers:
 |---|---|
 | `ConceptMapModal.jsx` | Interactive SVG connecting Paramattha 4 → Pariccheda 9 → 3 phases; clicking nodes navigates to topics/chapters. |
 | `StudyToolsModal.jsx` | Global search, flashcards, and quiz tabs. Search supports Myanmar/Roman fuzzy matching; quiz score persists locally. |
+| `StudyBookView.jsx` | Lazy-loaded bilingual study reader for the Narada and Bodhi books: book/chapter tabs, page paging, in-book search, font sizing, and a Myanmar chapter-summary sidebar. |
 | `UtilityModals.jsx` | Daily Dhamma seed, meditation timer (Web Audio chime + history), References, and About/usage guide. |
 | `ModalShell.jsx` | Shared modal frame: backdrop, focusable close button, Escape handling, scrollable body, responsive max width. |
 
@@ -272,6 +280,15 @@ Computes Citta–Cetasika associations from the chapter-2 sampayoga rules:
 - `getCittaChoices()` — flattened 89 cittas with category/group context.
 - `analyzeCitta(key)` — returns computed vedanā, hetu, kicca, dvāra, definite/optional cetasika groups, totals, and linked enriched citta data.
 
+### `studyBookLoader.js`
+
+Parses the two Markdown book exports (`?raw`) into page and chapter records:
+
+- `getStudyBooks()` / `getStudyBook(id)` — metadata, pages, and 9 chapter ranges.
+- `getStudyBookChapter(id, chapterNumber)` — chapter pages.
+- `getStudyBookPage(id, pageNumber)` — single page.
+- `searchStudyBook(id, query, limit)` — in-book page search with snippets.
+
 ### `studyData.js`
 
 Builds the global search index, flashcards, and quiz bank:
@@ -326,6 +343,8 @@ Dashboard learning progress and cross-component progress notifications:
 | `007_abhidhamma_samuccaya_enriched.json` | Chapter-7 enriched samuccaya data: counts, citta index, 15 categories with paired items and links. Integrated through `SamuccayaEnrichedPanel`/`SamuccayaDetailModal` and the “သမုစ္စည်းအကျယ်” Explorer tab. |
 | `008_abhidhamma_paccaya_enriched.json` | Chapter-8 enriched paccaya data: counts, citta index, 4 category divisions with paired items and links. Integrated through `PaccayaEnrichedPanel` and the “ပစ္စည်းအကျယ်” Explorer tab. |
 | `009_abhidhamma_kammatthana_enriched.json` | Chapter-9 enriched kammaṭṭhāna data: counts, citta index, 5 category divisions with paired items and links. Integrated through `KammatthanaEnrichedPanel` and the “ကမ္မဋ္ဌာန်းအကျယ်” Explorer tab. |
+| `study_book/abhidhamma.md` | 486-page Markdown export of Narada Maha Thera’s *A Manual of Abhidhamma* (English/Pali). |
+| `study_book/Comprehensive-Manual-of-Abhidhamma.md` | 428-page Markdown export of Bhikkhu Bodhi’s *A Comprehensive Manual of Abhidhamma* (English/Pali). |
 
 ### Chapter data shape notes
 
@@ -449,6 +468,7 @@ Chapter-1 visual items with `id_121` (detailed lokuttara) resolve to the expande
 - **Bookmark granularity:** both chapters and Pali sections can be bookmarked. Section bookmarks are stored as `chapter:section` keys.
 - **Chapter 7–9 reader:** these chapters are structured-term datasets and do not include full Pali passages; the Pali Reader shows summaries or a notice.
 - **Enriched data source differences:** the enriched citta dataset’s cetasika count/list may differ from the computed sampayoga rules. The analyzer shows enriched source data separately from the computed association count.
+- **Study books:** the two Markdown exports are English/Pali sources; the reader pairs them with Myanmar chapter summaries from the enriched data. PDF text extraction leaves some Pali diacritics corrupted.
 - **Directory naming:** modals live in `src/components/`, not `src/components/modals/`.
 - **Unused legacy files:** `src/App.css`, starter SVGs, and some assets are retained but not part of the active UI.
 

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import AppHeader from "./components/AppHeader";
 import HeroBanner from "./components/HeroBanner";
 import ConceptMapBanner from "./components/ConceptMapBanner";
@@ -14,6 +14,8 @@ import { getCetasikaById, getEnrichedCitta } from "./lib/abhidhammaLoader";
 import { OPEN_CETASIKA_EVENT, OPEN_CITTA_EVENT } from "./lib/uiEvents";
 import { findParamattha } from "./lib/content";
 import { getLearningProgress, PROGRESS_EVENT } from "./lib/progress";
+
+const StudyBookView = lazy(() => import("./components/StudyBookView"));
 
 function BackButton({ onClick }) {
   return (
@@ -199,6 +201,7 @@ function parseAppHash(hash) {
   }
 
   if (raw === "guide") return { view: "cetasika-guide" };
+  if (raw === "books") return { view: "study-books" };
 
   if (raw.startsWith("paramattha/")) {
     const id = raw.split("/")[1];
@@ -291,6 +294,8 @@ export default function App() {
       hash = "#chapter/" + selectedPariccheda;
     } else if (view === "cetasika-guide") {
       hash = "#guide";
+    } else if (view === "study-books") {
+      hash = "#books";
     } else if (view === "paramattha" && selectedParamattha) {
       hash = "#paramattha/" + selectedParamattha;
     }
@@ -310,6 +315,11 @@ export default function App() {
     if (id === "guide") {
       setActiveAction(null);
       setView("cetasika-guide");
+      return;
+    }
+    if (id === "studybook") {
+      setActiveAction(null);
+      setView("study-books");
       return;
     }
     setAnalyzerCittaId(null);
@@ -345,7 +355,13 @@ export default function App() {
       <AppHeader
         onAction={handleAction}
         onHome={openDashboard}
-        activeAction={view === "cetasika-guide" ? "guide" : activeAction}
+        activeAction={
+          view === "cetasika-guide"
+            ? "guide"
+            : view === "study-books"
+              ? "studybook"
+              : activeAction
+        }
       />
 
       <main className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
@@ -369,6 +385,21 @@ export default function App() {
 
         {view === "cetasika-guide" ? (
           <CetasikaGuide onBack={openDashboard} />
+        ) : null}
+
+        {view === "study-books" ? (
+          <Suspense
+            fallback={
+              <section className="glass-card rounded-2xl p-6 text-sm text-slate-400">
+                စာပေမူရင်းများ ဖွင့်နေသည်…
+              </section>
+            }
+          >
+            <StudyBookView
+              onBack={openDashboard}
+              onOpenChapter={openPariccheda}
+            />
+          </Suspense>
         ) : null}
 
         {view === "chapter" && selectedPariccheda ? (

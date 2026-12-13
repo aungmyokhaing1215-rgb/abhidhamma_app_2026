@@ -1,0 +1,774 @@
+import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  getAllParicchedas,
+  getParicchedaByNumber,
+} from "../lib/abhidhammaLoader";
+import {
+  getStudyBookChapter,
+  getStudyBooks,
+  searchStudyBook,
+} from "../lib/studyBookLoader";
+import {
+  addRecentSearch,
+  getLastReadingPosition,
+  readPageBookmarks,
+  readRecentSearches,
+  saveLastReadingPosition,
+  togglePageBookmark,
+} from "../lib/studyBookState";
+import { toMyanmarDigits } from "../lib/content";
+import { findGlossaryMatches } from "../lib/studyBookGlossary";
+import {
+  openCetasikaDetail,
+  openCittaAnalyzer,
+} from "../lib/uiEvents";
+
+const books = getStudyBooks();
+const paricchedas = getAllParicchedas();
+
+function pageLabel(book, page) {
+  if (!page) return "";
+  return (
+    "စာမျက်နှာ " +
+    toMyanmarDigits(page.number) +
+    " / " +
+    toMyanmarDigits(book.pageCount)
+  );
+}
+
+function HighlightedText({ text, query }) {
+  const needle = String(query ?? "").trim();
+  if (!needle) return text;
+  const lowerText = text.toLowerCase();
+  const lowerNeedle = needle.toLowerCase();
+  const parts = [];
+  let cursor = 0;
+  let index = lowerText.indexOf(lowerNeedle);
+
+  while (index !== -1) {
+    if (index > cursor) parts.push(text.slice(cursor, index));
+    parts.push(
+      <mark
+        key={"mark-" + index}
+        className="rounded bg-gold-500/25 px-0.5 text-gold-200"
+      >
+        {text.slice(index, index + needle.length)}
+      </mark>,
+    );
+    cursor = index + needle.length;
+    index = lowerText.indexOf(lowerNeedle, cursor);
+  }
+  if (cursor < text.length) parts.push(text.slice(cursor));
+  return parts;
+}
+
+function getInitialPosition(bookList) {
+  const saved = getLastReadingPosition();
+  if (saved) {
+    const chapter = getStudyBookChapter(
+      saved.bookId,
+      saved.chapterNumber,
+    );
+    const index =
+      chapter?.pages.findIndex(
+        (entry) => entry.number === Number(saved.pageNumber),
+      ) ?? -1;
+    if (index >= 0 && bookList.some((book) => book.id === saved.bookId)) {
+      return {
+        bookId: saved.bookId,
+        chapterNumber: Number(saved.chapterNumber) || 1,
+        pageIndex: index,
+      };
+    }
+  }
+
+  return {
+    bookId: bookList[0]?.id ?? "narada",
+    chapterNumber: 1,
+    pageIndex: 0,
+  };
+}
+
+export default function StudyBookView({ onBack, onOpenChapter }) {
+  const [position, setPosition] = useState(() => getInitialPosition(books));
+  const [query, setQuery] = useState("");
+  const [searchScope, setSearchScope] = useState("book");
+  const [recentSearches, setRecentSearches] = useState(() =>
+    readRecentSearches(),
+  );
+  const [fontSize, setFontSize] = useState(15);
+  const [readingFont, setReadingFont] = useState("sans");
+  const [readingMode, setReadingMode] = useState("dark");
+  const touchStartX = useRef(null);
+  const [bookmarks, setBookmarks] = useState(() => readPageBookmarks());
+  const { bookId, chapterNumber, pageIndex } = position;
+
+  const book = books.find((entry) => entry.id === bookId) ?? books[0];
+  const chapter =
+    getStudyBookChapter(bookId, chapterNumber) ?? null;
+  const pages = chapter?.pages ?? [];
+  const pageCount = pages.length;
+  const page = pages[pageIndex] ?? pages[0] ?? null;
+  const chapterInfo = getParicchedaByNumber(chapterNumber);
+  const sections = chapterInfo?.sections ?? [];
+  const currentSectionIndex =
+    pages.length && sections.length
+      ? Math.min(
+          sections.length - 1,
+          Math.floor((pageIndex / pages.length) * sections.length),
+        )
+      : 0;
+  const currentSection = sections[currentSectionIndex] ?? null;
+  const pageBookmarked = page
+    ? bookmarks.some(
+        (entry) =>
+          entry.bookId === bookId &&
+          Number(entry.pageNumber) === page.number,
+      )
+    : false;
+  const results = useMemo(() => {
+    const needle = query.trim();
+    if (!needle) return [];
+    const scopedBooks =
+      searchScope === "all" ? books : book ? [book] : [];
+    let matches = scopedBooks.flatMap((entry) =>
+      searchStudyBook(entry.id, needle, 24).map((result) => ({
+        ...result,
+        bookId: entry.id,
+        bookTitle: entry.title,
+      })),
+    );
+    if (searchScope === "chapter") {
+      matches = matches.filter(
+        (result) =>
+          result.bookId === bookId &&
+          result.chapterNumber === chapterNumber,
+      );
+    }
+    return matches.slice(0, 20);
+  }, [book, bookId, chapterNumber, query, searchScope]);
+
+  useEffect(() => {
+    if (query.trim().length < 2) return undefined;
+    const timer = window.setTimeout(() => {
+      setRecentSearches(addRecentSearch(query));
+    }, 700);
+    return () => window.clearTimeout(timer);
+  }, [query]);
+
+  const pageText = page?.text ?? "";
+  const glossaryMatches = useMemo(
+    () => (pageText ? findGlossaryMatches(pageText, 12) : []),
+    [pageText],
+  );
+
+  useEffect(() => {
+    if (!page) return;
+    saveLastReadingPosition({
+      bookId,
+      chapterNumber,
+      pageNumber: page.number,
+    });
+  }, [bookId, chapterNumber, page]);
+
+  useEffect(() => {
+    const handleKeyDown = (event) => {
+      const tag = event.target?.tagName;
+      if (["INPUT", "TEXTAREA", "SELECT"].includes(tag)) return;
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") {
+        return;
+      }
+      event.preventDefault();
+      const delta = event.key === "ArrowLeft" ? -1 : 1;
+      setPosition((current) => ({
+        ...current,
+        pageIndex: Math.min(
+          pageCount - 1,
+          Math.max(0, current.pageIndex + delta),
+        ),
+      }));
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [pageCount]);
+
+  const selectBook = (nextId) => {
+    setPosition({ bookId: nextId, chapterNumber: 1, pageIndex: 0 });
+    setQuery("");
+  };
+
+  const selectChapter = (number) => {
+    setPosition((current) => ({
+      ...current,
+      chapterNumber: number,
+      pageIndex: 0,
+    }));
+  };
+
+  const openResult = (result) => {
+    const targetChapter = getStudyBookChapter(
+      result.bookId,
+      result.chapterNumber,
+    );
+    const index =
+      targetChapter?.pages.findIndex(
+        (entry) => entry.number === result.pageNumber,
+      ) ?? -1;
+    setPosition({
+      bookId: result.bookId,
+      chapterNumber: result.chapterNumber,
+      pageIndex: index >= 0 ? index : 0,
+    });
+    setQuery("");
+  };
+
+  const openBookmark = (bookmark) => {
+    const targetChapter = getStudyBookChapter(
+      bookmark.bookId,
+      bookmark.chapterNumber,
+    );
+    const index =
+      targetChapter?.pages.findIndex(
+        (entry) => entry.number === Number(bookmark.pageNumber),
+      ) ?? -1;
+    setPosition({
+      bookId: bookmark.bookId,
+      chapterNumber: bookmark.chapterNumber,
+      pageIndex: index >= 0 ? index : 0,
+    });
+    setQuery("");
+  };
+
+  const toggleBookmark = () => {
+    if (!page) return;
+    setBookmarks(
+      togglePageBookmark({
+        bookId,
+        chapterNumber,
+        pageNumber: page.number,
+      }),
+    );
+  };
+
+  const jumpToSection = (index) => {
+    if (!pages.length || !sections.length) return;
+    const targetIndex = Math.min(
+      pages.length - 1,
+      Math.max(
+        0,
+        Math.floor((index / sections.length) * pages.length),
+      ),
+    );
+    setPosition((current) => ({
+      ...current,
+      pageIndex: targetIndex,
+    }));
+  };
+
+  const seekPage = (value) => {
+    const index = Math.min(
+      pages.length - 1,
+      Math.max(0, Number(value) - 1),
+    );
+    setPosition((current) => ({ ...current, pageIndex: index }));
+  };
+
+  const handleTouchStart = (event) => {
+    touchStartX.current = event.touches?.[0]?.clientX ?? null;
+  };
+
+  const handleTouchEnd = (event) => {
+    if (touchStartX.current == null) return;
+    const endX = event.changedTouches?.[0]?.clientX ?? touchStartX.current;
+    const delta = endX - touchStartX.current;
+    touchStartX.current = null;
+    if (Math.abs(delta) > 60) movePage(delta < 0 ? 1 : -1);
+  };
+
+  const movePage = (delta) => {
+    if (!pages.length) return;
+    setPosition((current) => ({
+      ...current,
+      pageIndex: Math.min(
+        pages.length - 1,
+        Math.max(0, current.pageIndex + delta),
+      ),
+    }));
+  };
+
+  return (
+    <div className="space-y-5">
+      <section className="hero-surface relative overflow-hidden rounded-3xl border border-slate-700/60 px-5 py-6 shadow-[0_40px_120px_-60px_rgba(2,6,23,1)] sm:px-8 sm:py-7">
+        <div
+          aria-hidden="true"
+          className="hero-grid pointer-events-none absolute inset-0"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-20 -top-24 size-72 rounded-full bg-gold-500/10 blur-[90px]"
+        />
+
+        <div className="relative">
+          <button
+            type="button"
+            onClick={onBack}
+            className="inline-flex items-center gap-2 rounded-full border border-slate-700/70 bg-slate-800/50 px-3.5 py-2 text-sm text-slate-300 backdrop-blur-md transition hover:border-gold-500/40 hover:bg-slate-700/60 hover:text-white"
+          >
+            <span aria-hidden="true">←</span>
+            Dashboard
+          </button>
+
+          <div className="mt-5 max-w-3xl">
+            <span className="inline-flex items-center gap-2 rounded-full border border-gold-500/30 bg-gold-500/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.24em] text-gold-300">
+              Study Books
+            </span>
+            <h1 className="mt-3 text-balance text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
+              စာပေမူရင်း လေ့လာရန်
+            </h1>
+            <p className="myanmar-text mt-2 max-w-2xl text-sm leading-relaxed text-slate-300/90">
+              Narada Maha Thera ၏ A Manual of Abhidhamma နှင့် Bhikkhu Bodhi
+              တည်းဖြတ်သော A Comprehensive Manual of Abhidhamma တို့ကို
+              စာမျက်နှာအလိုက် ဖတ်ရှုနိုင်သည်။ မြန်မာအနှစ်ချုပ်ကို
+              ဘေးဘက်အကန့်တွင် ပြထားသည်။
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="glass-card rounded-2xl p-4 sm:p-5">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-wrap gap-1.5">
+            {books.map((entry) => (
+              <button
+                key={entry.id}
+                type="button"
+                onClick={() => selectBook(entry.id)}
+                aria-pressed={bookId === entry.id}
+                className={`rounded-full border px-3.5 py-2 text-xs font-semibold transition ${
+                  bookId === entry.id
+                    ? "border-gold-500/40 bg-gold-500/15 text-gold-300"
+                    : "border-slate-700/70 bg-slate-800/50 text-slate-400 hover:text-white"
+                }`}
+              >
+                {entry.title}
+              </button>
+            ))}
+          </div>
+          <div className="flex items-center gap-1.5">
+            <span className="mr-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500">
+              ဖောင့်အရွယ်
+            </span>
+            <button
+              type="button"
+              onClick={() => setFontSize((value) => Math.max(13, value - 1))}
+              disabled={fontSize <= 13}
+              aria-label="ဖောင့်အရွယ် လျှော့ရန်"
+              className="grid size-8 place-items-center rounded-lg border border-slate-700/70 bg-slate-800/60 text-xs font-bold text-slate-300 transition hover:text-white disabled:opacity-40"
+            >
+              A-
+            </button>
+            <span className="w-8 text-center text-[11px] text-slate-400">
+              {fontSize}
+            </span>
+            <button
+              type="button"
+              onClick={() => setFontSize((value) => Math.min(22, value + 1))}
+              disabled={fontSize >= 22}
+              aria-label="ဖောင့်အရွယ် တိုးရန်"
+              className="grid size-8 place-items-center rounded-lg border border-slate-700/70 bg-slate-800/60 text-xs font-bold text-slate-300 transition hover:text-white disabled:opacity-40"
+            >
+              A+
+            </button>
+          </div>
+        </div>
+
+        <div className="mt-3 flex flex-wrap gap-1.5">
+          {paricchedas.map((entry) => (
+            <button
+              key={entry.number}
+              type="button"
+              onClick={() => selectChapter(entry.number)}
+              aria-pressed={chapterNumber === entry.number}
+              className={`myanmar-text rounded-full border px-3 py-1.5 text-[11px] font-medium transition ${
+                chapterNumber === entry.number
+                  ? "border-gold-500/40 bg-gold-500/10 text-gold-300"
+                  : "border-slate-700/70 bg-slate-800/50 text-slate-400 hover:text-white"
+              }`}
+            >
+              {toMyanmarDigits(entry.number)}. {entry.nameMyanmar}
+            </button>
+          ))}
+        </div>
+
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          <div className="flex min-w-0 flex-1 items-center gap-2 rounded-xl border border-slate-700/70 bg-slate-950/50 px-3 py-2">
+            <span aria-hidden="true" className="text-gold-300">
+              ⌕
+            </span>
+            <input
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="ဤစာအုပ်ထဲတွင် ရှာရန်…"
+              className="w-full bg-transparent text-sm text-ink placeholder:text-slate-600 focus:outline-none"
+            />
+            {query ? (
+              <button
+                type="button"
+                onClick={() => setQuery("")}
+                aria-label="ရှာဖွေမှု ရှင်းရန်"
+                className="text-slate-500 transition hover:text-white"
+              >
+                ×
+              </button>
+            ) : null}
+          </div>
+          <span className="text-[10px] text-slate-500">
+            {book.pageCount} PDF pages
+          </span>
+        </div>
+
+        <div className="mt-2 flex flex-wrap items-center gap-1.5">
+          {[
+            { id: "chapter", label: "ဤအခန်း" },
+            { id: "book", label: "ဤစာအုပ်" },
+            { id: "all", label: "စာအုပ်နှစ်အုပ်" },
+          ].map((scope) => (
+            <button
+              key={scope.id}
+              type="button"
+              onClick={() => setSearchScope(scope.id)}
+              aria-pressed={searchScope === scope.id}
+              className={`myanmar-text rounded-full border px-2.5 py-1 text-[10px] transition ${
+                searchScope === scope.id
+                  ? "border-gold-500/40 bg-gold-500/10 text-gold-300"
+                  : "border-slate-700/70 bg-slate-800/50 text-slate-500 hover:text-white"
+              }`}
+            >
+              {scope.label}
+            </button>
+          ))}
+          {!query.trim() && recentSearches.length ? (
+            <span className="ml-1 flex flex-wrap items-center gap-1.5">
+              <span className="text-[9px] uppercase tracking-[0.14em] text-slate-600">
+                မကြာသေးက
+              </span>
+              {recentSearches.map((entry) => (
+                <button
+                  key={entry}
+                  type="button"
+                  onClick={() => setQuery(entry)}
+                  className="rounded-full border border-slate-700/60 bg-slate-900/40 px-2 py-0.5 text-[10px] text-slate-400 transition hover:text-white"
+                >
+                  {entry}
+                </button>
+              ))}
+            </span>
+          ) : null}
+        </div>
+
+        {query.trim() ? (
+          <div className="mt-3 rounded-xl border border-slate-700/60 bg-slate-900/30 p-2">
+            <p className="px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500">
+              ရလဒ် {toMyanmarDigits(results.length)}
+            </p>
+            <div className="max-h-56 space-y-1 overflow-y-auto">
+              {results.map((result) => (
+                <button
+                  key={
+                    result.bookId +
+                    ":" +
+                    result.pageNumber +
+                    ":" +
+                    result.snippet
+                  }
+                  type="button"
+                  onClick={() => openResult(result)}
+                  className="flex w-full items-start gap-3 rounded-lg px-2 py-1.5 text-left transition hover:bg-slate-800/60"
+                >
+                  <span className="mt-0.5 shrink-0 rounded-md border border-slate-700/60 bg-slate-900/60 px-1.5 py-0.5 text-[10px] text-gold-300">
+                    {toMyanmarDigits(result.pageNumber)}
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-[11px] leading-relaxed text-slate-400">
+                      <HighlightedText
+                        text={result.snippet}
+                        query={query}
+                      />
+                    </span>
+                    {searchScope === "all" ? (
+                      <span className="mt-0.5 block text-[9px] text-slate-600">
+                        {result.bookTitle}
+                      </span>
+                    ) : null}
+                  </span>
+                </button>
+              ))}
+              {results.length === 0 ? (
+                <p className="px-2 py-3 text-xs text-slate-500">
+                  ဤစာအုပ်ထဲတွင် မတွေ့ပါ။
+                </p>
+              ) : null}
+            </div>
+          </div>
+        ) : null}
+      </section>
+
+      <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_20rem]">
+        <section className="glass-card overflow-hidden rounded-2xl">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-700/60 px-4 py-3">
+            <div className="min-w-0">
+              <p className="myanmar-text text-sm font-semibold text-ink">
+                {chapterInfo?.nameMyanmar ?? "အခန်း"} ·{" "}
+                {book?.title ?? ""}
+              </p>
+              <p className="mt-0.5 text-[10px] uppercase tracking-[0.14em] text-slate-500">
+                {chapterInfo?.titlePaliRoman || book?.subtitle}
+                {page ? " · " + pageLabel(book, page) : ""}
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-1.5">
+              <button
+                type="button"
+                onClick={toggleBookmark}
+                aria-pressed={pageBookmarked}
+                aria-label="ဤစာမျက်နှာကို သိမ်းရန်"
+                className={`rounded-full border px-3 py-1.5 text-xs transition ${
+                  pageBookmarked
+                    ? "border-gold-500/40 bg-gold-500/15 text-gold-300"
+                    : "border-slate-700/70 bg-slate-800/50 text-slate-400 hover:text-white"
+                }`}
+              >
+                {pageBookmarked ? "★ သိမ်းထားပြီး" : "☆ သိမ်းရန်"}
+              </button>
+              <button
+                type="button"
+                onClick={() => movePage(-1)}
+                disabled={pageIndex <= 0}
+                className="rounded-full border border-slate-700/70 bg-slate-800/50 px-3 py-1.5 text-xs text-slate-300 transition hover:border-gold-500/40 hover:text-white disabled:opacity-40"
+              >
+                ← ယခင်
+              </button>
+              <button
+                type="button"
+                onClick={() => movePage(1)}
+                disabled={pageIndex >= pages.length - 1}
+                className="rounded-full border border-slate-700/70 bg-slate-800/50 px-3 py-1.5 text-xs text-slate-300 transition hover:border-gold-500/40 hover:text-white disabled:opacity-40"
+              >
+                နောက် →
+              </button>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-3 border-b border-slate-700/60 px-4 py-2">
+            <span className="shrink-0 text-[10px] text-slate-500">
+              {toMyanmarDigits(pageIndex + 1)} /{" "}
+              {toMyanmarDigits(pages.length)}
+            </span>
+            <input
+              type="range"
+              min={1}
+              max={Math.max(1, pages.length)}
+              value={pageIndex + 1}
+              onChange={(event) => seekPage(event.target.value)}
+              disabled={pages.length <= 1}
+              aria-label="စာမျက်နှာ ရွေးရန်"
+              className="h-1 w-full accent-amber-400"
+            />
+            <span className="w-9 shrink-0 text-right text-[10px] text-slate-500">
+              {Math.round(
+                ((pageIndex + 1) / Math.max(1, pages.length)) * 100,
+              )}
+              %
+            </span>
+          </div>
+
+          <div className="max-h-[70vh] overflow-y-auto px-4 py-5 sm:px-5">
+            {page?.text ? (
+              <div
+                className="whitespace-pre-line leading-[1.8] text-slate-300"
+                style={{ fontSize }}
+              >
+                {page.text}
+              </div>
+            ) : (
+              <p className="text-sm text-slate-500">
+                ဤစာမျက်နှာတွင် စာသားမရှိပါ။
+              </p>
+            )}
+          </div>
+        </section>
+
+        <aside className="space-y-3">
+          <section className="glass-card rounded-2xl p-4">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300">
+              မြန်မာ အနှစ်ချုပ်
+            </p>
+            <h2 className="myanmar-text mt-1.5 text-base font-bold text-ink">
+              {chapterInfo?.nameMyanmar ?? "အခန်း"}
+            </h2>
+            {chapterInfo?.titlePaliMyanmar ? (
+              <p className="myanmar-text mt-1 text-xs text-slate-400">
+                {chapterInfo.titlePaliMyanmar}
+              </p>
+            ) : null}
+            {chapterInfo?.keyTopics ? (
+              <p className="myanmar-text mt-2 text-xs leading-relaxed text-slate-300">
+                {chapterInfo.keyTopics}
+              </p>
+            ) : null}
+            {onOpenChapter ? (
+              <button
+                type="button"
+                onClick={() => onOpenChapter(chapterNumber)}
+                className="mt-3 w-full rounded-full bg-gradient-to-r from-gold-500 via-gold-400 to-amber-300 px-3 py-2 text-xs font-semibold text-slate-950 transition hover:-translate-y-0.5 active:translate-y-0"
+              >
+                Chapter Explorer ဖွင့်ရန် →
+              </button>
+            ) : null}
+          </section>
+
+          {currentSection ? (
+            <section className="glass-card rounded-2xl border border-gold-500/20 p-4">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-cetasika-soft">
+                လက်ရှိ ဖတ်နေသော အပိုင်း
+              </p>
+              <h3 className="myanmar-text mt-1.5 text-sm font-semibold text-ink">
+                {currentSection.titleMyanmar || currentSection.titlePali}
+              </h3>
+              {currentSection.titleMyanmar && currentSection.titlePali ? (
+                <p className="mt-0.5 text-[9px] uppercase tracking-[0.12em] text-slate-500">
+                  {currentSection.titlePali}
+                </p>
+              ) : null}
+              {currentSection.summary ? (
+                <p className="myanmar-text mt-2 text-[11px] leading-relaxed text-slate-300">
+                  {currentSection.summary}
+                </p>
+              ) : null}
+              <p className="myanmar-text mt-2 text-[10px] leading-relaxed text-slate-500">
+                PDF စာမျက်နှာအချိုးအစားဖြင့် အပိုင်းကို ခန့်မှန်းချိတ်ဆက်ထားသည်။
+              </p>
+            </section>
+          ) : null}
+
+          {glossaryMatches.length ? (
+            <section className="glass-card rounded-2xl p-4">
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-cetasika-soft">
+                  ဤစာမျက်နှာရှိ အသုံးအနှုန်းများ
+                </p>
+                <span className="text-[10px] text-slate-500">
+                  {toMyanmarDigits(glossaryMatches.length)}
+                </span>
+              </div>
+              <ul className="mt-2 max-h-60 space-y-1.5 overflow-y-auto">
+                {glossaryMatches.map((entry) => (
+                  <li key={entry.key}>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        entry.kind === "citta"
+                          ? openCittaAnalyzer(entry.id)
+                          : openCetasikaDetail(entry.id)
+                      }
+                      className="w-full rounded-lg border border-slate-700/50 bg-slate-900/30 px-2.5 py-1.5 text-left transition hover:border-gold-500/40 hover:bg-slate-800/60"
+                    >
+                      <span className="myanmar-text block text-[11px] font-medium text-slate-200">
+                        {entry.myanmar || entry.paliRoman}
+                      </span>
+                      <span className="mt-0.5 block truncate text-[9px] text-slate-500">
+                        {entry.paliRoman}
+                        {entry.english ? " · " + entry.english : ""}
+                      </span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
+
+          {bookmarks.length ? (
+            <section className="glass-card rounded-2xl p-4">
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300">
+                  သိမ်းထားသော စာမျက်နှာများ
+                </p>
+                <span className="text-[10px] text-slate-500">
+                  {toMyanmarDigits(bookmarks.length)}
+                </span>
+              </div>
+              <ul className="mt-2 max-h-48 space-y-1.5 overflow-y-auto">
+                {bookmarks.map((bookmark) => {
+                  const bookmarkBook = books.find(
+                    (entry) => entry.id === bookmark.bookId,
+                  );
+                  const bookmarkChapter = paricchedas.find(
+                    (entry) =>
+                      entry.number === Number(bookmark.chapterNumber),
+                  );
+                  return (
+                    <li key={bookmark.bookId + ":" + bookmark.pageNumber}>
+                      <button
+                        type="button"
+                        onClick={() => openBookmark(bookmark)}
+                        className="w-full rounded-lg border border-slate-700/50 bg-slate-900/30 px-2.5 py-1.5 text-left transition hover:border-gold-500/40 hover:bg-slate-800/60"
+                      >
+                        <span className="myanmar-text block text-[11px] text-slate-300">
+                          စာမျက်နှာ {toMyanmarDigits(bookmark.pageNumber)} ·{" "}
+                          {bookmarkChapter?.nameMyanmar ?? ""}
+                        </span>
+                        <span className="mt-0.5 block truncate text-[9px] text-slate-500">
+                          {bookmarkBook?.title ?? bookmark.bookId}
+                        </span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          ) : null}
+
+          {chapterInfo?.sections?.length ? (
+            <section className="glass-card rounded-2xl p-4">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-slate-500">
+                ပါဠိအပိုင်းများ
+              </p>
+              <ul className="mt-2 max-h-60 space-y-1.5 overflow-y-auto">
+                {chapterInfo.sections.slice(0, 20).map((section, index) => (
+                  <li key={section.id || section.titlePali}>
+                    <button
+                      type="button"
+                      onClick={() => jumpToSection(index)}
+                      className={`w-full rounded-lg border px-2.5 py-1.5 text-left transition ${
+                        index === currentSectionIndex
+                          ? "border-gold-500/40 bg-gold-500/10"
+                          : "border-slate-700/50 bg-slate-900/30 hover:border-slate-500/60 hover:bg-slate-800/60"
+                      }`}
+                    >
+                      <span className="myanmar-text block text-[11px] text-slate-300">
+                        {section.titleMyanmar || section.titlePali}
+                      </span>
+                      {section.titleMyanmar && section.titlePali ? (
+                        <span className="mt-0.5 block truncate text-[9px] text-slate-500">
+                          {section.titlePali}
+                        </span>
+                      ) : null}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
+
+          <p className="text-[10px] leading-relaxed text-slate-500">
+            မူရင်းစာအုပ်များသည် အင်္ဂလိပ်/ပါဠိဖြင့် ဖြစ်သည်။
+            မြန်မာအနှစ်ချုပ်ကို လက်ရှိ enriched chapter data မှ
+            ပြသထားသည်။ PDF မှ ထုတ်ယူထားသော စာသားတွင်
+            ပါဠိအက္ခရာအချို့ ပျက်ယွင်းနိုင်သည်။
+          </p>
+        </aside>
+      </div>
+    </div>
+  );
+}

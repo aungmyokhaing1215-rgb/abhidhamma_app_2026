@@ -13,6 +13,7 @@ const actions = [
     featured: true,
   },
   { id: "conceptmap", icon: "🗺️", label: "Concept Map" },
+  { id: "studybook", icon: "📚", label: "Study Books" },
   { id: "references", icon: "📖", label: "ကျမ်းကိုးစာအုပ်များ" },
   { id: "about", icon: "ℹ️", label: "အကြောင်း" },
 ];

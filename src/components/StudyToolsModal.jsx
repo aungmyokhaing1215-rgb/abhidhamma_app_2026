@@ -261,8 +261,8 @@ function FlashcardsPanel() {
   );
 }
 
-function QuizPanel() {
-  const [quiz, setQuiz] = useState(() => buildQuiz(10));
+function QuizPanel({ chapterNumber = null }) {
+  const [quiz, setQuiz] = useState(() => buildQuiz(10, chapterNumber));
   const [index, setIndex] = useState(0);
   const [selectedIndex, setSelectedIndex] = useState(null);
   const [score, setScore] = useState(() => readStudyScore());
@@ -284,7 +284,7 @@ function QuizPanel() {
   const next = () => {
     setSelectedIndex(null);
     if (index + 1 >= quiz.length) {
-      setQuiz(buildQuiz(10));
+      setQuiz(buildQuiz(10, chapterNumber));
       setIndex(0);
       return;
     }
@@ -292,7 +292,7 @@ function QuizPanel() {
   };
 
   const restart = () => {
-    setQuiz(buildQuiz(10));
+    setQuiz(buildQuiz(10, chapterNumber));
     setIndex(0);
     setSelectedIndex(null);
   };
@@ -396,6 +396,7 @@ export default function StudyToolsModal({
   initialTab = "search",
   onClose,
   onOpenChapter,
+  chapterNumber = null,
 }) {
   const [activeTab, setActiveTab] = useState(initialTab);
 
@@ -437,7 +438,9 @@ export default function StudyToolsModal({
           <SearchPanel onOpenChapter={onOpenChapter} />
         ) : null}
         {activeTab === "flashcards" ? <FlashcardsPanel /> : null}
-        {activeTab === "quiz" ? <QuizPanel /> : null}
+        {activeTab === "quiz" ? (
+          <QuizPanel chapterNumber={chapterNumber} />
+        ) : null}
       </div>
     </ModalShell>
   );

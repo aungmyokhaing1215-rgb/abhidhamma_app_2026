@@ -423,7 +423,8 @@ App Header actions
 | `abhidhamma:meditation-sessions:v1` | Array of `{ id, minutes, completedAt }` | `UtilityModals` timer |
 | `abhidhamma:study-book-state:v1` | `{ last, bookmarks, readPages }` | Study book reader |
 | `abhidhamma:study-book-searches:v1` | Recent search strings | Study book reader |
-| `abhidhamma:study-book-notes:v1` | Per-page `{ note, highlights[] }` map | Study book reader |
+| `abhidhamma:study-book-notes:v1` | Per-page `{ note, translation, highlights[] }` map | Study book reader |
+| `abhidhamma:study-book-dictionary:v1` | User OCR/Pali correction pairs | Study book reader |
 
 Progress updates are broadcast through `window` event `abhidhamma:progress-changed` plus the browser `storage` event, keeping the dashboard progress bar in sync.
 

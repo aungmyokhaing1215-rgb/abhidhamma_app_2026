@@ -177,10 +177,32 @@ export function readStudyNotes() {
 
 export function savePageNote(pageKey, note) {
   const state = readNotesState();
-  const current = state[pageKey] ?? { note: "", highlights: [] };
+  const current = state[pageKey] ?? {
+    note: "",
+    translation: "",
+    highlights: [],
+  };
   const next = {
     ...state,
     [pageKey]: { ...current, note: String(note ?? "") },
+  };
+  writeNotesState(next);
+  return next;
+}
+
+export function savePageTranslation(pageKey, translation) {
+  const state = readNotesState();
+  const current = state[pageKey] ?? {
+    note: "",
+    translation: "",
+    highlights: [],
+  };
+  const next = {
+    ...state,
+    [pageKey]: {
+      ...current,
+      translation: String(translation ?? ""),
+    },
   };
   writeNotesState(next);
   return next;
@@ -190,7 +212,11 @@ export function addPageHighlight(pageKey, text) {
   const value = String(text ?? "").trim();
   if (!value) return readNotesState();
   const state = readNotesState();
-  const current = state[pageKey] ?? { note: "", highlights: [] };
+  const current = state[pageKey] ?? {
+    note: "",
+    translation: "",
+    highlights: [],
+  };
   const next = {
     ...state,
     [pageKey]: {
@@ -227,5 +253,79 @@ export function removePageHighlight(pageKey, id) {
   writeNotesState(next);
   return next;
 }
+
+export function importStudyNotes(value) {
+  if (!value || typeof value !== "object") return readNotesState();
+  writeNotesState(value);
+  return readNotesState();
+}
+
+export function importPageBookmarks(value) {
+  if (!Array.isArray(value)) return readPageBookmarks();
+  const state = readState();
+  const bookmarks = value.filter(
+    (entry) =>
+      entry &&
+      typeof entry === "object" &&
+      typeof entry.bookId === "string" &&
+      Number.isFinite(Number(entry.pageNumber)),
+  );
+  writeState({ ...state, bookmarks });
+  return bookmarks;
+}
+
+const USER_DICT_KEY = "abhidhamma:study-book-dictionary:v1";
+
+export function readUserDictionary() {
+  try {
+    if (typeof window === "undefined" || !window.localStorage) return [];
+    const raw = window.localStorage.getItem(USER_DICT_KEY);
+    const parsed = raw ? JSON.parse(raw) : [];
+    return Array.isArray(parsed)
+      ? parsed.filter(
+          (entry) =>
+            entry &&
+            typeof entry.from === "string" &&
+            typeof entry.to === "string",
+        )
+      : [];
+  } catch {
+    return [];
+  }
+}
+
+export function addUserDictionaryEntry(from, to) {
+  const source = String(from ?? "").trim();
+  if (!source) return readUserDictionary();
+  const current = readUserDictionary();
+  const next = [
+    { from: source, to: String(to ?? "") },
+    ...current.filter((entry) => entry.from !== source),
+  ].slice(0, 100);
+  try {
+    if (typeof window !== "undefined" && window.localStorage) {
+      window.localStorage.setItem(USER_DICT_KEY, JSON.stringify(next));
+    }
+  } catch {
+    return current;
+  }
+  return next;
+}
+
+export function removeUserDictionaryEntry(from) {
+  const next = readUserDictionary().filter(
+    (entry) => entry.from !== from,
+  );
+  try {
+    if (typeof window !== "undefined" && window.localStorage) {
+      window.localStorage.setItem(USER_DICT_KEY, JSON.stringify(next));
+    }
+  } catch {
+    return readUserDictionary();
+  }
+  return next;
+}
+
+
 
 

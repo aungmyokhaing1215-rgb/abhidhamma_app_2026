@@ -8,16 +8,25 @@ import {
   getStudyBooks,
   searchStudyBook,
 } from "../lib/studyBookLoader";
+import { getChapterTranslation } from "../lib/studyBookTranslations";
+import StudyBookTranslationModal from "./StudyBookTranslationModal";
 import {
   addPageHighlight,
   addRecentSearch,
+  addUserDictionaryEntry,
   getLastReadingPosition,
+  importPageBookmarks,
+  importStudyNotes,
   readPageBookmarks,
+  readReadPages,
   readRecentSearches,
   readStudyNotes,
+  readUserDictionary,
   removePageHighlight,
+  removeUserDictionaryEntry,
   saveLastReadingPosition,
   savePageNote,
+  savePageTranslation,
   togglePageBookmark,
 } from "../lib/studyBookState";
 import { toMyanmarDigits } from "../lib/content";
@@ -37,6 +46,59 @@ function pageLabel(book, page) {
     toMyanmarDigits(page.number) +
     " / " +
     toMyanmarDigits(book.pageCount)
+  );
+}
+
+function sectionLabel(section) {
+  return section?.title || section?.titleMyanmar || section?.titlePali || "";
+}
+
+function normalizeCompare(value) {
+  return String(value ?? "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "");
+}
+
+function escapeRegExp(value) {
+  return String(value).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function applyUserDictionary(text, entries) {
+  let output = text;
+  for (const entry of entries ?? []) {
+    if (!entry.from) continue;
+    output = output.split(entry.from).join(entry.to);
+  }
+  return output;
+}
+
+function PageText({ text, highlights }) {
+  const items = (highlights ?? [])
+    .map((entry) => entry.text)
+    .filter((entry) => typeof entry === "string" && entry.trim())
+    .sort((a, b) => b.length - a.length);
+
+  if (!items.length) return text;
+
+  const pattern = new RegExp(
+    "(" + items.map(escapeRegExp).join("|") + ")",
+    "gi",
+  );
+  const itemSet = new Set(items.map((item) => item.toLowerCase()));
+
+  return text.split(pattern).map((part, index) =>
+    itemSet.has(part.toLowerCase()) ? (
+      <mark
+        key={"highlight-" + index}
+        className="rounded bg-gold-500/25 px-0.5 text-gold-200"
+      >
+        {part}
+      </mark>
+    ) : (
+      part
+    ),
   );
 }
 
@@ -67,6 +129,30 @@ function HighlightedText({ text, query }) {
 }
 
 function getInitialPosition(bookList) {
+  if (typeof window !== "undefined") {
+    const match = /^#books\/([^/]+)\/(\d+)\/(\d+)/.exec(
+      window.location.hash,
+    );
+    if (match) {
+      const targetBook = bookList.find((book) => book.id === match[1]);
+      const targetChapter = getStudyBookChapter(
+        match[1],
+        Number(match[2]),
+      );
+      const index =
+        targetChapter?.pages.findIndex(
+          (entry) => entry.number === Number(match[3]),
+        ) ?? -1;
+      if (targetBook && index >= 0) {
+        return {
+          bookId: targetBook.id,
+          chapterNumber: Number(match[2]),
+          pageIndex: index,
+        };
+      }
+    }
+  }
+
   const saved = getLastReadingPosition();
   if (saved) {
     const chapter = getStudyBookChapter(
@@ -108,9 +194,18 @@ export default function StudyBookView({
   const [readingFont, setReadingFont] = useState("sans");
   const [readingMode, setReadingMode] = useState("dark");
   const [compareMode, setCompareMode] = useState(false);
+  const [immersive, setImmersive] = useState(false);
+  const [linkCopied, setLinkCopied] = useState(false);
+  const [showTranslation, setShowTranslation] = useState(false);
   const touchStartX = useRef(null);
+  const fileInputRef = useRef(null);
   const [bookmarks, setBookmarks] = useState(() => readPageBookmarks());
   const [studyNotes, setStudyNotes] = useState(() => readStudyNotes());
+  const [userDictionary, setUserDictionary] = useState(() =>
+    readUserDictionary(),
+  );
+  const [dictFrom, setDictFrom] = useState("");
+  const [dictTo, setDictTo] = useState("");
   const { bookId, chapterNumber, pageIndex } = position;
 
   const book = books.find((entry) => entry.id === bookId) ?? books[0];
@@ -122,17 +217,30 @@ export default function StudyBookView({
   const pageKey = page ? bookId + ":" + page.number : "";
   const pageNotes = studyNotes[pageKey] ?? {
     note: "",
+    translation: "",
     highlights: [],
   };
+  const readPageCount = readReadPages().filter((key) =>
+    key.startsWith(bookId + ":"),
+  ).length;
   const chapterInfo = getParicchedaByNumber(chapterNumber);
-  const sections = chapterInfo?.sections ?? [];
+  const chapterTranslation = getChapterTranslation(chapterNumber);
+  const bookSections = chapter?.sections ?? [];
+  const fallbackSections = chapterInfo?.sections ?? [];
+  const sections = bookSections.length ? bookSections : fallbackSections;
   const currentSectionIndex =
-    pages.length && sections.length
-      ? Math.min(
-          sections.length - 1,
-          Math.floor((pageIndex / pages.length) * sections.length),
+    bookSections.length && page
+      ? bookSections.reduce(
+          (found, section, index) =>
+            section.startPage <= page.number ? index : found,
+          0,
         )
-      : 0;
+      : pages.length && sections.length
+        ? Math.min(
+            sections.length - 1,
+            Math.floor((pageIndex / pages.length) * sections.length),
+          )
+        : 0;
   const currentSection = sections[currentSectionIndex] ?? null;
   const pageBookmarked = page
     ? bookmarks.some(
@@ -177,8 +285,21 @@ export default function StudyBookView({
   }, [query]);
 
   const pageText = page?.text ?? "";
-  const glossaryMatches = pageText
-    ? findGlossaryMatches(pageText, 12)
+  const displayPageText = applyUserDictionary(
+    pageText,
+    userDictionary,
+  );
+  const glossaryMatches = displayPageText
+    ? findGlossaryMatches(displayPageText, 12)
+    : [];
+  const referenceLines = displayPageText
+    ? displayPageText
+        .split("\n")
+        .map((line) => line.trim())
+        .filter((line) =>
+          /^(TABLE|Notes?:|\*)/i.test(line),
+        )
+        .slice(0, 8)
     : [];
 
   useEffect(() => {
@@ -188,6 +309,18 @@ export default function StudyBookView({
       chapterNumber,
       pageNumber: page.number,
     });
+  }, [bookId, chapterNumber, page]);
+
+  useEffect(() => {
+    if (!page) return;
+    const hash =
+      "#books/" + bookId + "/" + chapterNumber + "/" + page.number;
+    if (
+      typeof window !== "undefined" &&
+      window.location.hash !== hash
+    ) {
+      window.history.replaceState(null, "", hash);
+    }
   }, [bookId, chapterNumber, page]);
 
   useEffect(() => {
@@ -275,6 +408,11 @@ export default function StudyBookView({
     setStudyNotes(savePageNote(pageKey, value));
   };
 
+  const changePageTranslation = (value) => {
+    if (!pageKey) return;
+    setStudyNotes(savePageTranslation(pageKey, value));
+  };
+
   const highlightSelection = () => {
     if (typeof window === "undefined" || !pageKey) return;
     const selected = window.getSelection()?.toString().trim();
@@ -290,13 +428,23 @@ export default function StudyBookView({
 
   const jumpToSection = (index) => {
     if (!pages.length || !sections.length) return;
-    const targetIndex = Math.min(
-      pages.length - 1,
-      Math.max(
-        0,
-        Math.floor((index / sections.length) * pages.length),
-      ),
-    );
+    const section = sections[index];
+    let targetIndex = -1;
+
+    if (bookSections.length && section?.startPage) {
+      targetIndex = pages.findIndex(
+        (entry) => entry.number === section.startPage,
+      );
+    }
+    if (targetIndex < 0) {
+      targetIndex = Math.min(
+        pages.length - 1,
+        Math.max(
+          0,
+          Math.floor((index / sections.length) * pages.length),
+        ),
+      );
+    }
     setPosition((current) => ({
       ...current,
       pageIndex: targetIndex,
@@ -323,6 +471,76 @@ export default function StudyBookView({
     if (Math.abs(delta) > 60) movePage(delta < 0 ? 1 : -1);
   };
 
+  const speakPage = () => {
+    if (
+      !page ||
+      typeof window === "undefined" ||
+      !window.speechSynthesis
+    ) {
+      return;
+    }
+    const utterance = new SpeechSynthesisUtterance(
+      displayPageText.replace(/\s+/g, " ").slice(0, 6000),
+    );
+    utterance.lang = "en-US";
+    utterance.rate = 0.95;
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(utterance);
+  };
+
+  const stopSpeech = () => {
+    if (typeof window !== "undefined" && window.speechSynthesis) {
+      window.speechSynthesis.cancel();
+    }
+  };
+
+  const sharePage = async () => {
+    if (typeof window === "undefined") return;
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      setLinkCopied(true);
+      window.setTimeout(() => setLinkCopied(false), 1800);
+    } catch {
+      setLinkCopied(false);
+    }
+  };
+
+  const exportStudyData = () => {
+    if (typeof window === "undefined") return;
+    const payload = {
+      exportedAt: new Date().toISOString(),
+      bookmarks,
+      notes: studyNotes,
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], {
+      type: "application/json",
+    });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "abhidhamma-study-data.json";
+    link.click();
+    URL.revokeObjectURL(url);
+  };
+
+  const importStudyData = async (event) => {
+    const file = event.target.files?.[0];
+    if (!file) return;
+    try {
+      const parsed = JSON.parse(await file.text());
+      if (parsed?.notes && typeof parsed.notes === "object") {
+        setStudyNotes(importStudyNotes(parsed.notes));
+      }
+      if (Array.isArray(parsed?.bookmarks)) {
+        setBookmarks(importPageBookmarks(parsed.bookmarks));
+      }
+    } catch {
+      // Ignore malformed import files.
+    } finally {
+      event.target.value = "";
+    }
+  };
+
   const movePage = (delta) => {
     if (!pages.length) return;
     setPosition((current) => ({
@@ -335,7 +553,13 @@ export default function StudyBookView({
   };
 
   return (
-    <div className="space-y-5">
+    <div
+      className={
+        immersive
+          ? "fixed inset-0 z-40 space-y-5 overflow-y-auto bg-midnight p-4 sm:p-6"
+          : "space-y-5"
+      }
+    >
       <section className="hero-surface relative overflow-hidden rounded-3xl border border-slate-700/60 px-5 py-6 shadow-[0_40px_120px_-60px_rgba(2,6,23,1)] sm:px-8 sm:py-7">
         <div
           aria-hidden="true"
@@ -436,6 +660,18 @@ export default function StudyBookView({
               }`}
             >
               နှိုင်းယှဉ်
+            </button>
+            <button
+              type="button"
+              onClick={() => setImmersive((value) => !value)}
+              aria-pressed={immersive}
+              className={`rounded-full border px-2.5 py-1 text-[10px] transition ${
+                immersive
+                  ? "border-gold-500/40 bg-gold-500/10 text-gold-300"
+                  : "border-slate-700/70 bg-slate-800/50 text-slate-400 hover:text-white"
+              }`}
+            >
+              {immersive ? "ပိတ်" : "Full"}
             </button>
             <span className="mr-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500">
               ဖောင့်အရွယ်
@@ -609,6 +845,36 @@ export default function StudyBookView({
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-1.5">
+              {chapterTranslation ? (
+                <button
+                  type="button"
+                  onClick={() => setShowTranslation(true)}
+                  className="rounded-full border border-cetasika/30 bg-cetasika/10 px-2.5 py-1.5 text-[10px] text-cetasika-soft transition hover:bg-cetasika/15"
+                >
+                  မြန်မာပြန်
+                </button>
+              ) : null}
+              <button
+                type="button"
+                onClick={sharePage}
+                className="rounded-full border border-slate-700/70 bg-slate-800/50 px-2.5 py-1.5 text-[10px] text-slate-300 transition hover:border-gold-500/40 hover:text-white"
+              >
+                {linkCopied ? "✓ Link" : "⇗ Share"}
+              </button>
+              <button
+                type="button"
+                onClick={speakPage}
+                className="rounded-full border border-slate-700/70 bg-slate-800/50 px-2.5 py-1.5 text-[10px] text-slate-300 transition hover:border-gold-500/40 hover:text-white"
+              >
+                ▶ ဖတ်ပြ
+              </button>
+              <button
+                type="button"
+                onClick={stopSpeech}
+                className="rounded-full border border-slate-700/70 bg-slate-800/50 px-2.5 py-1.5 text-[10px] text-slate-400 transition hover:text-white"
+              >
+                ■ ရပ်
+              </button>
               <button
                 type="button"
                 onClick={toggleBookmark}
@@ -683,7 +949,14 @@ export default function StudyBookView({
                       : undefined,
                 }}
               >
-                {page.text}
+                {page.text ? (
+                  <PageText
+                    text={displayPageText}
+                    highlights={pageNotes.highlights}
+                  />
+                ) : (
+                  page.text
+                )}
               </div>
             ) : (
               <p className="text-sm text-slate-500">
@@ -760,6 +1033,10 @@ export default function StudyBookView({
                 Bookmark {toMyanmarDigits(bookmarks.length)} · ဤအခန်း{" "}
                 {toMyanmarDigits(pageCount)} မျက်နှာ
               </p>
+              <p className="myanmar-text mt-1 text-[10px] text-slate-500">
+                ဖတ်ပြီး စာမျက်နှာ {toMyanmarDigits(readPageCount)} /{" "}
+                {toMyanmarDigits(book.pageCount)}
+              </p>
             </section>
           ) : null}
 
@@ -769,11 +1046,15 @@ export default function StudyBookView({
                 လက်ရှိ ဖတ်နေသော အပိုင်း
               </p>
               <h3 className="myanmar-text mt-1.5 text-sm font-semibold text-ink">
-                {currentSection.titleMyanmar || currentSection.titlePali}
+                {sectionLabel(currentSection)}
               </h3>
               {currentSection.titleMyanmar && currentSection.titlePali ? (
                 <p className="mt-0.5 text-[9px] uppercase tracking-[0.12em] text-slate-500">
                   {currentSection.titlePali}
+                </p>
+              ) : currentSection.startPage ? (
+                <p className="myanmar-text mt-0.5 text-[9px] text-slate-500">
+                  PDF စာမျက်နှာ {toMyanmarDigits(currentSection.startPage)}
                 </p>
               ) : null}
               {currentSection.summary ? (
@@ -784,6 +1065,24 @@ export default function StudyBookView({
               <p className="myanmar-text mt-2 text-[10px] leading-relaxed text-slate-500">
                 PDF စာမျက်နှာအချိုးအစားဖြင့် အပိုင်းကို ခန့်မှန်းချိတ်ဆက်ထားသည်။
               </p>
+            </section>
+          ) : null}
+
+          {referenceLines.length ? (
+            <section className="glass-card rounded-2xl p-4">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-slate-500">
+                ဇယား / မှတ်ချက် ခေါင်းစဉ်များ
+              </p>
+              <ul className="mt-2 space-y-1">
+                {referenceLines.map((line, index) => (
+                  <li
+                    key={"ref-" + index}
+                    className="rounded-md border border-slate-700/50 bg-slate-900/30 px-2 py-1 text-[10px] leading-relaxed text-slate-400"
+                  >
+                    {line}
+                  </li>
+                ))}
+              </ul>
             </section>
           ) : null}
 
@@ -824,9 +1123,34 @@ export default function StudyBookView({
           ) : null}
 
           <section className="glass-card rounded-2xl p-4">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300">
-              မှတ်စု နှင့် Highlight
-            </p>
+            <div className="flex items-center justify-between gap-2">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300">
+                မှတ်စု နှင့် Highlight
+              </p>
+              <div className="flex gap-1">
+                <button
+                  type="button"
+                  onClick={exportStudyData}
+                  className="rounded-full border border-slate-700/70 bg-slate-800/50 px-2 py-0.5 text-[9px] text-slate-400 transition hover:text-white"
+                >
+                  Export
+                </button>
+                <button
+                  type="button"
+                  onClick={() => fileInputRef.current?.click()}
+                  className="rounded-full border border-slate-700/70 bg-slate-800/50 px-2 py-0.5 text-[9px] text-slate-400 transition hover:text-white"
+                >
+                  Import
+                </button>
+                <input
+                  ref={fileInputRef}
+                  type="file"
+                  accept="application/json"
+                  onChange={importStudyData}
+                  className="hidden"
+                />
+              </div>
+            </div>
             <button
               type="button"
               onMouseDown={(event) => event.preventDefault()}
@@ -835,6 +1159,15 @@ export default function StudyBookView({
             >
               ရွေးထားသော စာသားကို Highlight သိမ်းရန်
             </button>
+            <textarea
+              value={pageNotes.translation ?? ""}
+              onChange={(event) =>
+                changePageTranslation(event.target.value)
+              }
+              rows={3}
+              placeholder="ဤစာမျက်နှာအတွက် မြန်မာပြန်…"
+              className="myanmar-text mt-2 w-full resize-y rounded-xl border border-slate-700/70 bg-slate-950/40 px-2.5 py-2 text-[11px] text-slate-200 placeholder:text-slate-600 focus:border-gold-500/50 focus:outline-none"
+            />
             <textarea
               value={pageNotes.note ?? ""}
               onChange={(event) => changePageNote(event.target.value)}
@@ -858,6 +1191,66 @@ export default function StudyBookView({
                       onClick={() => deleteHighlight(highlight.id)}
                       aria-label="Highlight ဖျက်ရန်"
                       className="shrink-0 text-slate-500 transition hover:text-rose-300"
+                    >
+                      ×
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </section>
+
+          <section className="glass-card rounded-2xl p-4">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300">
+              OCR ပြင်ဆင်ချက်
+            </p>
+            <div className="mt-2 flex gap-1.5">
+              <input
+                value={dictFrom}
+                onChange={(event) => setDictFrom(event.target.value)}
+                placeholder="မှား"
+                className="min-w-0 flex-1 rounded-lg border border-slate-700/70 bg-slate-950/40 px-2 py-1 text-[10px] text-slate-200 placeholder:text-slate-600 focus:border-gold-500/50 focus:outline-none"
+              />
+              <input
+                value={dictTo}
+                onChange={(event) => setDictTo(event.target.value)}
+                placeholder="မှန်"
+                className="min-w-0 flex-1 rounded-lg border border-slate-700/70 bg-slate-950/40 px-2 py-1 text-[10px] text-slate-200 placeholder:text-slate-600 focus:border-gold-500/50 focus:outline-none"
+              />
+              <button
+                type="button"
+                onClick={() => {
+                  if (!dictFrom.trim()) return;
+                  setUserDictionary(
+                    addUserDictionaryEntry(dictFrom, dictTo),
+                  );
+                  setDictFrom("");
+                  setDictTo("");
+                }}
+                className="rounded-lg border border-gold-500/30 bg-gold-500/10 px-2 py-1 text-[10px] text-gold-300"
+              >
+                +
+              </button>
+            </div>
+            {userDictionary.length ? (
+              <ul className="mt-2 max-h-32 space-y-1 overflow-y-auto">
+                {userDictionary.map((entry) => (
+                  <li
+                    key={entry.from}
+                    className="flex items-center justify-between gap-2 rounded-md border border-slate-700/50 bg-slate-900/30 px-2 py-1 text-[10px]"
+                  >
+                    <span className="truncate text-slate-400">
+                      {entry.from} → {entry.to || "∅"}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setUserDictionary(
+                          removeUserDictionaryEntry(entry.from),
+                        )
+                      }
+                      className="text-slate-500 hover:text-rose-300"
+                      aria-label="ပြင်ဆင်ချက် ဖျက်ရန်"
                     >
                       ×
                     </button>
@@ -908,14 +1301,14 @@ export default function StudyBookView({
             </section>
           ) : null}
 
-          {chapterInfo?.sections?.length ? (
+          {sections.length ? (
             <section className="glass-card rounded-2xl p-4">
               <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-slate-500">
-                ပါဠိအပိုင်းများ
+                စာအုပ်မာတိကာ / အပိုင်းများ
               </p>
               <ul className="mt-2 max-h-60 space-y-1.5 overflow-y-auto">
-                {chapterInfo.sections.slice(0, 20).map((section, index) => (
-                  <li key={section.id || section.titlePali}>
+                {sections.slice(0, 40).map((section, index) => (
+                  <li key={section.id || section.title || section.titlePali}>
                     <button
                       type="button"
                       onClick={() => jumpToSection(index)}
@@ -925,20 +1318,50 @@ export default function StudyBookView({
                           : "border-slate-700/50 bg-slate-900/30 hover:border-slate-500/60 hover:bg-slate-800/60"
                       }`}
                     >
-                      <span className="myanmar-text block text-[11px] text-slate-300">
-                        {section.titleMyanmar || section.titlePali}
+                      <span className="text-[11px] text-slate-300">
+                        {sectionLabel(section)}
                       </span>
-                      {section.titleMyanmar && section.titlePali ? (
-                        <span className="mt-0.5 block truncate text-[9px] text-slate-500">
-                          {section.titlePali}
+                      <span className="mt-0.5 flex items-center justify-between gap-2 text-[9px] text-slate-500">
+                        <span className="truncate">
+                          {section.titlePali &&
+                          section.titlePali !== sectionLabel(section)
+                            ? section.titlePali
+                            : ""}
                         </span>
-                      ) : null}
+                        {section.startPage ? (
+                          <span className="shrink-0">
+                            p. {toMyanmarDigits(section.startPage)}
+                          </span>
+                        ) : null}
+                      </span>
                     </button>
                   </li>
                 ))}
               </ul>
             </section>
           ) : null}
+
+          <details className="glass-card rounded-2xl p-4">
+            <summary className="cursor-pointer text-[10px] font-semibold uppercase tracking-[0.22em] text-slate-500">
+              စာမျက်နှာ မြေပုံ
+            </summary>
+            <div className="mt-2 grid max-h-48 grid-cols-6 gap-1 overflow-y-auto">
+              {pages.map((entry, index) => (
+                <button
+                  key={"thumb-" + entry.number}
+                  type="button"
+                  onClick={() => seekPage(index + 1)}
+                  className={`rounded-md border px-1 py-1 text-[9px] transition ${
+                    index === pageIndex
+                      ? "border-gold-500/40 bg-gold-500/10 text-gold-300"
+                      : "border-slate-700/50 bg-slate-900/30 text-slate-500 hover:text-white"
+                  }`}
+                >
+                  {toMyanmarDigits(entry.number)}
+                </button>
+              ))}
+            </div>
+          </details>
 
           <p className="text-[10px] leading-relaxed text-slate-500">
             မူရင်းစာအုပ်များသည် အင်္ဂလိပ်/ပါဠိဖြင့် ဖြစ်သည်။
@@ -968,13 +1391,32 @@ export default function StudyBookView({
               if (!targetChapter?.pages.length) return null;
               const ratio =
                 pageCount > 1 ? pageIndex / (pageCount - 1) : 0;
-              const targetIndex = Math.min(
-                targetChapter.pages.length - 1,
-                Math.max(
-                  0,
-                  Math.round(ratio * (targetChapter.pages.length - 1)),
-                ),
-              );
+              const currentLabel = sectionLabel(currentSection);
+              const matchedSection =
+                currentLabel && Array.isArray(targetChapter.sections)
+                  ? targetChapter.sections.find(
+                      (section) =>
+                        normalizeCompare(sectionLabel(section)) ===
+                        normalizeCompare(currentLabel),
+                    )
+                  : null;
+              let targetIndex = matchedSection
+                ? targetChapter.pages.findIndex(
+                    (entry) =>
+                      entry.number === matchedSection.startPage,
+                  )
+                : -1;
+              if (targetIndex < 0) {
+                targetIndex = Math.min(
+                  targetChapter.pages.length - 1,
+                  Math.max(
+                    0,
+                    Math.round(
+                      ratio * (targetChapter.pages.length - 1),
+                    ),
+                  ),
+                );
+              }
               const targetPage = targetChapter.pages[targetIndex];
               const isCurrent = entry.id === bookId;
               return (
@@ -1017,6 +1459,13 @@ export default function StudyBookView({
             })}
           </div>
         </section>
+      ) : null}
+
+      {showTranslation && chapterTranslation ? (
+        <StudyBookTranslationModal
+          translation={chapterTranslation}
+          onClose={() => setShowTranslation(false)}
+        />
       ) : null}
     </div>
   );

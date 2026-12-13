@@ -616,6 +616,7 @@ function buildCountQuestions() {
     const correct = formatNumber(value);
     return {
       id: "count-" + index,
+      chapterNumber: question.chapter,
       prompt: question.prompt,
       options: buildOptions(correct, nearestDistractors(value)),
       explanation:
@@ -663,6 +664,7 @@ function buildCetasikaSetQuestions() {
     const correct = member.myanmar;
     questions.push({
       id: "set-member-" + set.label,
+      chapterNumber: 2,
       prompt: set.label + " တွင် ပါဝင်သော စေတသိက်ကို ရွေးပါ။",
       options: buildOptions(correct, distractors),
       explanation:
@@ -692,6 +694,7 @@ function buildCetasikaGroupQuestions() {
 
     questions.push({
       id: "set-group-" + set.label,
+      chapterNumber: 2,
       prompt:
         "“" +
         member.myanmar +
@@ -713,6 +716,7 @@ function buildCategoryCollectionQuestions() {
   const questions = [];
 
   for (const { guide, id } of questionGuides) {
+    const chapterNumber = Number(guide.chapter?.number) || null;
     const categories = guide.categories.filter(
       (category) => category.items.length >= 2,
     );
@@ -743,6 +747,7 @@ function buildCategoryCollectionQuestions() {
 
       questions.push({
         id: "category-member-" + id + "-" + category.id,
+        chapterNumber,
         prompt:
           category.myanmar + " တွင် ပါဝင်သော တရားကို ရွေးပါ။",
         options: buildOptions(correct, distractors),
@@ -759,6 +764,7 @@ function buildCategoryCollectionQuestions() {
       if (groupDistractors.length === 3) {
         questions.push({
           id: "category-group-" + id + "-" + category.id,
+          chapterNumber,
           prompt:
             "“" + correct + "” သည် မည်သည့် အစုတွင် ပါဝင်သနည်း?",
           options: buildOptions(category.myanmar, groupDistractors),
@@ -791,6 +797,7 @@ function buildMeaningQuestions() {
 
     return {
       id: "meaning-" + index,
+      chapterNumber: entry.chapterNumber,
       prompt:
         "“" + entry.paliRoman + "” ၏ မြန်မာအဓိပ္ပာယ်ကို ရွေးပါ။",
       options: buildOptions(entry.myanmar, distractors),
@@ -824,6 +831,7 @@ function buildEnrichedDefinitionQuestions() {
 
     return {
       id: "enriched-definition-" + index,
+      chapterNumber: 1,
       prompt:
         "အောက်ပါ ဖွင့်ဆိုချက်နှင့် ကိုက်ညီသော စိတ်ကို ရွေးပါ —\n“" +
         definition +
@@ -850,6 +858,7 @@ function buildChapterQuestions() {
 
     return {
       id: "chapter-" + index,
+      chapterNumber: entry.chapterNumber,
       prompt:
         "“" + label + "” သည် မည်သည့် ပရိစ္ဆေဒတွင် ပါဝင်သနည်း?",
       options: buildOptions(chapterNames.get(entry.chapterNumber), distractors),
@@ -874,7 +883,7 @@ function topicForQuestion(question) {
   return "အခြား";
 }
 
-export function buildQuiz(count = 10) {
+export function buildQuiz(count = 10, chapterNumber = null) {
   if (!cachedQuiz) {
     cachedQuiz = shuffle(
       [
@@ -887,11 +896,24 @@ export function buildQuiz(count = 10) {
         ...buildChapterQuestions(),
       ].map((question) => ({
         ...question,
+        chapterNumber:
+          question.chapterNumber != null
+            ? Number(question.chapterNumber)
+            : null,
         topic: topicForQuestion(question),
       })),
     );
   }
-  return cachedQuiz.slice(0, count);
+
+  const filtered =
+    chapterNumber == null
+      ? cachedQuiz
+      : cachedQuiz.filter(
+          (question) =>
+            Number(question.chapterNumber) === Number(chapterNumber),
+        );
+
+  return (filtered.length ? filtered : cachedQuiz).slice(0, count);
 }
 
 export function readStudyScore() {

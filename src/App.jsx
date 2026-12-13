@@ -201,7 +201,9 @@ function parseAppHash(hash) {
   }
 
   if (raw === "guide") return { view: "cetasika-guide" };
-  if (raw === "books") return { view: "study-books" };
+  if (raw === "books" || raw.startsWith("books/")) {
+    return { view: "study-books" };
+  }
 
   if (raw.startsWith("paramattha/")) {
     const id = raw.split("/")[1];
@@ -226,6 +228,7 @@ export default function App() {
   const [activeAction, setActiveAction] = useState(null);
   const [analyzerCittaId, setAnalyzerCittaId] = useState(null);
   const [linkedCetasikaId, setLinkedCetasikaId] = useState(null);
+  const [quizChapter, setQuizChapter] = useState(null);
   const [progress, setProgress] = useState(() => getLearningProgress());
 
   useEffect(() => {
@@ -289,6 +292,14 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    if (
+      view === "study-books" &&
+      typeof window !== "undefined" &&
+      window.location.hash.startsWith("#books")
+    ) {
+      return;
+    }
+
     let hash = "#dashboard";
     if (view === "chapter" && selectedPariccheda) {
       hash = "#chapter/" + selectedPariccheda;
@@ -323,6 +334,7 @@ export default function App() {
       return;
     }
     setAnalyzerCittaId(null);
+    setQuizChapter(null);
     setActiveAction(id);
   };
 
@@ -339,6 +351,7 @@ export default function App() {
   const closeModal = () => {
     setActiveAction(null);
     setAnalyzerCittaId(null);
+    setQuizChapter(null);
   };
 
   const openChapterFromSearch = (number) => {
@@ -398,7 +411,10 @@ export default function App() {
             <StudyBookView
               onBack={openDashboard}
               onOpenChapter={openPariccheda}
-              onOpenQuiz={() => setActiveAction("quiz")}
+              onOpenQuiz={(chapter) => {
+                setQuizChapter(chapter);
+                setActiveAction("quiz");
+              }}
             />
           </Suspense>
         ) : null}
@@ -432,6 +448,7 @@ export default function App() {
       {activeAction === "search" || activeAction === "quiz" ? (
         <StudyToolsModal
           initialTab={activeAction === "quiz" ? "quiz" : "search"}
+          chapterNumber={quizChapter}
           onClose={closeModal}
           onOpenChapter={openChapterFromSearch}
         />

@@ -1,7 +1,7 @@
 const STATE_KEY = "abhidhamma:study-book-state:v1";
 
 function emptyState() {
-  return { last: null, bookmarks: [] };
+  return { last: null, bookmarks: [], readPages: [] };
 }
 
 function readState() {
@@ -26,6 +26,9 @@ function readState() {
               Number.isFinite(Number(entry.pageNumber)),
           )
         : [],
+      readPages: Array.isArray(parsed?.readPages)
+        ? parsed.readPages.filter((entry) => typeof entry === "string")
+        : [],
     };
   } catch {
     return emptyState();
@@ -49,6 +52,8 @@ export function getLastReadingPosition() {
 export function saveLastReadingPosition(position) {
   if (!position?.bookId || !position?.pageNumber) return false;
   const state = readState();
+  const pageKey =
+    position.bookId + ":" + Number(position.pageNumber);
   return writeState({
     ...state,
     last: {
@@ -56,8 +61,16 @@ export function saveLastReadingPosition(position) {
       chapterNumber: Number(position.chapterNumber) || 1,
       pageNumber: Number(position.pageNumber) || 1,
     },
+    readPages: state.readPages.includes(pageKey)
+      ? state.readPages
+      : [...state.readPages, pageKey].slice(-500),
   });
 }
+
+export function readReadPages() {
+  return readState().readPages;
+}
+
 
 export function readPageBookmarks() {
   return readState().bookmarks;
@@ -133,4 +146,86 @@ export function addRecentSearch(query) {
   }
   return next;
 }
+
+const NOTES_KEY = "abhidhamma:study-book-notes:v1";
+
+function readNotesState() {
+  try {
+    if (typeof window === "undefined" || !window.localStorage) return {};
+    const raw = window.localStorage.getItem(NOTES_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function writeNotesState(state) {
+  try {
+    if (typeof window === "undefined" || !window.localStorage) return false;
+    window.localStorage.setItem(NOTES_KEY, JSON.stringify(state));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function readStudyNotes() {
+  return readNotesState();
+}
+
+export function savePageNote(pageKey, note) {
+  const state = readNotesState();
+  const current = state[pageKey] ?? { note: "", highlights: [] };
+  const next = {
+    ...state,
+    [pageKey]: { ...current, note: String(note ?? "") },
+  };
+  writeNotesState(next);
+  return next;
+}
+
+export function addPageHighlight(pageKey, text) {
+  const value = String(text ?? "").trim();
+  if (!value) return readNotesState();
+  const state = readNotesState();
+  const current = state[pageKey] ?? { note: "", highlights: [] };
+  const next = {
+    ...state,
+    [pageKey]: {
+      ...current,
+      highlights: [
+        ...(Array.isArray(current.highlights)
+          ? current.highlights
+          : []),
+        {
+          id: Date.now() + "-" + Math.random().toString(36).slice(2, 7),
+          text: value,
+          createdAt: new Date().toISOString(),
+        },
+      ],
+    },
+  };
+  writeNotesState(next);
+  return next;
+}
+
+export function removePageHighlight(pageKey, id) {
+  const state = readNotesState();
+  const current = state[pageKey];
+  if (!current) return state;
+  const next = {
+    ...state,
+    [pageKey]: {
+      ...current,
+      highlights: (current.highlights ?? []).filter(
+        (entry) => entry.id !== id,
+      ),
+    },
+  };
+  writeNotesState(next);
+  return next;
+}
+
 

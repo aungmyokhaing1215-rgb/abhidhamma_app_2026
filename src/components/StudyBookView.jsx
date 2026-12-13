@@ -9,11 +9,15 @@ import {
   searchStudyBook,
 } from "../lib/studyBookLoader";
 import {
+  addPageHighlight,
   addRecentSearch,
   getLastReadingPosition,
   readPageBookmarks,
   readRecentSearches,
+  readStudyNotes,
+  removePageHighlight,
   saveLastReadingPosition,
+  savePageNote,
   togglePageBookmark,
 } from "../lib/studyBookState";
 import { toMyanmarDigits } from "../lib/content";
@@ -89,7 +93,11 @@ function getInitialPosition(bookList) {
   };
 }
 
-export default function StudyBookView({ onBack, onOpenChapter }) {
+export default function StudyBookView({
+  onBack,
+  onOpenChapter,
+  onOpenQuiz,
+}) {
   const [position, setPosition] = useState(() => getInitialPosition(books));
   const [query, setQuery] = useState("");
   const [searchScope, setSearchScope] = useState("book");
@@ -99,8 +107,10 @@ export default function StudyBookView({ onBack, onOpenChapter }) {
   const [fontSize, setFontSize] = useState(15);
   const [readingFont, setReadingFont] = useState("sans");
   const [readingMode, setReadingMode] = useState("dark");
+  const [compareMode, setCompareMode] = useState(false);
   const touchStartX = useRef(null);
   const [bookmarks, setBookmarks] = useState(() => readPageBookmarks());
+  const [studyNotes, setStudyNotes] = useState(() => readStudyNotes());
   const { bookId, chapterNumber, pageIndex } = position;
 
   const book = books.find((entry) => entry.id === bookId) ?? books[0];
@@ -109,6 +119,11 @@ export default function StudyBookView({ onBack, onOpenChapter }) {
   const pages = chapter?.pages ?? [];
   const pageCount = pages.length;
   const page = pages[pageIndex] ?? pages[0] ?? null;
+  const pageKey = page ? bookId + ":" + page.number : "";
+  const pageNotes = studyNotes[pageKey] ?? {
+    note: "",
+    highlights: [],
+  };
   const chapterInfo = getParicchedaByNumber(chapterNumber);
   const sections = chapterInfo?.sections ?? [];
   const currentSectionIndex =
@@ -132,7 +147,12 @@ export default function StudyBookView({ onBack, onOpenChapter }) {
     const scopedBooks =
       searchScope === "all" ? books : book ? [book] : [];
     let matches = scopedBooks.flatMap((entry) =>
-      searchStudyBook(entry.id, needle, 24).map((result) => ({
+      searchStudyBook(
+        entry.id,
+        needle,
+        24,
+        searchScope === "chapter" ? chapterNumber : null,
+      ).map((result) => ({
         ...result,
         bookId: entry.id,
         bookTitle: entry.title,
@@ -157,10 +177,9 @@ export default function StudyBookView({ onBack, onOpenChapter }) {
   }, [query]);
 
   const pageText = page?.text ?? "";
-  const glossaryMatches = useMemo(
-    () => (pageText ? findGlossaryMatches(pageText, 12) : []),
-    [pageText],
-  );
+  const glossaryMatches = pageText
+    ? findGlossaryMatches(pageText, 12)
+    : [];
 
   useEffect(() => {
     if (!page) return;
@@ -249,6 +268,24 @@ export default function StudyBookView({ onBack, onOpenChapter }) {
         pageNumber: page.number,
       }),
     );
+  };
+
+  const changePageNote = (value) => {
+    if (!pageKey) return;
+    setStudyNotes(savePageNote(pageKey, value));
+  };
+
+  const highlightSelection = () => {
+    if (typeof window === "undefined" || !pageKey) return;
+    const selected = window.getSelection()?.toString().trim();
+    if (!selected) return;
+    setStudyNotes(addPageHighlight(pageKey, selected));
+    window.getSelection()?.removeAllRanges();
+  };
+
+  const deleteHighlight = (id) => {
+    if (!pageKey) return;
+    setStudyNotes(removePageHighlight(pageKey, id));
   };
 
   const jumpToSection = (index) => {
@@ -355,7 +392,51 @@ export default function StudyBookView({ onBack, onOpenChapter }) {
               </button>
             ))}
           </div>
-          <div className="flex items-center gap-1.5">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() =>
+                setReadingFont((value) =>
+                  value === "sans" ? "serif" : "sans",
+                )
+              }
+              aria-pressed={readingFont === "serif"}
+              className={`rounded-full border px-2.5 py-1 text-[10px] transition ${
+                readingFont === "serif"
+                  ? "border-gold-500/40 bg-gold-500/10 text-gold-300"
+                  : "border-slate-700/70 bg-slate-800/50 text-slate-400 hover:text-white"
+              }`}
+            >
+              {readingFont === "serif" ? "Serif" : "Sans"}
+            </button>
+            <button
+              type="button"
+              onClick={() =>
+                setReadingMode((value) =>
+                  value === "dark" ? "sepia" : "dark",
+                )
+              }
+              aria-pressed={readingMode === "sepia"}
+              className={`rounded-full border px-2.5 py-1 text-[10px] transition ${
+                readingMode === "sepia"
+                  ? "border-gold-500/40 bg-gold-500/10 text-gold-300"
+                  : "border-slate-700/70 bg-slate-800/50 text-slate-400 hover:text-white"
+              }`}
+            >
+              {readingMode === "sepia" ? "Sepia" : "Dark"}
+            </button>
+            <button
+              type="button"
+              onClick={() => setCompareMode((value) => !value)}
+              aria-pressed={compareMode}
+              className={`rounded-full border px-2.5 py-1 text-[10px] transition ${
+                compareMode
+                  ? "border-gold-500/40 bg-gold-500/10 text-gold-300"
+                  : "border-slate-700/70 bg-slate-800/50 text-slate-400 hover:text-white"
+              }`}
+            >
+              နှိုင်းယှဉ်
+            </button>
             <span className="mr-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500">
               ဖောင့်အရွယ်
             </span>
@@ -586,8 +667,21 @@ export default function StudyBookView({ onBack, onOpenChapter }) {
           <div className="max-h-[70vh] overflow-y-auto px-4 py-5 sm:px-5">
             {page?.text ? (
               <div
-                className="whitespace-pre-line leading-[1.8] text-slate-300"
-                style={{ fontSize }}
+                onTouchStart={handleTouchStart}
+                onTouchEnd={handleTouchEnd}
+                className={`whitespace-pre-line rounded-xl transition-colors ${
+                  readingMode === "sepia"
+                    ? "bg-[#f5ecd7] p-4 text-[#3b2f1e]"
+                    : "text-slate-300"
+                }`}
+                style={{
+                  fontSize,
+                  lineHeight: 1.8,
+                  fontFamily:
+                    readingFont === "serif"
+                      ? "Georgia, 'Times New Roman', serif"
+                      : undefined,
+                }}
               >
                 {page.text}
               </div>
@@ -626,7 +720,48 @@ export default function StudyBookView({ onBack, onOpenChapter }) {
                 Chapter Explorer ဖွင့်ရန် →
               </button>
             ) : null}
+            {onOpenQuiz ? (
+              <button
+                type="button"
+                onClick={() => onOpenQuiz(chapterNumber)}
+                className="mt-2 w-full rounded-full border border-slate-700/70 bg-slate-800/50 px-3 py-2 text-xs font-medium text-slate-300 transition hover:border-gold-500/40 hover:text-white"
+              >
+                Quiz ဖြေဆိုရန်
+              </button>
+            ) : null}
           </section>
+
+          {page ? (
+            <section className="glass-card rounded-2xl p-4">
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300">
+                  ဖတ်ရှုမှု တိုးတက်မှု
+                </p>
+                <span className="text-[10px] text-slate-500">
+                  {Math.round((page.number / book.pageCount) * 100)}%
+                </span>
+              </div>
+              <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-slate-800">
+                <div
+                  className="h-full rounded-full bg-gradient-to-r from-gold-500 to-cetasika"
+                  style={{
+                    width:
+                      Math.round((page.number / book.pageCount) * 100) +
+                      "%",
+                  }}
+                />
+              </div>
+              <p className="myanmar-text mt-1.5 text-[10px] text-slate-500">
+                စာမျက်နှာ {toMyanmarDigits(page.number)} /{" "}
+                {toMyanmarDigits(book.pageCount)} · အခန်းအတွင်း{" "}
+                {Math.round(((pageIndex + 1) / pageCount) * 100)}%
+              </p>
+              <p className="myanmar-text mt-1 text-[10px] text-slate-500">
+                Bookmark {toMyanmarDigits(bookmarks.length)} · ဤအခန်း{" "}
+                {toMyanmarDigits(pageCount)} မျက်နှာ
+              </p>
+            </section>
+          ) : null}
 
           {currentSection ? (
             <section className="glass-card rounded-2xl border border-gold-500/20 p-4">
@@ -687,6 +822,50 @@ export default function StudyBookView({ onBack, onOpenChapter }) {
               </ul>
             </section>
           ) : null}
+
+          <section className="glass-card rounded-2xl p-4">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300">
+              မှတ်စု နှင့် Highlight
+            </p>
+            <button
+              type="button"
+              onMouseDown={(event) => event.preventDefault()}
+              onClick={highlightSelection}
+              className="mt-2 w-full rounded-full border border-slate-700/70 bg-slate-800/50 px-2.5 py-1.5 text-[10px] text-slate-300 transition hover:border-gold-500/40 hover:text-white"
+            >
+              ရွေးထားသော စာသားကို Highlight သိမ်းရန်
+            </button>
+            <textarea
+              value={pageNotes.note ?? ""}
+              onChange={(event) => changePageNote(event.target.value)}
+              rows={4}
+              placeholder="ဤစာမျက်နှာအတွက် မှတ်စု…"
+              className="myanmar-text mt-2 w-full resize-y rounded-xl border border-slate-700/70 bg-slate-950/40 px-2.5 py-2 text-[11px] text-slate-200 placeholder:text-slate-600 focus:border-gold-500/50 focus:outline-none"
+            />
+            {Array.isArray(pageNotes.highlights) &&
+            pageNotes.highlights.length ? (
+              <ul className="mt-2 space-y-1.5">
+                {pageNotes.highlights.map((highlight) => (
+                  <li
+                    key={highlight.id}
+                    className="flex items-start justify-between gap-2 rounded-lg border border-gold-500/20 bg-gold-500/5 px-2.5 py-1.5"
+                  >
+                    <span className="myanmar-text line-clamp-3 text-[10px] leading-relaxed text-slate-300">
+                      {highlight.text}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => deleteHighlight(highlight.id)}
+                      aria-label="Highlight ဖျက်ရန်"
+                      className="shrink-0 text-slate-500 transition hover:text-rose-300"
+                    >
+                      ×
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </section>
 
           {bookmarks.length ? (
             <section className="glass-card rounded-2xl p-4">
@@ -769,6 +948,76 @@ export default function StudyBookView({ onBack, onOpenChapter }) {
           </p>
         </aside>
       </div>
+
+      {compareMode ? (
+        <section className="glass-card rounded-2xl p-4 sm:p-5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <p className="myanmar-text text-sm font-semibold text-ink">
+              နှစ်အုပ် နှိုင်းယှဉ်ဖတ်ရှုခြင်း
+            </p>
+            <span className="text-[10px] text-slate-500">
+              တူညီအခန်း · ခန့်မှန်းစာမျက်နှာ
+            </span>
+          </div>
+          <div className="mt-3 grid gap-3 lg:grid-cols-2">
+            {books.map((entry) => {
+              const targetChapter = getStudyBookChapter(
+                entry.id,
+                chapterNumber,
+              );
+              if (!targetChapter?.pages.length) return null;
+              const ratio =
+                pageCount > 1 ? pageIndex / (pageCount - 1) : 0;
+              const targetIndex = Math.min(
+                targetChapter.pages.length - 1,
+                Math.max(
+                  0,
+                  Math.round(ratio * (targetChapter.pages.length - 1)),
+                ),
+              );
+              const targetPage = targetChapter.pages[targetIndex];
+              const isCurrent = entry.id === bookId;
+              return (
+                <article
+                  key={"compare-" + entry.id}
+                  className={`rounded-xl border p-3 ${
+                    isCurrent
+                      ? "border-gold-500/30 bg-gold-500/5"
+                      : "border-slate-700/60 bg-slate-900/30"
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <div>
+                      <h3 className="text-xs font-semibold text-ink">
+                        {entry.title}
+                      </h3>
+                      <p className="mt-0.5 text-[9px] text-slate-500">
+                        စာမျက်နှာ {toMyanmarDigits(targetPage.number)}
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setPosition({
+                          bookId: entry.id,
+                          chapterNumber,
+                          pageIndex: targetIndex,
+                        })
+                      }
+                      className="rounded-full border border-slate-700/70 bg-slate-800/50 px-2.5 py-1 text-[10px] text-slate-300 transition hover:border-gold-500/40 hover:text-white"
+                    >
+                      ဤစာအုပ်ဖြင့် ဖတ်ရန်
+                    </button>
+                  </div>
+                  <p className="myanmar-text mt-2 line-clamp-6 whitespace-pre-line text-[11px] leading-relaxed text-slate-400">
+                    {targetPage.text || "စာသားမရှိပါ။"}
+                  </p>
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      ) : null}
     </div>
   );
 }

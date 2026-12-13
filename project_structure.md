@@ -93,6 +93,8 @@ src/
    ├─ cittaAnalyzer.js
    ├─ studyData.js
    ├─ studyBookLoader.js
+   ├─ studyBookState.js
+   ├─ studyBookGlossary.js
    ├─ progress.js
    └─ data/
       ├─ matika.json
@@ -210,7 +212,7 @@ Navigation helpers:
 |---|---|
 | `ConceptMapModal.jsx` | Interactive SVG connecting Paramattha 4 → Pariccheda 9 → 3 phases; clicking nodes navigates to topics/chapters. |
 | `StudyToolsModal.jsx` | Global search, flashcards, and quiz tabs. Search supports Myanmar/Roman fuzzy matching; quiz score persists locally. |
-| `StudyBookView.jsx` | Lazy-loaded bilingual study reader for the Narada and Bodhi books: book/chapter tabs, page paging, in-book search, font sizing, and a Myanmar chapter-summary sidebar. |
+| `StudyBookView.jsx` | Lazy-loaded study reader for the Narada and Bodhi books: resume last page, page bookmarks, chapter/section navigation, page slider, in-book search (chapter/book/both), keyword highlighting, glossary cross-links, notes/highlights, sepia/serif reading modes, keyboard/swipe paging, reading progress, quiz launch, and two-book comparison. |
 | `UtilityModals.jsx` | Daily Dhamma seed, meditation timer (Web Audio chime + history), References, and About/usage guide. |
 | `ModalShell.jsx` | Shared modal frame: backdrop, focusable close button, Escape handling, scrollable body, responsive max width. |
 
@@ -287,7 +289,24 @@ Parses the two Markdown book exports (`?raw`) into page and chapter records:
 - `getStudyBooks()` / `getStudyBook(id)` — metadata, pages, and 9 chapter ranges.
 - `getStudyBookChapter(id, chapterNumber)` — chapter pages.
 - `getStudyBookPage(id, pageNumber)` — single page.
-- `searchStudyBook(id, query, limit)` — in-book page search with snippets.
+- `searchStudyBook(id, query, limit, chapterNumber)` — in-book/chapter search with snippets.
+- Page text is passed through an OCR/Pali cleanup dictionary for common `±`, `µ`, `º`, `½`, and mojibake sequences.
+
+### `studyBookState.js`
+
+Persists reader preferences and study state:
+
+- Last reading position (`bookId`, chapter, page) and visited-page keys.
+- Page bookmarks.
+- Recent in-book searches.
+- Per-page notes and saved text highlights.
+
+### `studyBookGlossary.js`
+
+Builds a lightweight glossary index from enriched cittas and cetasikas:
+
+- `findGlossaryMatches(pageText, limit)` — page-ordered term matches.
+- Results open `CittaAnalyzerModal` or `CetasikaDetailModal` through `uiEvents`.
 
 ### `studyData.js`
 
@@ -402,6 +421,9 @@ App Header actions
 | `abhidhamma:bookmarked-sections:v1` | Array of `chapterNumber:sectionId` strings | `ChapterExplorer`, `progress.js` |
 | `abhidhamma:study-score:v1` | `{ attempted, correct, topics: { [topic]: { attempted, correct } } }` | `studyData.js`, `progress.js` |
 | `abhidhamma:meditation-sessions:v1` | Array of `{ id, minutes, completedAt }` | `UtilityModals` timer |
+| `abhidhamma:study-book-state:v1` | `{ last, bookmarks, readPages }` | Study book reader |
+| `abhidhamma:study-book-searches:v1` | Recent search strings | Study book reader |
+| `abhidhamma:study-book-notes:v1` | Per-page `{ note, highlights[] }` map | Study book reader |
 
 Progress updates are broadcast through `window` event `abhidhamma:progress-changed` plus the browser `storage` event, keeping the dashboard progress bar in sync.
 

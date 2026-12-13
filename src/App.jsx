@@ -398,6 +398,7 @@ export default function App() {
             <StudyBookView
               onBack={openDashboard}
               onOpenChapter={openPariccheda}
+              onOpenQuiz={() => setActiveAction("quiz")}
             />
           </Suspense>
         ) : null}
@@ -428,9 +429,9 @@ export default function App() {
         />
       ) : null}
 
-      {activeAction === "search" ? (
+      {activeAction === "search" || activeAction === "quiz" ? (
         <StudyToolsModal
-          initialTab="search"
+          initialTab={activeAction === "quiz" ? "quiz" : "search"}
           onClose={closeModal}
           onOpenChapter={openChapterFromSearch}
         />

@@ -24,6 +24,33 @@ const BOOK_DEFINITIONS = [
   },
 ];
 
+function cleanBookText(text) {
+  let output = text.replace(/\r/g, "");
+
+  const replacements = [
+    [/â€“/g, "–"],
+    [/â€”/g, "—"],
+    [/â€˜/g, "‘"],
+    [/â€™/g, "’"],
+    [/â€œ/g, "“"],
+    [/â€/g, "”"],
+    [/Ã¯/g, "ṅ"],
+    [/ï/g, "ṅ"],
+    [/Ã/g, "ā"],
+    [/±/g, "ā"],
+    [/µ/g, "ṭ"],
+    [/º/g, "ṇ"],
+    [/½/g, "ṃ"],
+    [/Â/g, ""],
+  ];
+
+  for (const [pattern, replacement] of replacements) {
+    output = output.replace(pattern, replacement);
+  }
+
+  return output;
+}
+
 function parsePages(raw) {
   const pages = [];
   const marker = /^## Page (\d+)\s*$/gm;
@@ -35,7 +62,7 @@ function parsePages(raw) {
     const end = next ? next.index : raw.length;
     pages.push({
       number: pageNumber,
-      text: raw.slice(start, end).trim(),
+      text: cleanBookText(raw.slice(start, end).trim()),
     });
     match = next;
   }
@@ -138,13 +165,18 @@ export function getStudyBookPage(id, pageNumber) {
   );
 }
 
-export function searchStudyBook(id, query, limit = 20) {
+export function searchStudyBook(id, query, limit = 20, chapterNumber = null) {
   const book = getStudyBook(id);
   const needle = String(query ?? "").trim().toLowerCase();
   if (!book || !needle) return [];
 
+  const chapterFilter =
+    chapterNumber == null ? null : Number(chapterNumber);
   const results = [];
   for (const page of book.pages) {
+    if (chapterFilter != null && page.chapterNumber !== chapterFilter) {
+      continue;
+    }
     const text = page.text.toLowerCase();
     const index = text.indexOf(needle);
     if (index === -1) continue;

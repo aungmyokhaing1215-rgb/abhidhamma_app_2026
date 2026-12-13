@@ -1,0 +1,75 @@
+{
+  "chapterNumber": 5,
+  "titleEn": "Compendium of the Process-Freed",
+  "titlePali": "Vīthimuttasaṅgahavibhāgo",
+  "titleMm": "ဝီထိမုတ်သင်္ဂဟဝိဘာဂ — ဝီထိမုတ်ပိုင်း",
+  "status": "draft",
+  "note": "Chapter 5 ၏ မြန်မာ လေ့လာရေး အနှစ်ချုပ် ဘာသာပြန် (Draft) ဖြစ်သည်။",
+  "source": "A Manual of Abhidhamma / A Comprehensive Manual of Abhidhamma — Chapter V",
+  "sections": [
+    {
+      "id": "planes",
+      "titleEn": "The Thirty-One Planes",
+      "titleMm": "ဘုံ ၃၁",
+      "summaryMm": "သတ္တဝါဖြစ်ပေါ်ရာ ဘုံ ၃၁ မျိုးကို အပါယ် ၄၊ ကာမသုဂတိ ၇၊ ရူပဗြဟ္မာ ၁၆၊ အရူပဗြဟ္မာ ၄ ဟူ၍ ခွဲသည်။ ဘုံအလိုက် စိတ်၊ ကံ၊ ပဋိသန္ဓေ ကွဲပြားသည်။",
+      "terms": [
+        { "pali": "Bhūmi", "mm": "ဘုံ" },
+        { "pali": "Apāya", "mm": "အပါယ်" },
+        { "pali": "Rūpabhūmi", "mm": "ရူပဘုံ" },
+        { "pali": "Arūpabhūmi", "mm": "အရူပဘုံ" }
+      ]
+    },
+    {
+      "id": "rebirth",
+      "titleEn": "Fourfold Rebirth",
+      "titleMm": "ပဋိသန္ဓေ ၄ မျိုး",
+      "summaryMm": "ပဋိသန္ဓေ ၄ မျိုးမှာ အပါယပဋိသန္ဓေ၊ ကာမသုဂတိပဋိသန္ဓေ၊ ရူပပဋိသန္ဓေ၊ အရူပပဋိသန္ဓေ ဖြစ်သည်။ ပဋိသန္ဓေစိတ်သည် သတ္တဝါ၏ ဘုံနှင့် ဘဝကို အဆုံးအဖြတ်ပေးသည်။",
+      "terms": [
+        { "pali": "Paṭisandhi", "mm": "ပဋိသန္ဓေ" },
+        { "pali": "Gati", "mm": "ဂတိ" }
+      ]
+    },
+    {
+      "id": "kamma",
+      "titleEn": "Fourfold Kamma",
+      "titleMm": "ကံ ၄ မျိုး",
+      "summaryMm": "ကံကို ကိစ္စအားဖြင့် ဇနကကံ၊ ဥပတ္ထမ္ဘကကံ၊ ဥပပီဠကကံ၊ ဥပဃာတကကံ ဟူ၍ ခွဲသည်။ အခြားနည်းဖြင့် ဂရုကကံ၊ အာသန္နကံ၊ အာစိဏ္ဏကံ၊ ကဋတ္တာကံ စသည်ဖြင့်လည်း ခွဲသည်။",
+      "terms": [
+        { "pali": "Janaka kamma", "mm": "ဇနကကံ" },
+        { "pali": "Upapīḷaka kamma", "mm": "ဥပပီဠကကံ" },
+        { "pali": "Upaghātaka kamma", "mm": "ဥပဃာတကကံ" }
+      ]
+    },
+    {
+      "id": "death",
+      "titleEn": "Death and Rebirth-Linking",
+      "titleMm": "မရဏနှင့် ပဋိသန္ဓေ",
+      "summaryMm": "သေခါနီးတွင် ကံ၊ ကမ္မနိမိတ်၊ ဂတိနိမိတ် အာရုံတစ်ခု ထင်လာပြီး စုတိစိတ်ဖြစ်ကာ ပဋိသန္ဓေစိတ်ဖြင့် ဘဝသစ်ကို စတင်သည်။ ကံအလိုက် ပဋိသန္ဓေဘုံနှင့် စိတ်အမျိုးအစား ကွဲပြားသည်။",
+      "terms": [
+        { "pali": "Kamma nimitta", "mm": "ကမ္မနိမိတ်" },
+        { "pali": "Gati nimitta", "mm": "ဂတိနိမိတ်" },
+        { "pali": "Cuti", "mm": "စုတိ" }
+      ]
+    },
+    {
+      "id": "patisandhi-cittas",
+      "titleEn": "Rebirth-Linking Cittas (19)",
+      "titleMm": "ပဋိသန္ဓေစိတ် ၁၉",
+      "summaryMm": "ပဋိသန္ဓေစိတ် ၁၉ မျိုးတွင် အဟိတ်ဝိပါက် ၁၀၊ ကာမသောဘဏဝိပါက် ၈ နှင့် ရူပါဝစရ/အရူပါဝစရဝိပါက် ၁ ဖြစ်သည်။ အရူပဘုံတွင် အရူပဝိပါက်စိတ်ဖြင့် ပဋိသန္ဓေကို ဆက်ခံသည်။",
+      "terms": [
+        { "pali": "Vipāka", "mm": "ဝိပါက်" },
+        { "pali": "Paṭisandhi citta", "mm": "ပဋိသန္ဓေစိတ်" }
+      ]
+    },
+    {
+      "id": "continuity",
+      "titleEn": "Continuity of Life",
+      "titleMm": "ဘဝစဉ် ဆက်လက်မှု",
+      "summaryMm": "ပဋိသန္ဓေပြီးနောက် ဘဝင်စိတ်ဖြင့် ဘဝကို ဆက်လက်ထိန်းသိမ်းသည်။ အာရုံတစ်ခု ထင်လာလျှင် ဝီထိဖြစ်စဉ် ဖြစ်ပေါ်ပြီး ဘဝင်ပြတ်ကာ စိတ်အဆင့်ဆင့် ဖြစ်ပေါ်သည်။ ဘဝင်နှင့် ဝီထိဖြစ်စဉ်တို့သည် ဘဝတစ်ခုလုံးကို ဖွဲ့စည်းသည်။",
+      "terms": [
+        { "pali": "Bhavaṅga", "mm": "ဘဝင်" },
+        { "pali": "Vīthi", "mm": "ဝီထိ" }
+      ]
+    }
+  ]
+}

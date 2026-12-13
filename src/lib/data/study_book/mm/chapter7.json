@@ -1,0 +1,84 @@
+{
+  "chapterNumber": 7,
+  "titleEn": "Compendium of Categories",
+  "titlePali": "Samuccayasaṅgahavibhāgo",
+  "titleMm": "သမုစ္စည်းသင်္ဂဟဝိဘာဂ — သမုစ္စည်းပိုင်း",
+  "status": "draft",
+  "note": "Chapter 7 ၏ မြန်မာ လေ့လာရေး အနှစ်ချုပ် ဘာသာပြန် (Draft) ဖြစ်သည်။",
+  "source": "A Manual of Abhidhamma / A Comprehensive Manual of Abhidhamma — Chapter VII",
+  "sections": [
+    {
+      "id": "akusala",
+      "titleEn": "Compendium of the Unwholesome",
+      "titleMm": "အကုသိုလ်အစုများ",
+      "summaryMm": "အကုသိုလ်တရားများကို အာသဝ ၄၊ ဩဃ ၄၊ ယောဂ ၄၊ ဂန္ထ ၄၊ ဥပါဒါန ၄၊ နီဝရဏ ၆ စသည်ဖြင့် အစုအလိုက် ခွဲခြားသည်။ ဤအစုများသည် ကိလေသာများကို နည်းလမ်းအမျိုးမျိုးဖြင့် ဖော်ပြသည်။",
+      "terms": [
+        { "pali": "Āsava", "mm": "အာသဝ" },
+        { "pali": "Ogha", "mm": "ဩဃ" },
+        { "pali": "Yoga", "mm": "ယောဂ" },
+        { "pali": "Gantha", "mm": "ဂန္ထ" },
+        { "pali": "Upādāna", "mm": "ဥပါဒါန" },
+        { "pali": "Nīvaraṇa", "mm": "နီဝရဏ" }
+      ]
+    },
+    {
+      "id": "missaka",
+      "titleEn": "Compendium of Mixed Categories",
+      "titleMm": "မိသ္သကအစုများ",
+      "summaryMm": "မိသ္သကအစုတွင် ဟိတ် ၆၊ ဈာနင် ၇၊ မဂ္ဂင် ၁၂၊ ဣန္ဒြေ ၂၂၊ ဗလ ၉၊ အဓိပတိ ၄ စသည့် တရားအစုများ ပါဝင်သည်။ ကုသိုလ်၊ အကုသိုလ်၊ အဗျာကတ နှစ်ဖက်စလုံးတွင် ယှဉ်နိုင်သော တရားများ ဖြစ်သည်။",
+      "terms": [
+        { "pali": "Hetu", "mm": "ဟိတ်" },
+        { "pali": "Jhāna", "mm": "ဈာန်" },
+        { "pali": "Magga", "mm": "မဂ်" },
+        { "pali": "Indriya", "mm": "ဣန္ဒြေ" },
+        { "pali": "Bala", "mm": "ဗလ" },
+        { "pali": "Adhipati", "mm": "အဓိပတိ" }
+      ]
+    },
+    {
+      "id": "bodhipakkhiya",
+      "titleEn": "Requisites of Enlightenment (37)",
+      "titleMm": "ဗောဓိပက္ခိယ ၃၇",
+      "summaryMm": "ဗောဓိပက္ခိယတရား ၃၇ မျိုးမှာ သတိပဋ္ဌာန ၄၊ သမ္မပ္ပဓာန ၄၊ ဣဒ္ဓိပါဒ ၄၊ ဣန္ဒြေ ၅၊ ဗလ ၅၊ ဗောဇ္ဈင်္ဂ ၇၊ မဂ္ဂင် ၈ ဖြစ်သည်။ ဤတရားများသည် မဂ်ဖိုလ်ရရန် အထောက်အကူဖြစ်သည်။",
+      "terms": [
+        { "pali": "Satipaṭṭhāna", "mm": "သတိပဋ္ဌာန" },
+        { "pali": "Sammappadhāna", "mm": "သမ္မပ္ပဓာန" },
+        { "pali": "Iddhipāda", "mm": "ဣဒ္ဓိပါဒ" },
+        { "pali": "Bojjhaṅga", "mm": "ဗောဇ္ဈင်္ဂ" },
+        { "pali": "Maggaṅga", "mm": "မဂ္ဂင်" }
+      ]
+    },
+    {
+      "id": "khandha",
+      "titleEn": "Aggregates, Bases and Elements",
+      "titleMm": "ခန္ဓာ၊ အာယတန၊ ဓာတု",
+      "summaryMm": "တရားအားလုံးကို ခန္ဓာ ၅၊ အာယတန ၁၂၊ ဓာတု ၁၈ ဟူ၍ အုပ်စုဖွဲ့သည်။ ဤအစုများသည် ပရမတ္ထတရားများကို နည်းလမ်းအမျိုးမျိုးဖြင့် ခွဲခြမ်းပြသည်။",
+      "terms": [
+        { "pali": "Khandha", "mm": "ခန္ဓာ" },
+        { "pali": "Āyatana", "mm": "အာယတန" },
+        { "pali": "Dhātu", "mm": "ဓာတု" }
+      ]
+    },
+    {
+      "id": "sacca",
+      "titleEn": "The Four Noble Truths",
+      "titleMm": "သစ္စာ ၄ ပါး",
+      "summaryMm": "ဒုက္ခသစ္စာ၊ သမုဒယသစ္စာ၊ နိရောဓသစ္စာ၊ မဂ္ဂသစ္စာ ဟူသော သစ္စာ ၄ ပါးဖြင့် သင်္ခတနှင့် အသင်္ခတတရားများကို သိမြင်နိုင်သည်။",
+      "terms": [
+        { "pali": "Dukkha sacca", "mm": "ဒုက္ခသစ္စာ" },
+        { "pali": "Samudaya sacca", "mm": "သမုဒယသစ္စာ" },
+        { "pali": "Nirodha sacca", "mm": "နိရောဓသစ္စာ" },
+        { "pali": "Magga sacca", "mm": "မဂ္ဂသစ္စာ" }
+      ]
+    },
+    {
+      "id": "summary",
+      "titleEn": "Synthesis of the Whole",
+      "titleMm": "အလုံးစုံအကျဉ်းချုပ်",
+      "summaryMm": "သမုစ္စည်းအခန်းသည် ပရမတ္ထတရားများကို အစုအလိုက် စနစ်တကျ ပြန်လည်စုစည်းပေးသည်။ အကုသိုလ်၊ မိသ္သက၊ ဗောဓိပက္ခိယ၊ ခန္ဓာ/အာယတန/ဓာတု၊ သစ္စာတို့ကို တစ်နေရာတည်းတွင် နှိုင်းယှဉ်လေ့လာနိုင်သည်။",
+      "terms": [
+        { "pali": "Samuccaya", "mm": "သမုစ္စည်း" }
+      ]
+    }
+  ]
+}

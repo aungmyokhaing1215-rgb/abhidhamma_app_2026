@@ -1,0 +1,80 @@
+{
+  "chapterNumber": 9,
+  "titleEn": "Compendium of Meditation Subjects",
+  "titlePali": "Kammaṭṭhānasaṅgahavibhāgo",
+  "titleMm": "ကမ္မဋ္ဌာန်းသင်္ဂဟဝိဘာဂ — ကမ္မဋ္ဌာန်းပိုင်း",
+  "status": "draft",
+  "note": "Chapter 9 ၏ မြန်မာ လေ့လာရေး အနှစ်ချုပ် ဘာသာပြန် (Draft) ဖြစ်သည်။",
+  "source": "A Manual of Abhidhamma / A Comprehensive Manual of Abhidhamma — Chapter IX",
+  "sections": [
+    {
+      "id": "samatha",
+      "titleEn": "The Forty Meditation Subjects",
+      "titleMm": "သမထကမ္မဋ္ဌာန်း ၄၀",
+      "summaryMm": "သမထကမ္မဋ္ဌာန်း ၄၀ မျိုးတွင် ကသိုဏ်း ၁၀၊ အသုဘ ၁၀၊ အနုဿတိ ၁၀၊ ဗြဟ္မဝိဟာရ ၄၊ အရူပဈာန် ၄၊ အာဟာရပဋိကူလ ၁ နှင့် စတုဓာတုဝဝတ္ထာန် ၁ ပါဝင်သည်။ စရိုက်နှင့် သင့်လျော်သော ကမ္မဋ္ဌာန်းကို ရွေးချယ်ရသည်။",
+      "terms": [
+        { "pali": "Kasiṇa", "mm": "ကသိုဏ်း" },
+        { "pali": "Asubha", "mm": "အသုဘ" },
+        { "pali": "Anussati", "mm": "အနုဿတိ" },
+        { "pali": "Brahmavihāra", "mm": "ဗြဟ္မဝိဟာရ" }
+      ]
+    },
+    {
+      "id": "temperament",
+      "titleEn": "Six Temperaments",
+      "titleMm": "စရိုက် ၆ မျိုး",
+      "summaryMm": "စရိုက် ၆ မျိုးမှာ ရာဂစရိုက်၊ ဒေါသစရိုက်၊ မောဟစရိုက်၊ သဒ္ဓါစရိုက်၊ ဗုဒ္ဓိစရိုက်၊ ဝိတက္ကစရိုက် ဖြစ်သည်။ စရိုက်အလိုက် ကမ္မဋ္ဌာန်းကို သင့်လျော်စွာ ရွေးချယ်ရသည်။",
+      "terms": [
+        { "pali": "Rāga carita", "mm": "ရာဂစရိုက်" },
+        { "pali": "Dosa carita", "mm": "ဒေါသစရိုက်" },
+        { "pali": "Moha carita", "mm": "မောဟစရိုက်" }
+      ]
+    },
+    {
+      "id": "signs",
+      "titleEn": "Meditation Signs",
+      "titleMm": "နိမိတ် ၃ မျိုး",
+      "summaryMm": "ဥဂ္ဂဟနိမိတ်၊ ပဋိဘာဂနိမိတ်၊ ဥပစာရနိမိတ် စသည့် နိမိတ်များသည် သမထဘာဝနာ တိုးတက်မှုကို ပြသည်။ ပဋိဘာဂနိမိတ်ရရှိလျှင် ဥပစာရသမာဓိနှင့် အပ္ပနာသမာဓိ ဖြစ်နိုင်သည်။",
+      "terms": [
+        { "pali": "Uggaha nimitta", "mm": "ဥဂ္ဂဟနိမိတ်" },
+        { "pali": "Paṭibhāga nimitta", "mm": "ပဋိဘာဂနိမိတ်" },
+        { "pali": "Upacāra samādhi", "mm": "ဥပစာရသမာဓိ" },
+        { "pali": "Appanā samādhi", "mm": "အပ္ပနာသမာဓိ" }
+      ]
+    },
+    {
+      "id": "jhana",
+      "titleEn": "Jhāna and Supernormal Knowledge",
+      "titleMm": "ဈာန်နှင့် အဘိညာဉ်",
+      "summaryMm": "သမထဘာဝနာဖြင့် ရူပဈာန် ၄ နှင့် အရူပဈာန် ၄ ကို ရနိုင်သည်။ ဈာန်ကို အခြေခံပြီး အဘိညာဉ် ၅ မျိုး ဖြစ်ပေါ်နိုင်သည်။",
+      "terms": [
+        { "pali": "Rūpajhāna", "mm": "ရူပဈာန်" },
+        { "pali": "Arūpajhāna", "mm": "အရူပဈာန်" },
+        { "pali": "Abhiññā", "mm": "အဘိညာဉ်" }
+      ]
+    },
+    {
+      "id": "vipassana",
+      "titleEn": "Insight and Purification",
+      "titleMm": "ဝိပဿနာနှင့် ဝိသုဒ္ဓိ",
+      "summaryMm": "ဝိပဿနာတွင် သတိပဋ္ဌာန် ၄ ကို အခြေခံပြီး အနိစ္စ၊ ဒုက္ခ၊ အနတ္တကို ရှုသည်။ ဝိသုဒ္ဓိ ၇ ဆင့်ဖြင့် ဉာဏ် ၁၆ ဆင့် တိုးတက်ကာ မဂ်ဖိုလ်သို့ ရောက်နိုင်သည်။",
+      "terms": [
+        { "pali": "Vipassanā", "mm": "ဝိပဿနာ" },
+        { "pali": "Visuddhi", "mm": "ဝိသုဒ္ဓိ" },
+        { "pali": "Ñāṇa", "mm": "ဉာဏ်" }
+      ]
+    },
+    {
+      "id": "individuals",
+      "titleEn": "Noble Individuals",
+      "titleMm": "အရိယာပုဂ္ဂိုလ် ၈",
+      "summaryMm": "သောတာပန်၊ သကဒါဂါမ်၊ အနာဂါမ်၊ အရဟတ္တ ဟူသော မဂ္ဂဋ္ဌာန်နှင့် ဖလဋ္ဌာန် ပုဂ္ဂိုလ် ၈ မျိုးကို အရိယာပုဂ္ဂိုလ်ဟု ခေါ်သည်။ ဤပုဂ္ဂိုလ်များသည် မဂ်ဖိုလ်ဖြင့် ကိလေသာများကို ပယ်ခဲ့ပြီးဖြစ်သည်။",
+      "terms": [
+        { "pali": "Sotāpanna", "mm": "သောတာပန်" },
+        { "pali": "Sakadāgāmī", "mm": "သကဒါဂါမ်" },
+        { "pali": "Anāgāmī", "mm": "အနာဂါမ်" },
+        { "pali": "Arahant", "mm": "အရဟန္တ" }
+      ]
+    }
+  ]
+}

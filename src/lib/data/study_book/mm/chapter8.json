@@ -1,0 +1,78 @@
+{
+  "chapterNumber": 8,
+  "titleEn": "Compendium of Conditionality",
+  "titlePali": "Paccayasaṅgahavibhāgo",
+  "titleMm": "ပစ္စည်းသင်္ဂဟဝိဘာဂ — ပစ္စည်းပိုင်း",
+  "status": "draft",
+  "note": "Chapter 8 ၏ မြန်မာ လေ့လာရေး အနှစ်ချုပ် ဘာသာပြန် (Draft) ဖြစ်သည်။",
+  "source": "A Manual of Abhidhamma / A Comprehensive Manual of Abhidhamma — Chapter VIII",
+  "sections": [
+    {
+      "id": "paticcasamuppada",
+      "titleEn": "Dependent Arising (12)",
+      "titleMm": "ပဋိစ္စသမုပ္ပါဒ် ၁၂",
+      "summaryMm": "အဝိဇ္ဇာ၊ သင်္ခါရ၊ ဝိညာဏ်၊ နာမရူပ၊ သဠာယတန၊ ဖဿ၊ ဝေဒနာ၊ တဏှာ၊ ဥပါဒါန၊ ဘဝ၊ ဇာတိ၊ ဇရာမရဏ ဟူသော အင်္ဂါ ၁၂ ပါးဖြင့် သံသရာဖြစ်စဉ်ကို ဖော်ပြသည်။ အင်္ဂါတစ်ခုချင်း အကြောင်းအကျိုး ဆက်စပ်နေသည်။",
+      "terms": [
+        { "pali": "Avijjā", "mm": "အဝိဇ္ဇာ" },
+        { "pali": "Saṅkhāra", "mm": "သင်္ခါရ" },
+        { "pali": "Viññāṇa", "mm": "ဝိညာဏ်" },
+        { "pali": "Taṇhā", "mm": "တဏှာ" },
+        { "pali": "Upādāna", "mm": "ဥပါဒါန" }
+      ]
+    },
+    {
+      "id": "rounds",
+      "titleEn": "The Three Rounds",
+      "titleMm": "ဝဋ္ဋ ၃ ပါး",
+      "summaryMm": "ကိလေသဝဋ္ဋ၊ ကမ္မဝဋ္ဋ၊ ဝိပါကဝဋ္ဋ ဟူသော ဝဋ္ဋ ၃ ပါးဖြင့် ပဋိစ္စသမုပ္ပါဒ်ကို အကျဉ်းချုပ်နိုင်သည်။ ကိလေသာက ကံကို ဖြစ်စေ၊ ကံက ဝိပါက်ကို ဖြစ်စေ၊ ဝိပါက်က ကိလေသာကို ပြန်ဖြစ်စေသည်။",
+      "terms": [
+        { "pali": "Kilesa vaṭṭa", "mm": "ကိလေသဝဋ္ဋ" },
+        { "pali": "Kamma vaṭṭa", "mm": "ကမ္မဝဋ္ဋ" },
+        { "pali": "Vipāka vaṭṭa", "mm": "ဝိပါကဝဋ္ဋ" }
+      ]
+    },
+    {
+      "id": "twenty-four",
+      "titleEn": "The Twenty-Four Conditions",
+      "titleMm": "ပစ္စည်း ၂၄ ပါး",
+      "summaryMm": "ပဋ္ဌာန်းပစ္စည်း ၂၄ ပါးတွင် ဟိတ်၊ အာရုံ၊ အဓိပတိ၊ အနန္တရ၊ သမနန္တရ၊ သဟဇာတ၊ အညမည၊ နိဿယ၊ ဥပနိဿယ စသည်တို့ ပါဝင်သည်။ ဤပစ္စည်းများသည် သင်္ခတတရားများ၏ ဆက်စပ်ဖြစ်ပေါ်မှုကို ဖော်ပြသည်။",
+      "terms": [
+        { "pali": "Hetu paccaya", "mm": "ဟိတ်ပစ္စည်း" },
+        { "pali": "Ārammaṇa paccaya", "mm": "အာရုံပစ္စည်း" },
+        { "pali": "Sahajāta paccaya", "mm": "သဟဇာတပစ္စည်း" },
+        { "pali": "Upanissaya paccaya", "mm": "ဥပနိဿယပစ္စည်း" }
+      ]
+    },
+    {
+      "id": "methods",
+      "titleEn": "Methods of Conditionality",
+      "titleMm": "ပစ္စည်းနည်းများ",
+      "summaryMm": "ပဋ္ဌာန်းကို အတ္ထိပစ္စယော၊ နတ္ထိပစ္စယော စသည့် နည်းအမျိုးမျိုးဖြင့် ရှုသည်။ ပစ္စည်းနှင့် ပစ္စယုပ္ပန္နတရားများကို ခွဲခြားပြီး ဆက်စပ်မှုကို နက်နဲစွာ နားလည်နိုင်သည်။",
+      "terms": [
+        { "pali": "Paccaya", "mm": "ပစ္စည်း" },
+        { "pali": "Paccayuppanna", "mm": "ပစ္စယုပ္ပန္န" }
+      ]
+    },
+    {
+      "id": "concepts",
+      "titleEn": "Concepts (Paññatti)",
+      "titleMm": "ပညတ်",
+      "summaryMm": "ပညတ်သည် ပရမတ္ထတရားမဟုတ်သော သဘောတရားဖြစ်သည်။ အတ္ထပညတ်၊ နာမပညတ်၊ သမုစ္စေဒပညတ် စသည်ဖြင့် ခွဲသည်။ ပရမတ္ထနှင့် ပညတ်ကို မခွဲခြားနိုင်လျှင် အနတ္တသဘော မထင်ရှားနိုင်ပါ။",
+      "terms": [
+        { "pali": "Paññatti", "mm": "ပညတ်" },
+        { "pali": "Attha paññatti", "mm": "အတ္ထပညတ်" },
+        { "pali": "Nāma paññatti", "mm": "နာမပညတ်" }
+      ]
+    },
+    {
+      "id": "summary",
+      "titleEn": "Conditionality Summary",
+      "titleMm": "ပစ္စည်း အကျဉ်းချုပ်",
+      "summaryMm": "ပဋိစ္စသမုပ္ပါဒ်နှင့် ပဋ္ဌာန်းပစ္စည်းများသည် တစ်ခုနှင့်တစ်ခု ဆက်စပ်နေသည်။ ပဋိစ္စသမုပ္ပါဒ်က ဖြစ်စဉ်ကို ပြပြီး ပဋ္ဌာန်းက ဆက်စပ်မှုပုံစံကို အသေးစိတ် ဖော်ပြသည်။",
+      "terms": [
+        { "pali": "Paṭiccasamuppāda", "mm": "ပဋိစ္စသမုပ္ပါဒ်" },
+        { "pali": "Paṭṭhāna", "mm": "ပဋ္ဌာန်း" }
+      ]
+    }
+  ]
+}

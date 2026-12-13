@@ -1,0 +1,75 @@
+{
+  "chapterNumber": 4,
+  "titleEn": "Compendium of the Cognitive Process",
+  "titlePali": "Vīthisaṅgahavibhāgo",
+  "titleMm": "ဝီထိသင်္ဂဟဝိဘာဂ — ဝီထိပိုင်း",
+  "status": "draft",
+  "note": "Chapter 4 ၏ မြန်မာ လေ့လာရေး အနှစ်ချုပ် ဘာသာပြန် (Draft) ဖြစ်သည်။",
+  "source": "A Manual of Abhidhamma / A Comprehensive Manual of Abhidhamma — Chapter IV",
+  "sections": [
+    {
+      "id": "six-sixes",
+      "titleEn": "The Six Sixes",
+      "titleMm": "ဆခြောက်တရား",
+      "summaryMm": "ဝီထိဖြစ်စဉ်ကို နားလည်ရန် ဒွါရ ၆၊ အာရုံ ၆၊ ဝိညာဏ် ၆၊ ဖဿ ၆၊ ဝေဒနာ ၆၊ ဆန္ဒ ၆ ဟူသော ဆခြောက်တရားဖြင့် ခွဲခြမ်းလေ့လာသည်။",
+      "terms": [
+        { "pali": "Cha chakkāni", "mm": "ဆခြောက်တရား" }
+      ]
+    },
+    {
+      "id": "pancadvara",
+      "titleEn": "Five-Door Cognitive Process",
+      "titleMm": "ပဉ္စဒွါရဝီထိ",
+      "summaryMm": "ပဉ္စဒွါရဝီထိတွင် အတီတဘဝင်၊ ဘဝင်္ဂစလန၊ ဘဝင်္ဂုပစ္ဆေဒ၊ ပဉ္စဒွါရာဝဇ္ဇန၊ ပဉ္စဝိညာဏ၊ သမ္ပဋိစ္ဆန၊ သန္တီရဏ၊ ဝုဋ္ဌော၊ ဇော ၇ ကြိမ်၊ တဒါရုံ ၂ ကြိမ် စသည့် အဆင့်များ ဖြစ်ပေါ်သည်။ အာရုံပြင်းထန်မှုအလိုက် အဆင့်အချို့ မဖြစ်နိုင်ပါ။",
+      "terms": [
+        { "pali": "Atītabhavaṅga", "mm": "အတီတဘဝင်" },
+        { "pali": "Pañcadvārāvajjana", "mm": "ပဉ္စဒွါရာဝဇ္ဇန" },
+        { "pali": "Sampaṭicchana", "mm": "သမ္ပဋိစ္ဆန" },
+        { "pali": "Santīraṇa", "mm": "သန္တီရဏ" },
+        { "pali": "Tadārammaṇa", "mm": "တဒါရုံ" }
+      ]
+    },
+    {
+      "id": "manodvara",
+      "titleEn": "Mind-Door Cognitive Process",
+      "titleMm": "မနောဒွါရဝီထိ",
+      "summaryMm": "မနောဒွါရဝီထိတွင် မနောဒွါရာဝဇ္ဇန၊ ဇော ၇ ကြိမ်၊ တဒါရုံ ၂ ကြိမ် စသည့် အဆင့်များ ဖြစ်ပေါ်သည်။ ပဉ္စဒွါရဝီထိထက် အာရုံကို ရှင်းလင်းစွာ သိပြီး ဇောစိတ်များ ပိုမိုထင်ရှားသည်။",
+      "terms": [
+        { "pali": "Manodvārāvajjana", "mm": "မနောဒွါရာဝဇ္ဇန" },
+        { "pali": "Javana", "mm": "ဇော" }
+      ]
+    },
+    {
+      "id": "javana",
+      "titleEn": "Javana and Registration",
+      "titleMm": "ဇောနှင့် တဒါရုံ",
+      "summaryMm": "ဇောအဆင့်တွင် ကုသိုလ်/အကုသိုလ်/ကိရိယာစိတ်များ ဖြစ်ပေါ်ပြီး ကံကို ထူထောင်သည်။ တဒါရုံအဆင့်တွင် အာရုံကို ဆက်လက်ခံစားသည်။ အာရုံအားနည်းလျှင် တဒါရုံ မဖြစ်နိုင်ပါ။",
+      "terms": [
+        { "pali": "Javana", "mm": "ဇော" },
+        { "pali": "Kamma", "mm": "ကံ" },
+        { "pali": "Tadārammaṇa", "mm": "တဒါရုံ" }
+      ]
+    },
+    {
+      "id": "individuals",
+      "titleEn": "Process by Individuals and Planes",
+      "titleMm": "ပုဂ္ဂိုလ်နှင့် ဘုံအလိုက်",
+      "summaryMm": "ပုဂ္ဂိုလ်အမျိုးအစားနှင့် ဘုံအလိုက် ဖြစ်ပေါ်နိုင်သော ဝီထိများ ကွဲပြားသည်။ အချို့ဘုံများတွင် ပဉ္စဝိညာဏ်မဖြစ်နိုင်၊ အချို့ပုဂ္ဂိုလ်များတွင် ဇောစိတ်အမျိုးအစား ကန့်သတ်ချက်ရှိသည်။",
+      "terms": [
+        { "pali": "Bhūmi", "mm": "ဘုံ" },
+        { "pali": "Puggala", "mm": "ပုဂ္ဂိုလ်" }
+      ]
+    },
+    {
+      "id": "process-freed",
+      "titleEn": "Relation to the Process-Freed",
+      "titleMm": "ဝီထိမုတ်နှင့် ဆက်စပ်မှု",
+      "summaryMm": "ဝီထိဖြစ်စဉ်တွင် မပါဝင်သော ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိစိတ်များကို ဝီထိမုတ်ဟု ခေါ်သည်။ ဤအခန်းနှင့် နောက်အခန်း (Chapter V) သည် အတူတကွ လေ့လာရန် ဖြစ်သည်။",
+      "terms": [
+        { "pali": "Vīthimutta", "mm": "ဝီထိမုတ်" },
+        { "pali": "Paṭisandhi", "mm": "ပဋိသန္ဓေ" },
+        { "pali": "Cuti", "mm": "စုတိ" }
+      ]
+    }
+  ]
+}

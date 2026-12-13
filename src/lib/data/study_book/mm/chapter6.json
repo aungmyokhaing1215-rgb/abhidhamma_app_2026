@@ -1,0 +1,80 @@
+{
+  "chapterNumber": 6,
+  "titleEn": "Compendium of Matter",
+  "titlePali": "Rūpasaṅgahavibhāgo",
+  "titleMm": "ရူပသင်္ဂဟဝိဘာဂ — ရုပ်ပိုင်း",
+  "status": "draft",
+  "note": "Chapter 6 ၏ မြန်မာ လေ့လာရေး အနှစ်ချုပ် ဘာသာပြန် (Draft) ဖြစ်သည်။",
+  "source": "A Manual of Abhidhamma / A Comprehensive Manual of Abhidhamma — Chapter VI",
+  "sections": [
+    {
+      "id": "twenty-eight",
+      "titleEn": "The Twenty-Eight Material Phenomena",
+      "titleMm": "ရုပ် ၂၈ ပါး",
+      "summaryMm": "ရုပ် ၂၈ ပါးကို မဟာဘုတ် ၄ နှင့် ဥပါဒါရုပ် ၂၄ ဟူ၍ ခွဲသည်။ မဟာဘုတ်များမှာ ပထဝီ၊ အာပေါ၊ တေဇော၊ ဝါယော ဖြစ်ပြီး ကျန်ရုပ်များသည် ယင်းတို့ကို မှီတည်သည်။",
+      "terms": [
+        { "pali": "Mahābhūta", "mm": "မဟာဘုတ်" },
+        { "pali": "Upādāya rūpa", "mm": "ဥပါဒါရုပ်" },
+        { "pali": "Pathavī", "mm": "ပထဝီ" },
+        { "pali": "Āpo", "mm": "အာပေါ" },
+        { "pali": "Tejo", "mm": "တေဇော" },
+        { "pali": "Vāyo", "mm": "ဝါယော" }
+      ]
+    },
+    {
+      "id": "pasada",
+      "titleEn": "Sensitive Materiality",
+      "titleMm": "ပသာဒရုပ်",
+      "summaryMm": "ပသာဒရုပ် ၅ ပါးမှာ စက္ခုပသာဒ၊ သောတပသာဒ၊ ဃာနပသာဒ၊ ဇိဝှါပသာဒ၊ ကာယပသာဒ ဖြစ်သည်။ ဤရုပ်များသည် ပဉ္စဝိညာဏ်စိတ်များ ဖြစ်ပေါ်ရန် အခြေခံဖြစ်သည်။",
+      "terms": [
+        { "pali": "Pasāda rūpa", "mm": "ပသာဒရုပ်" },
+        { "pali": "Cakkhu pasāda", "mm": "စက္ခုပသာဒ" }
+      ]
+    },
+    {
+      "id": "kalapa",
+      "titleEn": "Material Groups (21)",
+      "titleMm": "ရုပ်ကလာပ် ၂၁",
+      "summaryMm": "ရုပ်ကလာပ် ၂၁ မျိုးသည် ရုပ်တရားများ ပေါင်းစပ်ဖြစ်ပေါ်သော အုပ်စုများဖြစ်သည်။ ၎င်းတို့ကို ကံ၊ စိတ်၊ ဥတု၊ အာဟာရ ဟူသော အကြောင်းတရားလေးပါးအလိုက် ဖြစ်ပေါ်သည်။",
+      "terms": [
+        { "pali": "Rūpakalāpa", "mm": "ရုပ်ကလာပ်" },
+        { "pali": "Kammaja", "mm": "ကမ္မဇ" },
+        { "pali": "Cittaja", "mm": "စိတ္တဇ" },
+        { "pali": "Utuja", "mm": "ဥတုဇ" },
+        { "pali": "Āhāraja", "mm": "အာဟာရဇ" }
+      ]
+    },
+    {
+      "id": "origination",
+      "titleEn": "Origination of Matter",
+      "titleMm": "ရုပ်၏ ဖြစ်ကြောင်း",
+      "summaryMm": "ရုပ်တရားများသည် ကံ၊ စိတ်၊ ဥတု၊ အာဟာရ ဟူသော အကြောင်းလေးပါးကြောင့် ဖြစ်ပေါ်သည်။ ဘုံအလိုက် ဖြစ်ပေါ်နိုင်သော ရုပ်ကလာပ်များ ကွဲပြားသည်။",
+      "terms": [
+        { "pali": "Kamma", "mm": "ကံ" },
+        { "pali": "Citta", "mm": "စိတ်" },
+        { "pali": "Utu", "mm": "ဥတု" },
+        { "pali": "Āhāra", "mm": "အာဟာရ" }
+      ]
+    },
+    {
+      "id": "nippanna",
+      "titleEn": "Nippanna and Anippanna",
+      "titleMm": "နိပ္ပရုပ်နှင့် အနိပ္ပရုပ်",
+      "summaryMm": "နိပ္ပရုပ်သည် ဖြစ်ပေါ်မှုတွင် တိုက်ရိုက်ပါဝင်သော ရုပ်ဖြစ်ပြီး အနိပ္ပရုပ်သည် ယင်းရုပ်များ၏ ဂုဏ်လက္ခဏာများဖြစ်သည်။ ဥပမာ ပထဝီဓာတ်သည် နိပ္ပရုပ်၊ ယင်းဓာတ်၏ ခိုင်မာမှုဂုဏ်သည် အနိပ္ပရုပ်ဖြစ်သည်။",
+      "terms": [
+        { "pali": "Nippanna rūpa", "mm": "နိပ္ပရုပ်" },
+        { "pali": "Anippanna rūpa", "mm": "အနိပ္ပရုပ်" }
+      ]
+    },
+    {
+      "id": "nibbana",
+      "titleEn": "Nibbāna",
+      "titleMm": "နိဗ္ဗာန်",
+      "summaryMm": "နိဗ္ဗာန်သည် ရုပ်တရားမဟုတ်သော်လည်း ဤအခန်းတွင် ပရမတ္ထတရားတစ်ခုအဖြစ် ဖော်ပြသည်။ သင်္ခတတရားများ၏ ချုပ်ငြိမ်းရာ အသင်္ခတဓာတ်ဖြစ်ပြီး ဒုက္ခ၏ အဆုံးသတ်ဖြစ်သည်။",
+      "terms": [
+        { "pali": "Nibbāna", "mm": "နိဗ္ဗာန်" },
+        { "pali": "Asaṅkhata", "mm": "အသင်္ခတ" }
+      ]
+    }
+  ]
+}

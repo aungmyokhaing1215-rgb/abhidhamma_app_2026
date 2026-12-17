@@ -7,7 +7,6 @@ import chapter6 from "./data/study_book/mm/chapter6.json";
 import chapter7 from "./data/study_book/mm/chapter7.json";
 import chapter8 from "./data/study_book/mm/chapter8.json";
 import chapter9 from "./data/study_book/mm/chapter9.json";
-import bodhiChapter1Pages from "./data/study_book/mm/full/chapter1-bodhi-pages23-32.json";
 
 const translations = new Map([
   [1, chapter1],
@@ -41,7 +40,14 @@ function indexPageTranslations(batch) {
   }
 }
 
-indexPageTranslations(bodhiChapter1Pages);
+const fullPageModules = import.meta.glob(
+  "./data/study_book/mm/full/*.json",
+  { eager: true, import: "default" },
+);
+
+for (const batch of Object.values(fullPageModules)) {
+  indexPageTranslations(batch);
+}
 
 export function getChapterTranslation(chapterNumber) {
   return translations.get(Number(chapterNumber)) ?? null;

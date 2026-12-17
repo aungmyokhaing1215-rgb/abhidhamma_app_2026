@@ -9,7 +9,12 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "node --test tests",
-    "validate:data": "node scripts/validate-data.mjs"
+    "validate:data": "node scripts/validate-data.mjs",
+    "translation:glossary": "node scripts/build-translation-glossary.mjs",
+    "translation:run": "node scripts/translate-study-book.mjs",
+    "translation:qa": "node scripts/qa-translations.mjs",
+    "translation:import": "node scripts/import-qwen-translations.mjs",
+    "split:books": "node scripts/split-study-books.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",

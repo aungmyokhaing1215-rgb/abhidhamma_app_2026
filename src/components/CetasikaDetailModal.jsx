@@ -1,5 +1,12 @@
 import ModalShell from "./ModalShell";
 import { toMyanmarDigits } from "../lib/content";
+import { useCrossRef } from "../lib/crossRefContext";
+import {
+  getCittasForCetasika,
+  getRupasForCetasika,
+  getVithiStagesForCetasika,
+  getVithimuttaForCetasika,
+} from "../lib/crossRefs";
 
 const FOUR_FOLD_LABELS = [
   { key: "lakkhana", mm: "လက္ခဏာ", en: "Lakkhaṇa" },
@@ -21,6 +28,7 @@ function FieldRow({ label, children }) {
 }
 
 export default function CetasikaDetailModal({ cetasika, onClose }) {
+  const crossRef = useCrossRef();
   if (!cetasika) return null;
 
   const title = cetasika.paliMyanmar
@@ -33,6 +41,10 @@ export default function CetasikaDetailModal({ cetasika, onClose }) {
   const exampleMm = cetasika.everydayExample?.mm ?? "";
   const exampleEn = cetasika.everydayExample?.en ?? "";
   const associated = cetasika.associatedCittas ?? null;
+  const relatedCittas = getCittasForCetasika(cetasika.id);
+  const relatedStages = getVithiStagesForCetasika(cetasika.id);
+  const relatedRupas = getRupasForCetasika(cetasika.id);
+  const relatedVithimutta = getVithimuttaForCetasika(cetasika.id);
 
   return (
     <ModalShell
@@ -194,6 +206,120 @@ export default function CetasikaDetailModal({ cetasika, onClose }) {
                 {associated.summary.en}
               </p>
             ) : null}
+            {relatedCittas.length ? (
+              <div className="mt-3 border-t border-slate-700/60 pt-3">
+                <p className="myanmar-text text-[10px] text-slate-500">
+                  စိတ်တစ်ပါးကို နှိပ်ပြီး Citta Analyzer တွင် တိုက်ရိုက်ကြည့်ရှုနိုင်သည်။
+                </p>
+                <div className="mt-2 grid max-h-60 grid-cols-1 gap-1.5 overflow-y-auto pr-1 sm:grid-cols-2">
+                  {relatedCittas.map((citta) => (
+                    <button
+                      key={citta.id89}
+                      type="button"
+                      onClick={() => crossRef.openCitta(citta.id89)}
+                      className="group flex items-center justify-between gap-2 rounded-lg border border-slate-700/50 bg-slate-950/30 px-2.5 py-1.5 text-left transition hover:border-gold-500/40 hover:bg-slate-800/60"
+                    >
+                      <span className="min-w-0">
+                        <span className="myanmar-text block truncate text-[11px] font-medium text-slate-200">
+                          {citta.myanmar}
+                        </span>
+                        <span className="block truncate text-[9px] text-slate-500">
+                          {citta.paliRoman}
+                        </span>
+                      </span>
+                      <span className="shrink-0 rounded-md border border-gold-500/25 bg-gold-500/10 px-1.5 py-0.5 text-[9px] text-gold-300 transition group-hover:border-gold-500/60">
+                        #{toMyanmarDigits(citta.id89)} →
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            ) : null}
+          </section>
+        ) : null}
+
+        {relatedStages.length ? (
+          <section className="rounded-2xl border border-slate-700/60 bg-slate-900/30 p-4">
+            <div className="flex items-center justify-between gap-2">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300">
+                ဆက်စပ် ဝီထိအဆင့်များ
+              </p>
+              <span className="text-[10px] text-slate-500">
+                {toMyanmarDigits(relatedStages.length)}
+              </span>
+            </div>
+            <div className="mt-2 flex flex-wrap gap-1.5">
+              {relatedStages.map((stage) => (
+                <button
+                  key={stage.stageId}
+                  type="button"
+                  onClick={() => crossRef.openVithiStage(stage.stageId)}
+                  className="rounded-lg border border-slate-700/60 bg-slate-800/40 px-2.5 py-1.5 text-left transition hover:border-gold-500/40 hover:bg-slate-800/80"
+                >
+                  <span className="myanmar-text block text-[11px] font-medium text-slate-200">
+                    {stage.myanmar}
+                  </span>
+                  <span className="block text-[9px] text-slate-500">
+                    {stage.code} · {stage.paliRoman}
+                  </span>
+                </button>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
+        {relatedRupas.length ? (
+          <section className="rounded-2xl border border-slate-700/60 bg-slate-900/30 p-4">
+            <div className="flex items-center justify-between gap-2">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-rupa-soft">
+                ဆက်စပ် ရုပ်တရားများ
+              </p>
+              <span className="text-[10px] text-slate-500">
+                {toMyanmarDigits(relatedRupas.length)}
+              </span>
+            </div>
+            <div className="mt-2 flex flex-wrap gap-1.5">
+              {relatedRupas.map((rupa) => (
+                <button
+                  key={rupa.id}
+                  type="button"
+                  onClick={() => crossRef.openRupa(rupa.id)}
+                  className="rounded-lg border border-slate-700/60 bg-slate-800/40 px-2.5 py-1.5 text-left transition hover:border-rupa/40 hover:bg-slate-800/80"
+                >
+                  <span className="myanmar-text block text-[11px] font-medium text-slate-200">
+                    {rupa.nameMm}
+                  </span>
+                  <span className="block text-[9px] text-slate-500">
+                    #{toMyanmarDigits(rupa.number)} · {rupa.paliRoman}
+                  </span>
+                </button>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
+        {relatedVithimutta.cittas.length ? (
+          <section className="rounded-2xl border border-slate-700/60 bg-slate-900/30 p-4">
+            <div className="flex items-center justify-between gap-2">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-nibbana-soft">
+                ဆက်စပ် ဝီထိမုတ်စိတ်များ
+              </p>
+              <span className="text-[10px] text-slate-500">
+                {toMyanmarDigits(relatedVithimutta.cittas.length)}
+              </span>
+            </div>
+            <div className="mt-2 flex flex-wrap gap-1.5">
+              {relatedVithimutta.cittas.map((citta) => (
+                <button
+                  key={citta.vithimuttaId}
+                  type="button"
+                  onClick={() => crossRef.openVithimutta(citta.vithimuttaId)}
+                  className="myanmar-text rounded-lg border border-slate-700/60 bg-slate-800/40 px-2.5 py-1.5 text-[11px] text-slate-200 transition hover:border-nibbana/40 hover:bg-slate-800/80"
+                >
+                  {citta.myanmar}
+                </button>
+              ))}
+            </div>
           </section>
         ) : null}
       </div>

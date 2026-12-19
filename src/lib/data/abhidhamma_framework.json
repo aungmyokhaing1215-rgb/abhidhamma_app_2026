@@ -1,0 +1,1203 @@
+{
+  "version": "1.0",
+  "titleMm": "အဘိဓမ္မာ Conceptual Framework",
+  "titleEn": "Abhidhamma Conceptual Framework",
+  "subtitleMm": "ပရိစ္ဆေဒ ကိုးခုလုံးရှိ တရားအချင်းချင်း ဆက်စပ်မှုများကို အလွှာငါးလွှာဖြင့် စုစည်းပြသထားသော ဘောင်ခွင့်စနစ်။",
+  "layers": [
+    {
+      "id": "A",
+      "nameMm": "ပရမတ္ထ အခြေခံ",
+      "nameEn": "Ultimate Ground",
+      "accent": "gold",
+      "descriptionMm": "စိတ်၊ စေတသိက်၊ ရုပ်၊ နိဗ္ဗာန်ဟူသော ပရမတ္ထတရား ၄ ပါးသည် framework တစ်ခုလုံး၏ အခြေခံအမှတ်တရားများဖြစ်သည်။"
+    },
+    {
+      "id": "B",
+      "nameMm": "နာမ်တရား ဖွဲ့စည်းပုံ",
+      "nameEn": "Mental Formation",
+      "accent": "cetasika",
+      "descriptionMm": "ပရိစ္ဆေဒ ၁–၃ တွင် စိတ်နှင့် စေတသိက်တို့၏ ယှဉ်ဖြစ်ပုံနှင့် ဝေဒနာ၊ ဟိတ်၊ ကိစ္စ၊ ဒွါရ၊ အာရုံ၊ ဝတ္ထု စသော အထွေထွေသဘောတရားများကို ခွဲခြားဖော်ပြသည်။"
+    },
+    {
+      "id": "C",
+      "nameMm": "ဖြစ်စဉ်နှင့် ဘုံဘဝ",
+      "nameEn": "Process & Existential System",
+      "accent": "rupa",
+      "descriptionMm": "ပရိစ္ဆေဒ ၄–၆ တွင် ဝီထိဖြစ်စဉ်၊ ဝီထိမုတ် ဘဝစဉ်၊ ရုပ်အခြေခံနှင့် ဘုံ ၃၁၊ ကံ၊ မရဏတို့ကို အချိန်နှင့်ဘုံအတွင်း ဖော်ပြသည်။"
+    },
+    {
+      "id": "D",
+      "nameMm": "အစုအဖွဲ့နှင့် အကြောင်းအကျိုး",
+      "nameEn": "Synthesis & Causality",
+      "accent": "nibbana",
+      "descriptionMm": "ပရိစ္ဆေဒ ၇–၈ တွင် တရားအစုအဖွဲ့များ၊ ကိလေသာနှင့် ဗောဓိပက္ခိယတရားများအပြင် ပဋိစ္စသမုပ္ပါဒ်နှင့် ပစ္စည်း ၂၄ ပါးတို့၏ အကြောင်းအကျိုးစနစ်ကို ဖော်ပြသည်။"
+    },
+    {
+      "id": "E",
+      "nameMm": "ကျင့်ကြံခြင်းနှင့် လွတ်မြောက်ခြင်း",
+      "nameEn": "Practice & Liberation",
+      "accent": "sky",
+      "descriptionMm": "ပရိစ္ဆေဒ ၉ တွင် သမထကမ္မဋ္ဌာန်း ၄၀ နှင့် ဝိပဿနာကျင့်စဉ်ကို နိဗ္ဗာန်ရောက်ကြောင်း မဂ်ဖိုလ်အထိ ချိတ်ဆက်ပြသည်။"
+    }
+  ],
+  "relations": [
+    {
+      "id": "contains",
+      "labelMm": "ပါဝင်စုစည်းသည်",
+      "labelEn": "contains",
+      "descriptionMm": "တစ်ခုက အခြားတစ်ခုကို အစုအဖွဲ့အနေဖြင့် ပါဝင်စေသည်။"
+    },
+    {
+      "id": "co_arises",
+      "labelMm": "တစ်ပြိုင်တည်း ယှဉ်ဖြစ်သည်",
+      "labelEn": "co-arises",
+      "descriptionMm": "တရားနှစ်ပါးသည် အချိန်တစ်ခုတည်း၌ တစ်ပြိုင်တည်း ဖြစ်ပေါ်သည်။"
+    },
+    {
+      "id": "classifies",
+      "labelMm": "ခွဲခြားဖော်ပြသည်",
+      "labelEn": "classifies",
+      "descriptionMm": "အချက်အလက် သို့မဟုတ် အမျိုးအစားခွဲခြားမှုကို ဖော်ပြသည်။"
+    },
+    {
+      "id": "supports",
+      "labelMm": "အခြေခံအထောက်အပံ့ပေးသည်",
+      "labelEn": "supports",
+      "descriptionMm": "ဖြစ်ပေါ်ရန် အခြေခံ၊ ဒွါရ၊ ဝတ္ထု သို့မဟုတ် အထောက်အပံ့ ပေးသည်။"
+    },
+    {
+      "id": "manifests_as",
+      "labelMm": "ဖြစ်စဉ်အဖြစ် ပေါ်လာသည်",
+      "labelEn": "manifests as",
+      "descriptionMm": "သဘောတရားသည် အချိန်စဉ်အတွင်း ပြင်ဆင်ထားသော ဖြစ်စဉ်အဖြစ် ပေါ်လာသည်။"
+    },
+    {
+      "id": "causes",
+      "labelMm": "ဖြစ်စေသည်",
+      "labelEn": "causes",
+      "descriptionMm": "အကြောင်းတရားက အကျိုးတရားကို ဖြစ်စေသည်။"
+    },
+    {
+      "id": "conditions",
+      "labelMm": "ပစ္စည်းအားဖြင့် အကြောင်းခံသည်",
+      "labelEn": "conditions",
+      "descriptionMm": "ပဋ္ဌာန်းပစ္စည်းနည်းအားဖြင့် အကြောင်းအကျိုး ဆက်စပ်နေသည်။"
+    },
+    {
+      "id": "leads_to",
+      "labelMm": "လမ်းညွှန်သည် / အကျိုးဆက်ဖြစ်သည်",
+      "labelEn": "leads to",
+      "descriptionMm": "ကျင့်စဉ် သို့မဟုတ် အဆင့်တစ်ခုမှ နောက်အဆင့်သို့ ရောက်စေသည်။"
+    },
+    {
+      "id": "eliminates",
+      "labelMm": "ပယ်ခွါဖျောက်ဖျက်သည်",
+      "labelEn": "eliminates",
+      "descriptionMm": "မဂ်ဉာဏ်က ကိလေသာတရားများကို ပယ်ခွါသည်။"
+    },
+    {
+      "id": "summarizes",
+      "labelMm": "အနှစ်ချုပ်စုစည်းဖော်ပြသည်",
+      "labelEn": "summarizes",
+      "descriptionMm": "တရားအစုအဖွဲ့များကို အနှစ်ချုပ်စုစည်းပြီး ဆက်စပ်ဖော်ပြသည်။"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "citta",
+      "labelMm": "စိတ်",
+      "labelEn": "Consciousness",
+      "pali": "Citta",
+      "layer": "A",
+      "kind": "paramattha",
+      "chapters": [1, 4, 5],
+      "summaryMm": "အာရုံကို သိသော သဘောတရား။ စိတ် ၈၉ ပါး (အကျယ် ၁၂၁ ပါး) ရှိသည်။",
+      "summaryEn": "Consciousness: 89 cittas in brief and 121 in expanded lokuttara scheme.",
+      "keywords": ["စိတ်", "citta", "89", "121"]
+    },
+    {
+      "id": "cetasika",
+      "labelMm": "စေတသိက်",
+      "labelEn": "Mental Factors",
+      "pali": "Cetasika",
+      "layer": "A",
+      "kind": "paramattha",
+      "chapters": [2],
+      "summaryMm": "စိတ်နှင့် အတူတကွ ဖြစ်ပေါ်ပြီး စိတ်ကို အကြောင်းပြုသော တရားများ။ စေတသိက် ၅၂ ပါး ရှိသည်။",
+      "summaryEn": "52 mental factors that arise together with consciousness.",
+      "keywords": ["စေတသိက်", "cetasika", "52"]
+    },
+    {
+      "id": "rupa",
+      "labelMm": "ရုပ်",
+      "labelEn": "Matter",
+      "pali": "Rūpa",
+      "layer": "A",
+      "kind": "paramattha",
+      "chapters": [6],
+      "summaryMm": "ပြောင်းလဲပျက်စီးတတ်သော ရုပ်တရား။ မဟာဘုတ် ၄ ပါးနှင့် ဥပါဒါရုပ် ၂၄ ပါး စုစုပေါင်း ရုပ် ၂၈ ပါး ရှိသည်။",
+      "summaryEn": "Matter: 28 types comprising 4 great essentials and 24 derived material phenomena.",
+      "keywords": ["ရုပ်", "rupa", "28"]
+    },
+    {
+      "id": "nibbana",
+      "labelMm": "နိဗ္ဗာန်",
+      "labelEn": "Nibbāna",
+      "pali": "Nibbāna",
+      "layer": "A",
+      "kind": "paramattha",
+      "chapters": [6, 9],
+      "summaryMm": "အကြောင်းအပေါင်းမှ ငြိမ်းသော အသင်္ခါတ ပရမတ္ထတရား။ သဘာဝအားဖြင့် ၁ ပါး၊ အပြားအားဖြင့် ၂ မျိုး / ၃ မျိုး ခွဲပြသည်။",
+      "summaryEn": "The unconditioned supreme reality; the goal of supramundane path and fruition.",
+      "keywords": ["နိဗ္ဗာန်", "nibbana", "အသင်္ခါတ"]
+    },
+    {
+      "id": "ch1",
+      "labelMm": "ပရိစ္ဆေဒ ၁ — စိတ်ပိုင်း",
+      "labelEn": "Compendium of Consciousness",
+      "pali": "Cittasaṅgahavibhāgo",
+      "layer": "B",
+      "kind": "chapter",
+      "chapters": [1],
+      "summaryMm": "စိတ် ၈၉ / ၁၂၁ ပါးကို ဘုံ၊ ဇာတိ၊ ဟိတ် စသည်ဖြင့် ခွဲခြားဖော်ပြသည်။",
+      "summaryEn": "Classifies 89 / 121 cittas by plane, nature, roots, and feeling.",
+      "keywords": ["chapter 1", "စိတ်ပိုင်း", "citta"]
+    },
+    {
+      "id": "ch2",
+      "labelMm": "ပရိစ္ဆေဒ ၂ — စေတသိက်ပိုင်း",
+      "labelEn": "Compendium of Mental Factors",
+      "pali": "Cetasikasaṅgahavibhāgo",
+      "layer": "B",
+      "kind": "chapter",
+      "chapters": [2],
+      "summaryMm": "စေတသိက် ၅၂ ပါးနှင့် စိတ်နှင့် ယှဉ်ပုံ / မယှဉ်ပုံများကို ဖော်ပြသည်။",
+      "summaryEn": "Classifies 52 cetasikas and their association with cittas.",
+      "keywords": ["chapter 2", "စေတသိက်ပိုင်း", "cetasika"]
+    },
+    {
+      "id": "ch3",
+      "labelMm": "ပရိစ္ဆေဒ ၃ — ပကိဏ်းပိုင်း",
+      "labelEn": "Compendium of Miscellaneous",
+      "pali": "Pakiṇṇakasaṅgahavibhāgo",
+      "layer": "B",
+      "kind": "chapter",
+      "chapters": [3],
+      "summaryMm": "ဝေဒနာ၊ ဟိတ်၊ ကိစ္စ၊ ဒွါရ၊ အာရုံ၊ ဝတ္ထု ဟူသော အထွေထွေသဘောတရားများကို ခွဲခြားဖော်ပြသည်။",
+      "summaryEn": "Analyzes six miscellaneous categories: feeling, root, function, door, object, base.",
+      "keywords": ["chapter 3", "ပကိဏ်း", "ပကိဏ်းပိုင်း"]
+    },
+    {
+      "id": "ch4",
+      "labelMm": "ပရိစ္ဆေဒ ၄ — ဝီထိပိုင်း",
+      "labelEn": "Compendium of Cognitive Processes",
+      "pali": "Vīthisaṅgahavibhāgo",
+      "layer": "C",
+      "kind": "chapter",
+      "chapters": [4],
+      "summaryMm": "အာရုံကို သိမှုဖြစ်စဉ် (ဝီထိ) နှင့် ဝီထိအမျိုးအစားများကို ဖော်ပြသည်။",
+      "summaryEn": "Explains cognitive process sequences and their varieties.",
+      "keywords": ["chapter 4", "ဝီထိ", "vithi"]
+    },
+    {
+      "id": "ch5",
+      "labelMm": "ပရိစ္ဆေဒ ၅ — ဝီထိမုတ်ပိုင်း",
+      "labelEn": "Compendium of Process-Freed",
+      "pali": "Vīthimuttasaṅgahavibhāgo",
+      "layer": "C",
+      "kind": "chapter",
+      "chapters": [5],
+      "summaryMm": "ဝီထိမဟုတ်သော ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိ စိတ်များနှင့် ဘုံ ၃၁၊ ကံ ၁၆၊ မရဏတို့ကို ဖော်ပြသည်။",
+      "summaryEn": "Covers rebirth-linking, life-continuum, death, 31 planes, kamma, and death.",
+      "keywords": ["chapter 5", "ဝီထိမုတ်", "vithimutta"]
+    },
+    {
+      "id": "ch6",
+      "labelMm": "ပရိစ္ဆေဒ ၆ — ရုပ်ပိုင်း",
+      "labelEn": "Compendium of Matter",
+      "pali": "Rūpasaṅgahavibhāgo",
+      "layer": "C",
+      "kind": "chapter",
+      "chapters": [6],
+      "summaryMm": "ရုပ် ၂၈ ပါး၊ ရုပ်ကလာပ်၊ ရုပ်ဖြစ်ပုံနှင့် နိဗ္ဗာန်တို့ကို ဖော်ပြသည်။",
+      "summaryEn": "Explains 28 material phenomena, kalāpas, origination, and Nibbāna.",
+      "keywords": ["chapter 6", "ရုပ်", "rupa", "နိဗ္ဗာန်"]
+    },
+    {
+      "id": "ch7",
+      "labelMm": "ပရိစ္ဆေဒ ၇ — သမုစ္စည်းပိုင်း",
+      "labelEn": "Compendium of Categories",
+      "pali": "Samuccayasaṅgahavibhāgo",
+      "layer": "D",
+      "kind": "chapter",
+      "chapters": [7],
+      "summaryMm": "အကုသိုလ်၊ မိဿကတရား၊ ဗောဓိပက္ခိယတရားနှင့် သင်္ဂဟတရားများကို အစုအဖွဲ့အလိုက် စုစည်းဖော်ပြသည်။",
+      "summaryEn": "Groups defilements, mixed dhammas, 37 enlightenment factors, and matrices.",
+      "keywords": ["chapter 7", "သမုစ္စည်း", "samuccaya"]
+    },
+    {
+      "id": "ch8",
+      "labelMm": "ပရိစ္ဆေဒ ၈ — ပစ္စည်းပိုင်း",
+      "labelEn": "Compendium of Conditionality",
+      "pali": "Paccayasaṅgahavibhāgo",
+      "layer": "D",
+      "kind": "chapter",
+      "chapters": [8],
+      "summaryMm": "ပဋိစ္စသမုပ္ပါဒ်နှင့် ပဋ္ဌာန်းပစ္စည်း ၂၄ ပါးတို့၏ အကြောင်းအကျိုး ဆက်စပ်ပုံကို ဖော်ပြသည်။",
+      "summaryEn": "Explains dependent origination and 24 conditional relations.",
+      "keywords": ["chapter 8", "ပစ္စည်း", "paccaya", "ပဋိစ္စသမုပ္ပါဒ်"]
+    },
+    {
+      "id": "ch9",
+      "labelMm": "ပရိစ္ဆေဒ ၉ — ကမ္မဋ္ဌာန်းပိုင်း",
+      "labelEn": "Compendium of Meditation Subjects",
+      "pali": "Kammaṭṭhānasaṅgahavibhāgo",
+      "layer": "E",
+      "kind": "chapter",
+      "chapters": [9],
+      "summaryMm": "သမထကမ္မဋ္ဌာန်း ၄၀၊ စရိုက် ၆ ပါးနှင့် ဝိပဿနာဉာဏ်အဆင့်ဆင့် လေ့ကျင့်ပုံကို ဖော်ပြသည်။",
+      "summaryEn": "Explains 40 samatha subjects, 6 temperaments, and the vipassanā path.",
+      "keywords": ["chapter 9", "ကမ္မဋ္ဌာန်း", "kammatthana", "ဝိပဿနာ"]
+    },
+    {
+      "id": "sampayoga",
+      "labelMm": "သမ္ပယောဂ — စိတ်နှင့်စေတသိက်ယှဉ်မှု",
+      "labelEn": "Sampayoga (Association)",
+      "pali": "Sampayoga",
+      "layer": "B",
+      "kind": "relation",
+      "chapters": [1, 2],
+      "summaryMm": "စိတ်တစ်ပါးနှင့် တစ်ပြိုင်တည်း ယှဉ်ဖြစ်သော စေတသိက်များ၏ ဆက်စပ်မှုစနစ်ဖြစ်သည်။",
+      "summaryEn": "The association system linking each consciousness with its mental factors.",
+      "keywords": ["သမ္ပယောဂ", "sampayoga", "ယှဉ်"]
+    },
+    {
+      "id": "vedana",
+      "labelMm": "ဝေဒနာ",
+      "labelEn": "Feeling",
+      "pali": "Vedanā",
+      "layer": "B",
+      "kind": "attribute",
+      "chapters": [3, 7],
+      "summaryMm": "ခံစားမှုသဘော။ သုခ၊ ဒုက္ခ၊ သောမနဿ၊ ဒေါမနဿ၊ ဥပေက္ခာ ဟူ၍ ၅ ပါးခွဲသည်။",
+      "summaryEn": "Feeling: fivefold classification of hedonic tone.",
+      "keywords": ["ဝေဒနာ", "vedana", "ခံစား"]
+    },
+    {
+      "id": "hetu",
+      "labelMm": "ဟိတ်",
+      "labelEn": "Root",
+      "pali": "Hetu",
+      "layer": "B",
+      "kind": "attribute",
+      "chapters": [3, 8],
+      "summaryMm": "အလောဘ၊ အဒေါသ၊ အမောဟ၊ လောဘ၊ ဒေါသ၊ မောဟ ဟူသော အခြေခံအကြောင်းတရား ၆ ပါး။",
+      "summaryEn": "Six roots: greed, hate, delusion, non-greed, non-hate, non-delusion.",
+      "keywords": ["ဟိတ်", "hetu", "အကြောင်း"]
+    },
+    {
+      "id": "kicca",
+      "labelMm": "ကိစ္စ",
+      "labelEn": "Function",
+      "pali": "Kicca",
+      "layer": "B",
+      "kind": "attribute",
+      "chapters": [3, 4, 5],
+      "summaryMm": "စိတ်တို့ ထမ်းဆောင်သော လုပ်ငန်းကိစ္စ ၁၄ ပါး (ဌာန ၁၀ ပါး)။",
+      "summaryEn": "Fourteen functions performed by consciousness across ten stations.",
+      "keywords": ["ကိစ္စ", "kicca", "function"]
+    },
+    {
+      "id": "dvara",
+      "labelMm": "ဒွါရ",
+      "labelEn": "Door",
+      "pali": "Dvāra",
+      "layer": "B",
+      "kind": "attribute",
+      "chapters": [3, 4, 6],
+      "summaryMm": "စက္ခု၊ သောတ၊ ဃာန၊ ဇိဝှါ၊ ကာယ၊ မနော ဒွါရ ၆ ပါး။",
+      "summaryEn": "Six sense doors through which consciousness arises.",
+      "keywords": ["ဒွါရ", "dvara", "door"]
+    },
+    {
+      "id": "arammana",
+      "labelMm": "အာရုံ",
+      "labelEn": "Object",
+      "pali": "Ārammaṇa",
+      "layer": "B",
+      "kind": "attribute",
+      "chapters": [3, 4, 5],
+      "summaryMm": "စိတ်က သိသိမြင်မြင်ဖြစ်သော အာရုံ ၆ ပါး။",
+      "summaryEn": "Six kinds of objects experienced by consciousness.",
+      "keywords": ["အာရုံ", "arammana", "object"]
+    },
+    {
+      "id": "vatthu",
+      "labelMm": "ဝတ္ထု",
+      "labelEn": "Base",
+      "pali": "Vatthu",
+      "layer": "B",
+      "kind": "attribute",
+      "chapters": [3, 4, 6],
+      "summaryMm": "စိတ်တည်ရာ မှီရာ ဝတ္ထုရုပ် ၆ ပါး (ဟဒယဝတ္ထုအပါအဝင်)။",
+      "summaryEn": "Six physical bases supporting consciousness, including heart-base.",
+      "keywords": ["ဝတ္ထု", "vatthu", "base"]
+    },
+    {
+      "id": "vithi",
+      "labelMm": "ဝီထိ",
+      "labelEn": "Cognitive Process",
+      "pali": "Vīthi",
+      "layer": "C",
+      "kind": "process",
+      "chapters": [4, 3, 5],
+      "summaryMm": "အာရုံတစ်ခုကို သိရန် စိတ်အစဉ်များ အစဉ်အတန်း ဖြစ်ပေါ်သော ဖြစ်စဉ်။ အဆင့် ၁၁ ခု၊ လုပ်ငန်းစဉ် ၅ မျိုး ရှိသည်။",
+      "summaryEn": "Cognitive process sequences with 11 stages and 5 process types.",
+      "keywords": ["ဝီထိ", "vithi", "ဖြစ်စဉ်"]
+    },
+    {
+      "id": "vithimutta",
+      "labelMm": "ဝီထိမုတ်",
+      "labelEn": "Process-Freed",
+      "pali": "Vīthimutta",
+      "layer": "C",
+      "kind": "process",
+      "chapters": [5, 1],
+      "summaryMm": "ဝီထိစိတ်မဟုတ်သော ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိ စိတ်များ။ ကိစ္စ ၃ ပါး၊ စိတ် ၇ ပါး။",
+      "summaryEn": "Process-freed cittas performing rebirth, life-continuum, and death.",
+      "keywords": ["ဝီထိမုတ်", "vithimutta", "ပဋိသန္ဓေ", "ဘဝင်", "စုတိ"]
+    },
+    {
+      "id": "bhumi31",
+      "labelMm": "ဘုံ ၃၁",
+      "labelEn": "Thirty-One Planes",
+      "pali": "Bhūmi",
+      "layer": "C",
+      "kind": "system",
+      "chapters": [5, 1, 6, 9],
+      "summaryMm": "ကာမ ၁၁၊ ရူပ ၁၆၊ အရူပ ၄ ဘုံတို့သည် စိတ်၊ ရုပ်နှင့် ကံတို့၏ ဖြစ်ရာနယ်ပယ်ဖြစ်သည်။",
+      "summaryEn": "Eleven sense-sphere, sixteen fine-material, and four immaterial planes.",
+      "keywords": ["ဘုံ", "bhumi", "31"]
+    },
+    {
+      "id": "kamma16",
+      "labelMm": "ကံ ၁၆ ပါး",
+      "labelEn": "Kamma (Four Tetrads)",
+      "pali": "Kamma",
+      "layer": "C",
+      "kind": "system",
+      "chapters": [5, 1, 8],
+      "summaryMm": "ကိစ္စ၊ ပါကဒါနပရိယာယ၊ ပါကကာလ၊ ပါကဌာန စတုက္က ၄ မျိုးဖြင့် ကံ ၁၆ ပါး ခွဲပြသည်။",
+      "summaryEn": "Sixteen kinds of kamma classified in four tetrads.",
+      "keywords": ["ကံ", "kamma", "16"]
+    },
+    {
+      "id": "rupakalapa",
+      "labelMm": "ရုပ်ကလာပ် ၂၁",
+      "labelEn": "Material Groups",
+      "pali": "Rūpakalāpa",
+      "layer": "C",
+      "kind": "system",
+      "chapters": [6],
+      "summaryMm": "ကမ္မဇ ၉၊ စိတ္တဇ ၆၊ ဥတုဇ ၄၊ အာဟာရဇ ၂ ဟူသော ရုပ်ကလာပ် ၂၁ စည်း။",
+      "summaryEn": "Twenty-one material groups produced by kamma, citta, temperature, and nutriment.",
+      "keywords": ["ရုပ်ကလာပ်", "kalapa", "21"]
+    },
+    {
+      "id": "samuccaya",
+      "labelMm": "သမုစ္စည်း",
+      "labelEn": "Categories",
+      "pali": "Samuccaya",
+      "layer": "D",
+      "kind": "synthesis",
+      "chapters": [7, 1, 2, 3, 6, 8],
+      "summaryMm": "အကုသိုလ် ၉ စု၊ မိဿက ၇ စု၊ ဗောဓိပက္ခိယ ၃၇ နှင့် ခန္ဓာ၊ အာယတန၊ ဓာတ်၊ သစ္စာတို့ကို အစုအဖွဲ့အလိုက် စုစည်းဖော်ပြသည်။",
+      "summaryEn": "Synthesis of defilements, mixed categories, 37 enlightenment factors, and matrices.",
+      "keywords": ["သမုစ္စည်း", "samuccaya", "အစု"]
+    },
+    {
+      "id": "kilesa",
+      "labelMm": "ကိလေသာ (အကုသိုလ်သင်္ဂဟ ၉ စု)",
+      "labelEn": "Defilements",
+      "pali": "Kilesa",
+      "layer": "D",
+      "kind": "synthesis",
+      "chapters": [7, 2],
+      "summaryMm": "အာသဝ၊ ဩဃ၊ ယောဂ၊ ဂန္ထ၊ ဥပါဒါန်၊ နီဝရဏ၊ အနုသယ၊ သံယောဇဉ်၊ ကိလေသာ ဟူသော အစု ၉ စု။",
+      "summaryEn": "Nine groups of defilements: taints, floods, yokes, ties, clingings, hindrances, latencies, fetters, defilements.",
+      "keywords": ["ကိလေသာ", "kilesa", "အကုသိုလ်"]
+    },
+    {
+      "id": "bodhipakkhiya",
+      "labelMm": "ဗောဓိပက္ခိယ ၃၇",
+      "labelEn": "37 Factors of Enlightenment",
+      "pali": "Bodhipakkhiya",
+      "layer": "D",
+      "kind": "synthesis",
+      "chapters": [7, 9],
+      "summaryMm": "သတိပဋ္ဌာန် ၄၊ သမ္မပ္ပဓာန် ၄၊ ဣဒ္ဓိပါဒ် ၄၊ ဣန္ဒြိယ ၅၊ ဗိုလ် ၅၊ ဗောဇ္ဈင် ၇၊ မဂ္ဂင် ၈ စုစုပေါင်း ၃၇ ပါး။",
+      "summaryEn": "Seven groups totaling 37 factors that support awakening.",
+      "keywords": ["ဗောဓိပက္ခိယ", "bodhipakkhiya", "37"]
+    },
+    {
+      "id": "paticcasamuppada",
+      "labelMm": "ပဋိစ္စသမုပ္ပါဒ်",
+      "labelEn": "Dependent Origination",
+      "pali": "Paṭiccasamuppāda",
+      "layer": "D",
+      "kind": "causality",
+      "chapters": [8, 5],
+      "summaryMm": "အင်္ဂါ ၁၂ ပါးဖြင့် ဘဝလှည့်ပတ်မှုကို အကြောင်းအကျိုးစနစ်ဖြင့် ဖော်ပြသည်။",
+      "summaryEn": "Twelve-link causal chain explaining the round of existence.",
+      "keywords": ["ပဋိစ္စသမုပ္ပါဒ်", "paticcasamuppada", "12"]
+    },
+    {
+      "id": "paccaya24",
+      "labelMm": "ပဋ္ဌာန်းပစ္စည်း ၂၄",
+      "labelEn": "24 Conditional Relations",
+      "pali": "Paṭṭhāna Paccaya",
+      "layer": "D",
+      "kind": "causality",
+      "chapters": [8, 1, 2, 4, 5, 6, 7, 9],
+      "summaryMm": "ဟေတုပစ္စယမှ အဝိဂတပစ္စယတိုင်အောင် ပစ္စည်း ၂၄ ပါးဖြင့် တရားတို့၏ အပြန်အလှန် အကြောင်းခံပုံကို ဖော်ပြသည်။",
+      "summaryEn": "Twenty-four conditional relations explaining mutual conditioning of all phenomena.",
+      "keywords": ["ပစ္စည်း", "paccaya", "24", "ပဋ္ဌာန်း"]
+    },
+    {
+      "id": "pannatti",
+      "labelMm": "ပညတ် ၂",
+      "labelEn": "Conceptual Designations",
+      "pali": "Paññatti",
+      "layer": "D",
+      "kind": "causality",
+      "chapters": [8],
+      "summaryMm": "သဒ္ဒပညတ်နှင့် အတ္ထပညတ် ဟူ၍ ပညတ် ၂ မျိုး။",
+      "summaryEn": "Two kinds of designation: name-concept and meaning-concept.",
+      "keywords": ["ပညတ်", "pannatti"]
+    },
+    {
+      "id": "samatha40",
+      "labelMm": "သမထကမ္မဋ္ဌာန်း ၄၀",
+      "labelEn": "40 Meditation Subjects",
+      "pali": "Samatha Kammaṭṭhāna",
+      "layer": "E",
+      "kind": "practice",
+      "chapters": [9, 3, 4, 6],
+      "summaryMm": "ကသိုဏ်း ၁၀၊ အသုဘ ၁၀၊ အနုဿတိ ၁၀၊ အပ္ပမညာ ၄၊ သညာ ၁၊ ဝဝတ္ထာန် ၁၊ အာရုပ္ပ ၄ စုစုပေါင်း ကမ္မဋ္ဌာန်း ၄၀။",
+      "summaryEn": "Forty samatha meditation subjects classified into seven groups.",
+      "keywords": ["သမထ", "samatha", "40", "ကမ္မဋ္ဌာန်း"]
+    },
+    {
+      "id": "vipassana",
+      "labelMm": "ဝိပဿနာ (ဝိသုဒ္ဓိ ၇ → ဉာဏ် ၁၀)",
+      "labelEn": "Insight Practice",
+      "pali": "Vipassanā",
+      "layer": "E",
+      "kind": "practice",
+      "chapters": [9, 7, 8, 6],
+      "summaryMm": "ဝိသုဒ္ဓိ ၇ ပါးကို အခြေခံ၍ ဝိပဿနာဉာဏ် ၁၀ ပါး အဆင့်ဆင့် ဖြစ်ပေါ်လာသော ကျင့်စဉ်။",
+      "summaryEn": "Insight practice progressing through seven purifications and ten insight knowledges.",
+      "keywords": ["ဝိပဿနာ", "vipassana", "ဝိသုဒ္ဓိ", "ဉာဏ်"]
+    },
+    {
+      "id": "magga_phala",
+      "labelMm": "မဂ်/ဖိုလ် နှင့် အရိယပုဂ္ဂိုလ် ၈",
+      "labelEn": "Path, Fruition & Noble Persons",
+      "pali": "Magga-Phala",
+      "layer": "E",
+      "kind": "practice",
+      "chapters": [9, 1, 5, 6],
+      "summaryMm": "သောတာပတ္တိ စသော မဂ် ၄ နှင့် ဖိုလ် ၄ ကို အရိယပုဂ္ဂိုလ် ၈ ယောက်အဖြစ် ဖော်ပြပြီး နိဗ္ဗာန်ကို အာရုံပြုသည်။",
+      "summaryEn": "Four paths and four fruitions constituting the eight noble persons.",
+      "keywords": ["မဂ်", "ဖိုလ်", "magga", "phala", "အရိယ"]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e01",
+      "from": "ch1",
+      "to": "citta",
+      "relation": "classifies",
+      "labelMm": "စိတ် ၈၉ / ၁၂၁ ပါးကို ခွဲခြားဖော်ပြသည်",
+      "explanationMm": "ပရိစ္ဆေဒ ၁ သည် စိတ်ကို ဘုံ ၄၊ ဇာတိ ၄၊ ဟိတ် စသည်ဖြင့် အကျဉ်း ၈၉ ပါး၊ အကျယ် ၁၂၁ ပါး ခွဲခြားဖော်ပြသည်။",
+      "evidenceChapters": [1],
+      "dataLink": "citta"
+    },
+    {
+      "id": "e02",
+      "from": "ch2",
+      "to": "cetasika",
+      "relation": "classifies",
+      "labelMm": "စေတသိက် ၅၂ ပါးကို အစုအဖွဲ့အလိုက် ခွဲခြားသည်",
+      "explanationMm": "ပရိစ္ဆေဒ ၂ သည် အညသမာန်း ၁၃၊ အကုသိုလ် ၁၄၊ သောဘန ၂၅ ဟူသော စေတသိက် ၅၂ ပါးကို ဖော်ပြသည်။",
+      "evidenceChapters": [2],
+      "dataLink": "cittaCetasika"
+    },
+    {
+      "id": "e03",
+      "from": "ch6",
+      "to": "rupa",
+      "relation": "classifies",
+      "labelMm": "ရုပ် ၂၈ ပါးနှင့် ရုပ်ကလာပ်များကို ခွဲခြားသည်",
+      "explanationMm": "ပရိစ္ဆေဒ ၆ သည် မဟာဘုတ် ၄၊ ဥပါဒါရုပ် ၂၄ နှင့် ရုပ်ကလာပ် ၂၁ စည်းကို ဖော်ပြသည်။",
+      "evidenceChapters": [6],
+      "dataLink": "rupa"
+    },
+    {
+      "id": "e04",
+      "from": "ch6",
+      "to": "nibbana",
+      "relation": "classifies",
+      "labelMm": "နိဗ္ဗာန်ကို သဘာဝ ၁၊ အပြား ၂ / ၃ မျိုးဖြင့် ဖော်ပြသည်",
+      "explanationMm": "ပရိစ္ဆေဒ ၆ ၏ ၆.၅ နိဗ္ဗာနသင်္ဂဟတွင် သဥပါဒိသေသ/အနုပါဒိသေသ နှင့် သုညတ/အနိမိတ္တ/အပ္ပဏိဟိတ အားဖြင့် နိဗ္ဗာန်ကို ခွဲပြသည်။",
+      "evidenceChapters": [6]
+    },
+    {
+      "id": "e05",
+      "from": "ch1",
+      "to": "sampayoga",
+      "relation": "contains",
+      "labelMm": "စိတ်သင်္ဂဟ၌ စေတသိက်ယှဉ်ပုံကို ထည့်သွင်းဖော်ပြသည်",
+      "explanationMm": "စိတ်တစ်ပါးစီ၏ အညွှန်းတွင် ယှဉ်သော စေတသိက်များ ပါဝင်ပြီး သမ္ပယောဂဆက်စပ်မှုကို ဖော်ပြသည်။",
+      "evidenceChapters": [1],
+      "dataLink": "cittaCetasika"
+    },
+    {
+      "id": "e06",
+      "from": "ch2",
+      "to": "sampayoga",
+      "relation": "contains",
+      "labelMm": "စေတသိက်တစ်ပါးချင်းစီ ယှဉ်သောစိတ်များကို ဖော်ပြသည်",
+      "explanationMm": "စေတသိက်တစ်ပါးစီ၏ associated cittas များမှတစ်ဆင့် သမ္ပယောဂဆက်စပ်မှုကို ဖွဲ့စည်းသည်။",
+      "evidenceChapters": [2],
+      "dataLink": "cittaCetasika"
+    },
+    {
+      "id": "e07",
+      "from": "sampayoga",
+      "to": "citta",
+      "relation": "co_arises",
+      "labelMm": "စိတ်သည် စေတသိက်များနှင့် တစ်ပြိုင်တည်း ဖြစ်ပေါ်သည်",
+      "explanationMm": "စိတ်တစ်ပါးပေါ်လာတိုင်း ယှဉ်သော စေတသိက်များလည်း တစ်ခဏတည်း ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [1, 2],
+      "dataLink": "cittaCetasika"
+    },
+    {
+      "id": "e08",
+      "from": "sampayoga",
+      "to": "cetasika",
+      "relation": "co_arises",
+      "labelMm": "စေတသိက်သည် စိတ်နှင့် တစ်ပြိုင်တည်း ဖြစ်ပေါ်သည်",
+      "explanationMm": "စေတသိက်တစ်ပါးချင်းစီသည် မိမိနှင့်ယှဉ်သော စိတ်များနှင့်အတူ ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [1, 2],
+      "dataLink": "cittaCetasika"
+    },
+    {
+      "id": "e09",
+      "from": "ch3",
+      "to": "vedana",
+      "relation": "classifies",
+      "labelMm": "ဝေဒနာ ၅ ပါးကို ခွဲခြားဖော်ပြသည်",
+      "explanationMm": "သုခ၊ ဒုက္ခ၊ သောမနဿ၊ ဒေါမနဿ၊ ဥပေက္ခာ ဟူ၍ ဝေဒနာကို ၅ ပါးခွဲသည်။",
+      "evidenceChapters": [3]
+    },
+    {
+      "id": "e10",
+      "from": "ch3",
+      "to": "hetu",
+      "relation": "classifies",
+      "labelMm": "ဟိတ် ၆ ပါးနှင့် စိတ်အဟိတ်/ဧကဟိတ်/ဒွိဟိတ်/တိဟိတ် ခွဲသည်",
+      "explanationMm": "လောဘ၊ ဒေါသ၊ မောဟ နှင့် အလောဘ၊ အဒေါသ၊ အမောဟ ဟူသော ဟိတ် ၆ ပါးဖြင့် စိတ်ကို ခွဲခြားသည်။",
+      "evidenceChapters": [3]
+    },
+    {
+      "id": "e11",
+      "from": "ch3",
+      "to": "kicca",
+      "relation": "classifies",
+      "labelMm": "ကိစ္စ ၁၄ ပါးနှင့် ဌာန ၁၀ ပါးကို ဖော်ပြသည်",
+      "explanationMm": "ပဋိသန္ဓေ၊ ဘဝင်၊ အာဝဇ္ဇန်း စသော စိတ်၏ လုပ်ငန်းကိစ္စများကို ခွဲခြားဖော်ပြသည်။",
+      "evidenceChapters": [3],
+      "dataLink": "vithi"
+    },
+    {
+      "id": "e12",
+      "from": "ch3",
+      "to": "dvara",
+      "relation": "classifies",
+      "labelMm": "ဒွါရ ၆ ပါးကို ဖော်ပြသည်",
+      "explanationMm": "စက္ခု၊ သောတ၊ ဃာန၊ ဇိဝှါ၊ ကာယ၊ မနော ဒွါရတို့ကို ဖော်ပြသည်။",
+      "evidenceChapters": [3]
+    },
+    {
+      "id": "e13",
+      "from": "ch3",
+      "to": "arammana",
+      "relation": "classifies",
+      "labelMm": "အာရုံ ၆ ပါးကို ဖော်ပြသည်",
+      "explanationMm": "ရူပ၊ သဒ္ဒ၊ ဂန္ဓ၊ ရသ၊ ဖောဋ္ဌဗ္ဗ၊ ဓမ္မာရုံတို့ကို ဖော်ပြသည်။",
+      "evidenceChapters": [3]
+    },
+    {
+      "id": "e14",
+      "from": "ch3",
+      "to": "vatthu",
+      "relation": "classifies",
+      "labelMm": "ဝတ္ထု ၆ ပါးကို ဖော်ပြသည်",
+      "explanationMm": "ပသာဒရုပ် ၅ နှင့် ဟဒယဝတ္ထုကို စိတ်၏ မှီရာဝတ္ထုအဖြစ် ဖော်ပြသည်။",
+      "evidenceChapters": [3, 6]
+    },
+    {
+      "id": "e15",
+      "from": "vedana",
+      "to": "citta",
+      "relation": "classifies",
+      "labelMm": "ဝေဒနာအားဖြင့် စိတ်ကို သောမနဿ/ဒေါမနဿ/ဥပေက္ခာ စသည်ခွဲသည်",
+      "explanationMm": "စိတ်တစ်ပါးစီ၏ ခံစားမှုသဘောကို ဝေဒနာဖြင့် ခွဲခြားသတ်မှတ်သည်။",
+      "evidenceChapters": [3, 1]
+    },
+    {
+      "id": "e16",
+      "from": "hetu",
+      "to": "citta",
+      "relation": "classifies",
+      "labelMm": "ဟိတ်အလိုက် စိတ်၏ ကုသိုလ်/အကုသိုလ် သဘောကို ခွဲသည်",
+      "explanationMm": "ဟိတ်သည် စိတ်၏ ဇာတိ (ကုသိုလ်၊ အကုသိုလ်၊ ဝိပါက်၊ ကြိယာ) ကို သတ်မှတ်ရာတွင် အခြေခံကျသည်။",
+      "evidenceChapters": [3, 1]
+    },
+    {
+      "id": "e17",
+      "from": "kicca",
+      "to": "citta",
+      "relation": "classifies",
+      "labelMm": "ကိစ္စအလိုက် စိတ်တစ်ပါးချင်းစီ၏ တာဝန်ကို သတ်မှတ်သည်",
+      "explanationMm": "စိတ်တစ်ပါးချင်းစီသည် ပဋိသန္ဓေ၊ ဇော၊ တဒါရုံ စသော ကိစ္စများကို ထမ်းဆောင်သည်။",
+      "evidenceChapters": [3, 4, 5]
+    },
+    {
+      "id": "e18",
+      "from": "kicca",
+      "to": "vithi",
+      "relation": "manifests_as",
+      "labelMm": "ကိစ္စများသည် ဝီထိအဆင့်များအဖြစ် ပေါ်လာသည်",
+      "explanationMm": "အာဝဇ္ဇန်း၊ ဒဿန၊ သမ္ပဋိစ္ဆိုင်း စသော ကိစ္စများသည် ဝီထိအဆင့်များအဖြစ် အစဉ်လိုက်ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [3, 4],
+      "dataLink": "vithi"
+    },
+    {
+      "id": "e19",
+      "from": "rupa",
+      "to": "dvara",
+      "relation": "supports",
+      "labelMm": "ရုပ်တရားများသည် ဒွါရ ၆ ပါးကို အခြေခံပေးသည်",
+      "explanationMm": "စက္ခု၊ သောတ စသော ပသာဒရုပ်များသည် ဒွါရများအဖြစ် စိတ်သိမှုအတွက် အခြေခံပေးသည်။",
+      "evidenceChapters": [6, 4],
+      "dataLink": "rupa"
+    },
+    {
+      "id": "e20",
+      "from": "rupa",
+      "to": "arammana",
+      "relation": "supports",
+      "labelMm": "ရုပ်တရားများသည် အာရုံများကို ဖြစ်စေသည်",
+      "explanationMm": "ရူပါရုံ၊ သဒ္ဒါရုံ စသော အာရုံများသည် ရုပ်တရားများမှ ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [6, 3],
+      "dataLink": "rupa"
+    },
+    {
+      "id": "e21",
+      "from": "rupa",
+      "to": "vatthu",
+      "relation": "supports",
+      "labelMm": "ဟဒယဝတ္ထုစသော ဝတ္ထုရုပ်များကို ရုပ်တရားမှ ဖြစ်စေသည်",
+      "explanationMm": "ဝတ္ထု ၆ ပါးသည် ရုပ်တရား ၂၈ ပါးတွင် ပါဝင်ပြီး စိတ်မှီရာအခြေခံဖြစ်သည်။",
+      "evidenceChapters": [6, 3],
+      "dataLink": "rupa"
+    },
+    {
+      "id": "e22",
+      "from": "dvara",
+      "to": "vithi",
+      "relation": "supports",
+      "labelMm": "ဒွါရ ၆ ပါးသည် ဝီထိဖြစ်စဉ်အတွက် တံခါးအခြေခံပေးသည်",
+      "explanationMm": "အာရုံသည် ဒွါရတစ်ခုမှတစ်ဆင့် ဝီထိအတွင်းသို့ ဝင်ရောက်သည်။",
+      "evidenceChapters": [3, 4],
+      "dataLink": "vithi"
+    },
+    {
+      "id": "e23",
+      "from": "arammana",
+      "to": "vithi",
+      "relation": "supports",
+      "labelMm": "အာရုံသည် ဝီထိဖြစ်စဉ်၏ အာရုံခံအကြောင်းခံဖြစ်သည်",
+      "explanationMm": "အာရုံ၏ အမျိုးအစားနှင့် အစွမ်းအပေါ် မူတည်၍ ဝီထိအမျိုးအစားများ ကွဲပြားသည်။",
+      "evidenceChapters": [3, 4],
+      "dataLink": "vithi"
+    },
+    {
+      "id": "e24",
+      "from": "vatthu",
+      "to": "vithi",
+      "relation": "supports",
+      "labelMm": "ဝတ္ထုရုပ် ၆ ပါးသည် ဝီထိစိတ်များ၏ မှီရာဖြစ်သည်",
+      "explanationMm": "စိတ်တစ်ပါးချင်းစီသည် သက်ဆိုင်ရာ ဝတ္ထုရုပ်ကို မှီ၍ ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [3, 4, 6],
+      "dataLink": "vithi"
+    },
+    {
+      "id": "e25",
+      "from": "ch4",
+      "to": "vithi",
+      "relation": "classifies",
+      "labelMm": "ဝီထိအဆင့် ၁၁ ခုနှင့် လုပ်ငန်းစဉ် ၅ မျိုးကို ဖော်ပြသည်",
+      "explanationMm": "ပဉ္စဒွါရဝီထိနှင့် မနောဒွါရဝီထိတို့ကို အဆင့်ဆင့် ဖော်ပြသည်။",
+      "evidenceChapters": [4],
+      "dataLink": "vithi"
+    },
+    {
+      "id": "e26",
+      "from": "ch5",
+      "to": "vithimutta",
+      "relation": "classifies",
+      "labelMm": "ဝီထိမုတ် ကိစ္စ ၃ ပါးနှင့် စိတ် ၇ ပါးကို ဖော်ပြသည်",
+      "explanationMm": "ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိ ကိစ္စများကို ထမ်းဆောင်သော စိတ်များကို ဖော်ပြသည်။",
+      "evidenceChapters": [5],
+      "dataLink": "vithimutta"
+    },
+    {
+      "id": "e27",
+      "from": "ch5",
+      "to": "bhumi31",
+      "relation": "classifies",
+      "labelMm": "ဘုံ ၃၁ ဘုံကို ခွဲခြားဖော်ပြသည်",
+      "explanationMm": "ကာမ ၁၁၊ ရူပ ၁၆၊ အရူပ ၄ ဘုံတို့ကို ဖော်ပြသည်။",
+      "evidenceChapters": [5]
+    },
+    {
+      "id": "e28",
+      "from": "ch5",
+      "to": "kamma16",
+      "relation": "classifies",
+      "labelMm": "ကံ ၁၆ ပါးကို စတုက္က ၄ မျိုးဖြင့် ဖော်ပြသည်",
+      "explanationMm": "ကိစ္စ၊ ပါကဒါနပရိယာယ၊ ပါကကာလ၊ ပါကဌာန စတုက္က ၄ မျိုးဖြင့် ကံကို ခွဲပြသည်။",
+      "evidenceChapters": [5]
+    },
+    {
+      "id": "e29",
+      "from": "ch6",
+      "to": "rupakalapa",
+      "relation": "classifies",
+      "labelMm": "ရုပ်ကလာပ် ၂၁ စည်းကို ဖော်ပြသည်",
+      "explanationMm": "ကမ္မဇ ၉၊ စိတ္တဇ ၆၊ ဥတုဇ ၄၊ အာဟာရဇ ၂ ဟူသော ရုပ်ကလာပ်များကို ဖော်ပြသည်။",
+      "evidenceChapters": [6],
+      "dataLink": "rupa"
+    },
+    {
+      "id": "e30",
+      "from": "vithi",
+      "to": "citta",
+      "relation": "manifests_as",
+      "labelMm": "ဝီထိအဆင့်တစ်ခုချင်းစီတွင် စိတ်အမျိုးအစားများ ဖြစ်ပေါ်သည်",
+      "explanationMm": "အတိတဘဝင်၊ အာဝဇ္ဇန်း၊ ဇော စသော အဆင့်တိုင်း၌ သက်ဆိုင်ရာ စိတ်များ ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [4, 1],
+      "dataLink": "vithi"
+    },
+    {
+      "id": "e31",
+      "from": "vithi",
+      "to": "cetasika",
+      "relation": "manifests_as",
+      "labelMm": "ဝီထိအဆင့်များ၌ ယှဉ်သော စေတသိက်များ ပါဝင်သည်",
+      "explanationMm": "ဝီထိအဆင့်တစ်ခုချင်းစီတွင် ပါဝင်သော စေတသိက်များကို linked data ဖြင့် ချိတ်ဆက်ထားသည်။",
+      "evidenceChapters": [4, 2],
+      "dataLink": "vithi"
+    },
+    {
+      "id": "e32",
+      "from": "vithimutta",
+      "to": "citta",
+      "relation": "manifests_as",
+      "labelMm": "ဝီထိမုတ်စိတ်များသည် ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိအဖြစ် ဖြစ်ပေါ်သည်",
+      "explanationMm": "ဝီထိမုတ်စိတ် ၇ ပါးသည် ဘဝတစ်လျှောက် ပဋိသန္ဓေ၊ ဘဝင်၊ စုတိကိစ္စများကို ထမ်းဆောင်သည်။",
+      "evidenceChapters": [5, 1],
+      "dataLink": "vithimutta"
+    },
+    {
+      "id": "e33",
+      "from": "vithimutta",
+      "to": "cetasika",
+      "relation": "manifests_as",
+      "labelMm": "ဝီထိမုတ်စိတ်များနှင့် ယှဉ်သော စေတသိက်များ ပါဝင်သည်",
+      "explanationMm": "ဝီထိမုတ်စိတ်တစ်ပါးချင်းစီတွင် ယှဉ်သော စေတသိက်များကို ချိတ်ဆက်ထားသည်။",
+      "evidenceChapters": [5, 2],
+      "dataLink": "vithimutta"
+    },
+    {
+      "id": "e34",
+      "from": "bhumi31",
+      "to": "vithimutta",
+      "relation": "supports",
+      "labelMm": "ဘုံအလိုက် ပဋိသန္ဓေ/ဘဝင်/စုတိ စိတ်များ ကွဲပြားသည်",
+      "explanationMm": "မိမိဖြစ်ရာဘုံနှင့် ကိုက်ညီသော ဝိပါက်စိတ်သည် ပဋိသန္ဓေစိတ်အဖြစ် ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [5, 6]
+    },
+    {
+      "id": "e35",
+      "from": "kamma16",
+      "to": "citta",
+      "relation": "causes",
+      "labelMm": "ကံသည် ဝိပါက်စိတ်ကို ဖြစ်စေသည်",
+      "explanationMm": "ကုသိုလ်/အကုသိုလ်ကံအကျိုးပေး၍ ဝိပါက်စိတ်များ ဖြစ်ပေါ်လာသည်။",
+      "evidenceChapters": [5, 1]
+    },
+    {
+      "id": "e36",
+      "from": "kamma16",
+      "to": "bhumi31",
+      "relation": "causes",
+      "labelMm": "ကံသည် သတ္တဝါဖြစ်ရာဘုံကို ဖြစ်စေသည်",
+      "explanationMm": "ကံ၏ အကျိုးအပေါ် မူတည်၍ ဘုံ ၃၁ တွင် ဖြစ်ပေါ်ရသည်။",
+      "evidenceChapters": [5]
+    },
+    {
+      "id": "e37",
+      "from": "ch6",
+      "to": "vithi",
+      "relation": "supports",
+      "labelMm": "ရုပ်တရားသည် ဝီထိဖြစ်စဉ်အတွက် ဒွါရ/ဝတ္ထု/အာရုံ အခြေခံပေးသည်",
+      "explanationMm": "ဝီထိစိတ်များ ဖြစ်ပေါ်ရန် ရုပ်တရားမှ ဒွါရ၊ ဝတ္ထု၊ အာရုံကို ထောက်ပံ့သည်။",
+      "evidenceChapters": [6, 4],
+      "dataLink": "rupa"
+    },
+    {
+      "id": "e38",
+      "from": "ch6",
+      "to": "vithimutta",
+      "relation": "supports",
+      "labelMm": "ဟဒယဝတ္ထုနှင့် ပဋိသန္ဓေရုပ်များသည် ဝီထိမုတ်စိတ်ကို မှီရာပေးသည်",
+      "explanationMm": "ပဋိသန္ဓေခဏ၌ စိတ်နှင့်ရုပ်သည် အပြန်အလှန် မှီခိုဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [6, 5],
+      "dataLink": "rupa"
+    },
+    {
+      "id": "e39",
+      "from": "rupa",
+      "to": "rupakalapa",
+      "relation": "contains",
+      "labelMm": "ရုပ် ၂၈ ပါးသည် ရုပ်ကလာပ် ၂၁ စည်းတွင် စုစည်းပါဝင်သည်",
+      "explanationMm": "ရုပ်တရားများသည် တစ်ပါးတည်းမဟုတ်ဘဲ ရုပ်ကလာပ်အစုအဖွဲ့အဖြစ် ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [6],
+      "dataLink": "rupa"
+    },
+    {
+      "id": "e40",
+      "from": "ch7",
+      "to": "samuccaya",
+      "relation": "classifies",
+      "labelMm": "သမုစ္စည်းပိုင်းသည် တရားအစုအဖွဲ့များကို စုစည်းဖော်ပြသည်",
+      "explanationMm": "အကုသိုလ်သင်္ဂဟ ၉ စု၊ မိဿကသင်္ဂဟ ၇ စု၊ ဗောဓိပက္ခိယ ၃၇ နှင့် သဗ္ဗသင်္ဂဟတို့ကို ဖော်ပြသည်။",
+      "evidenceChapters": [7],
+      "dataLink": "samuccaya"
+    },
+    {
+      "id": "e41",
+      "from": "samuccaya",
+      "to": "citta",
+      "relation": "summarizes",
+      "labelMm": "သမုစ္စည်းတရားအစုများကို စိတ် ၈၉ / ၁၂၁ နှင့် ချိတ်ဆက်ထားသည်",
+      "explanationMm": "အစုတစ်ခုချင်းစီ၏ သက်ဆိုင်ရာ စိတ်များကို foreign-key ဖြင့် ချိတ်ဆက်ထားသည်။",
+      "evidenceChapters": [7, 1],
+      "dataLink": "samuccaya"
+    },
+    {
+      "id": "e42",
+      "from": "samuccaya",
+      "to": "cetasika",
+      "relation": "summarizes",
+      "labelMm": "ကိလေသာတရားများသည် အကုသိုလ်စေတသိက်များနှင့် ဆက်နွယ်သည်",
+      "explanationMm": "လောဘ၊ ဒေါသ၊ မောဟ စသော ကိလေသာတရားများသည် အကုသိုလ်စေတသိက်များပေါ်တွင် အခြေခံသည်။",
+      "evidenceChapters": [7, 2]
+    },
+    {
+      "id": "e43",
+      "from": "samuccaya",
+      "to": "rupa",
+      "relation": "contains",
+      "labelMm": "ခန္ဓာ၊ အာယတန၊ ဓာတ် စသည့် မက်ထရစ်များတွင် ရုပ်တရား ပါဝင်သည်",
+      "explanationMm": "ခန္ဓာ ၅၊ အာယတန ၁၂၊ ဓာတ် ၁၈ တို့တွင် ရူပကို ပါဝင်စေသည်။",
+      "evidenceChapters": [7, 6]
+    },
+    {
+      "id": "e44",
+      "from": "samuccaya",
+      "to": "nibbana",
+      "relation": "contains",
+      "labelMm": "အရိယသစ္စာ ၄ တွင် နိရောဓသစ္စာအဖြစ် နိဗ္ဗာန် ပါဝင်သည်",
+      "explanationMm": "ဒုက္ခသစ္စာ၊ သမုဒယသစ္စာ၊ နိရောဓသစ္စာ၊ မဂ္ဂသစ္စာတို့တွင် နိဗ္ဗာန်သည် နိရောဓသစ္စာဖြစ်သည်။",
+      "evidenceChapters": [7, 6]
+    },
+    {
+      "id": "e45",
+      "from": "samuccaya",
+      "to": "kilesa",
+      "relation": "contains",
+      "labelMm": "အကုသိုလ်သင်္ဂဟ ၉ စုကို ကိလေသာအစုများအဖြစ် စုစည်းသည်",
+      "explanationMm": "အာသဝ၊ ဩဃ၊ ယောဂ၊ ဂန္ထ၊ ဥပါဒါန်၊ နီဝရဏ၊ အနုသယ၊ သံယောဇဉ်၊ ကိလေသာ ဟူ၍ စုစည်းသည်။",
+      "evidenceChapters": [7]
+    },
+    {
+      "id": "e46",
+      "from": "samuccaya",
+      "to": "bodhipakkhiya",
+      "relation": "contains",
+      "labelMm": "ဗောဓိပက္ခိယ ၃၇ ပါးကို အစု ၇ စုဖြင့် ဖော်ပြသည်",
+      "explanationMm": "သတိပဋ္ဌာန်၊ သမ္မပ္ပဓာန်၊ ဣဒ္ဓိပါဒ်၊ ဣန္ဒြိယ၊ ဗိုလ်၊ ဗောဇ္ဈင်၊ မဂ္ဂင် ဟူ၍ ၃၇ ပါး စုစည်းသည်။",
+      "evidenceChapters": [7, 9]
+    },
+    {
+      "id": "e47",
+      "from": "kilesa",
+      "to": "cetasika",
+      "relation": "co_arises",
+      "labelMm": "ကိလေသာတရားများသည် အကုသိုလ်စေတသိက်များနှင့် ယှဉ်ဖြစ်သည်",
+      "explanationMm": "ကိလေသာများသည် လောဘ၊ ဒေါသ၊ မောဟ စသော စေတသိက်များအဖြစ် စိတ်နှင့်ယှဉ်ဖြစ်သည်။",
+      "evidenceChapters": [7, 2]
+    },
+    {
+      "id": "e48",
+      "from": "ch8",
+      "to": "paticcasamuppada",
+      "relation": "classifies",
+      "labelMm": "ပဋိစ္စသမုပ္ပါဒ် အင်္ဂါ ၁၂ ပါးကို ဖော်ပြသည်",
+      "explanationMm": "အဝိဇ္ဇာ မှ ဇရာ/မရဏအထိ အင်္ဂါ ၁၂ ပါးဖြင့် ဘဝလှည့်ပတ်မှုကို ဖော်ပြသည်။",
+      "evidenceChapters": [8]
+    },
+    {
+      "id": "e49",
+      "from": "ch8",
+      "to": "paccaya24",
+      "relation": "classifies",
+      "labelMm": "ပဋ္ဌာန်းပစ္စည်း ၂၄ ပါးကို ဖော်ပြသည်",
+      "explanationMm": "ဟေတုပစ္စယမှ အဝိဂတပစ္စယတိုင်အောင် ပစ္စည်း ၂၄ ပါးကို ဖော်ပြသည်။",
+      "evidenceChapters": [8],
+      "dataLink": "paccaya"
+    },
+    {
+      "id": "e50",
+      "from": "ch8",
+      "to": "pannatti",
+      "relation": "classifies",
+      "labelMm": "ပညတ် ၂ မျိုးကို ဖော်ပြသည်",
+      "explanationMm": "သဒ္ဒပညတ် ၆ မျိုးနှင့် အတ္ထပညတ် ၆ မျိုးကို ဖော်ပြသည်။",
+      "evidenceChapters": [8]
+    },
+    {
+      "id": "e51",
+      "from": "paticcasamuppada",
+      "to": "vithimutta",
+      "relation": "causes",
+      "labelMm": "ပဋိစ္စသမုပ္ပါဒ်က ပဋိသန္ဓေ/ဘဝင်/စုတိ ဘဝစဉ်ကို ဖြစ်စေသည်",
+      "explanationMm": "အဝိဇ္ဇာ၊ တဏှာ၊ ကံ စသော အကြောင်းများကြောင့် ပဋိသန္ဓေမှ စုတိအထိ ဘဝစဉ် ဆက်လက်ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [8, 5]
+    },
+    {
+      "id": "e52",
+      "from": "paticcasamuppada",
+      "to": "bhumi31",
+      "relation": "causes",
+      "labelMm": "ပဋိစ္စသမုပ္ပါဒ်က ဘုံအတွင်း ဘဝလှည့်ပတ်မှုကို ဖြစ်စေသည်",
+      "explanationMm": "အင်္ဂါ ၁၂ ပါးတို့၏ ဆက်စပ်ဖြစ်ပေါ်မှုကြောင့် ဘုံ ၃၁ တွင် ဘဝများ ဆက်လက်ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [8, 5]
+    },
+    {
+      "id": "e53",
+      "from": "paccaya24",
+      "to": "citta",
+      "relation": "conditions",
+      "labelMm": "ပစ္စည်း ၂၄ ပါးဖြင့် စိတ်တရားများ ဖြစ်ပေါ်ရန် အကြောင်းခံသည်",
+      "explanationMm": "ဟေတု၊ အာရမ္မဏ၊ အနန္တရ စသော ပစ္စည်းများဖြင့် စိတ်ကို အကြောင်းခံသည်။",
+      "evidenceChapters": [8, 1],
+      "dataLink": "paccaya"
+    },
+    {
+      "id": "e54",
+      "from": "paccaya24",
+      "to": "cetasika",
+      "relation": "conditions",
+      "labelMm": "ပစ္စည်း ၂၄ ပါးဖြင့် စေတသိက်တရားများကို အကြောင်းခံသည်",
+      "explanationMm": "စေတသိက်တရားများသည်လည်း ပစ္စည်းနည်းအရ စိတ်နှင့် အပြန်အလှန် အကြောင်းခံသည်။",
+      "evidenceChapters": [8, 2],
+      "dataLink": "paccaya"
+    },
+    {
+      "id": "e55",
+      "from": "paccaya24",
+      "to": "rupa",
+      "relation": "conditions",
+      "labelMm": "ပစ္စည်း ၂၄ ပါးဖြင့် ရုပ်တရားများကို အကြောင်းခံသည်",
+      "explanationMm": "ကမ္မပစ္စည်း၊ စိတ္တပစ္စည်း၊ ဥတုပစ္စည်း၊ အာဟာရပစ္စည်း စသည်ဖြင့် ရုပ်တရားများ ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [8, 6],
+      "dataLink": "paccaya"
+    },
+    {
+      "id": "e56",
+      "from": "paccaya24",
+      "to": "vithi",
+      "relation": "conditions",
+      "labelMm": "ပစ္စည်း ၂၄ ပါးဖြင့် ဝီထိစိတ်အဆင့်များကို အကြောင်းခံသည်",
+      "explanationMm": "အနန္တရပစ္စည်း၊ သမနန္တရပစ္စည်း စသည်ဖြင့် ဝီထိအဆင့်များ အစဉ်လိုက် ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [8, 4],
+      "dataLink": "paccaya"
+    },
+    {
+      "id": "e57",
+      "from": "paccaya24",
+      "to": "vithimutta",
+      "relation": "conditions",
+      "labelMm": "ပစ္စည်း ၂၄ ပါးဖြင့် ပဋိသန္ဓေ/ဘဝင်/စုတိတို့ကို အကြောင်းခံသည်",
+      "explanationMm": "ကံ၊ စိတ်၊ ဥတု၊ အာဟာရ စသော ပစ္စည်းများဖြင့် ဝီထိမုတ်စိတ်နှင့် ရုပ်တို့ကို အကြောင်းခံသည်။",
+      "evidenceChapters": [8, 5],
+      "dataLink": "paccaya"
+    },
+    {
+      "id": "e58",
+      "from": "paccaya24",
+      "to": "bodhipakkhiya",
+      "relation": "conditions",
+      "labelMm": "ပစ္စည်းနည်းအရ ဗောဓိပက္ခိယတရားများ အပြန်အလှန် အထောက်အပံ့ဖြစ်သည်",
+      "explanationMm": "သတိ၊ ပညာ၊ ဝီရိယ စသော ဗောဓိပက္ခိယတရားများသည် ပစ္စည်းနည်းအရ တစ်ခုကိုတစ်ခု ကူညီထောက်ပံ့သည်။",
+      "evidenceChapters": [8, 7],
+      "dataLink": "paccaya"
+    },
+    {
+      "id": "e59",
+      "from": "ch9",
+      "to": "samatha40",
+      "relation": "classifies",
+      "labelMm": "သမထကမ္မဋ္ဌာန်း ၄၀ ကို ခွဲခြားဖော်ပြသည်",
+      "explanationMm": "ကသိုဏ်း၊ အသုဘ၊ အနုဿတိ၊ အပ္ပမညာ၊ သညာ၊ ဝဝတ္ထာန်၊ အာရုပ္ပ ဟူ၍ ၄၀ ခွဲသည်။",
+      "evidenceChapters": [9],
+      "dataLink": "kammatthana"
+    },
+    {
+      "id": "e60",
+      "from": "ch9",
+      "to": "vipassana",
+      "relation": "classifies",
+      "labelMm": "ဝိပဿနာဉာဏ်အဆင့်ဆင့်နှင့် ဝိသုဒ္ဓိ ၇ ပါးကို ဖော်ပြသည်",
+      "explanationMm": "ဝိသုဒ္ဓိ ၇ မှ ဝိပဿနာဉာဏ် ၁၀ အထိ ကျင့်စဉ်ကို ဖော်ပြသည်။",
+      "evidenceChapters": [9],
+      "dataLink": "kammatthana"
+    },
+    {
+      "id": "e61",
+      "from": "ch9",
+      "to": "magga_phala",
+      "relation": "classifies",
+      "labelMm": "မဂ် ၄၊ ဖိုလ် ၄ နှင့် အရိယပုဂ္ဂိုလ် ၈ ယောက်ကို ဖော်ပြသည်",
+      "explanationMm": "ဝိပဿနာဉာဏ်အဆင့်ဆင့် တိုးတက်ပြီး မဂ်ဖိုလ်ကို ရရှိသည့် အရိယပုဂ္ဂိုလ်များကို ဖော်ပြသည်။",
+      "evidenceChapters": [9]
+    },
+    {
+      "id": "e62",
+      "from": "citta",
+      "to": "magga_phala",
+      "relation": "contains",
+      "labelMm": "မဂ်ဖိုလ်စိတ် ၈ ပါး (အကျယ် ၄၀) သည် စိတ် ၈၉/၁၂၁ တွင် ပါဝင်သည်",
+      "explanationMm": "လောကုတ္တရာစိတ်များသည် စိတ် ၈၉ နှင့် ၁၂၁ စနစ်တွင် ပါဝင်သည်။",
+      "evidenceChapters": [1, 9],
+      "dataLink": "citta"
+    },
+    {
+      "id": "e63",
+      "from": "samatha40",
+      "to": "citta",
+      "relation": "causes",
+      "labelMm": "သမထကမ္မဋ္ဌာန်းသည် ဈာန်စိတ်များကို ဖြစ်စေသည်",
+      "explanationMm": "သမထကမ္မဋ္ဌာန်းကို စီးဖြန်းခြင်းဖြင့် ရူပါဝစရ/အရူပါဝစရ ဈာန်စိတ်များ ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [9, 1],
+      "dataLink": "kammatthana"
+    },
+    {
+      "id": "e64",
+      "from": "samatha40",
+      "to": "vipassana",
+      "relation": "supports",
+      "labelMm": "သမထသမာဓိက ဝိပဿနာဉာဏ်အတွက် အခြေခံပေးသည်",
+      "explanationMm": "သမာဓိဖြင့် စိတ်ငြိမ်ပြီး ဝိပဿနာဉာဏ်ကို ဖွံ့ဖြိုးစေသည်။",
+      "evidenceChapters": [9]
+    },
+    {
+      "id": "e65",
+      "from": "vipassana",
+      "to": "bodhipakkhiya",
+      "relation": "manifests_as",
+      "labelMm": "ဝိပဿနာဉာဏ်နှင့်အတူ ဗောဓိပက္ခိယတရားများ ဖြစ်ပေါ်သည်",
+      "explanationMm": "သတိပဋ္ဌာန်၊ ဗောဇ္ဈင်၊ မဂ္ဂင် စသော ဗောဓိပက္ခိယတရားများသည် ဝိပဿနာကျင့်စဉ်တွင် ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [9, 7]
+    },
+    {
+      "id": "e66",
+      "from": "vipassana",
+      "to": "magga_phala",
+      "relation": "leads_to",
+      "labelMm": "ဝိပဿနာဉာဏ်အဆင့်ဆင့် တိုးတက်ပြီး မဂ်ဖိုလ်သို့ ရောက်သည်",
+      "explanationMm": "ဝိပဿနာဉာဏ် ၁၀ ပါး အဆင့်ဆင့် ဖြစ်ပွားပြီးနောက် မဂ်ဉာဏ် ဖိုလ်ဉာဏ် ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [9]
+    },
+    {
+      "id": "e67",
+      "from": "magga_phala",
+      "to": "nibbana",
+      "relation": "leads_to",
+      "labelMm": "မဂ်ဉာဏ်သည် နိဗ္ဗာန်ကို အာရုံပြု၍ သစ္စာပြုသည်",
+      "explanationMm": "မဂ်ဖိုလ်စိတ်များသည် နိဗ္ဗာန်ကို အာရုံပြုသည်။",
+      "evidenceChapters": [9, 6]
+    },
+    {
+      "id": "e68",
+      "from": "magga_phala",
+      "to": "kilesa",
+      "relation": "eliminates",
+      "labelMm": "မဂ်ဉာဏ်သည် ကိလေသာတရားများကို ပယ်ခွါသည်",
+      "explanationMm": "သောတာပတ္တိမဂ် စသော မဂ်ဉာဏ်များသည် သံယောဇဉ် စသော ကိလေသာများကို အဆင့်အလိုက် ပယ်ခွါသည်။",
+      "evidenceChapters": [9, 7]
+    },
+    {
+      "id": "e69",
+      "from": "nibbana",
+      "to": "magga_phala",
+      "relation": "supports",
+      "labelMm": "နိဗ္ဗာန်သည် မဂ်ဖိုလ်တို့၏ အာရုံအဖြစ် အထောက်အပံ့ဖြစ်သည်",
+      "explanationMm": "မဂ်ဖိုလ်စိတ်များသည် နိဗ္ဗာန်ကို အာရုံပြု၍ ဖြစ်ပေါ်သည်။",
+      "evidenceChapters": [6, 9]
+    },
+    {
+      "id": "e70",
+      "from": "ch3",
+      "to": "ch4",
+      "relation": "leads_to",
+      "labelMm": "ပကိဏ်းတရားများသည် ဝီထိဖြစ်စဉ်အဖြစ် ဆက်လက်ပေါ်လာသည်",
+      "explanationMm": "ဒွါရ၊ အာရုံ၊ ဝတ္ထု၊ ကိစ္စ စသော ပကိဏ်းတရားများသည် ဝီထိဖြစ်စဉ်တွင် အသက်ဝင်လာသည်။",
+      "evidenceChapters": [3, 4]
+    },
+    {
+      "id": "e71",
+      "from": "ch6",
+      "to": "ch4",
+      "relation": "supports",
+      "labelMm": "ရုပ်ပိုင်းသည် ဝီထိဖြစ်စဉ်အတွက် အခြေခံပေးသည်",
+      "explanationMm": "ဝီထိဖြစ်စဉ်အတွက် ဒွါရ၊ အာရုံ၊ ဝတ္ထုရုပ်များကို ရုပ်ပိုင်းက ထောက်ပံ့သည်။",
+      "evidenceChapters": [6, 4]
+    },
+    {
+      "id": "e72",
+      "from": "ch8",
+      "to": "ch9",
+      "relation": "conditions",
+      "labelMm": "ပစ္စည်းနည်းသည် ကမ္မဋ္ဌာန်းကျင့်စဉ်၏ ဖြစ်စဉ်ကို အကြောင်းခံသည်",
+      "explanationMm": "ကမ္မဋ္ဌာန်းစိတ်များ၏ ဖြစ်ပေါ်မှုကို ပစ္စည်းနည်းအရ ရှင်းလင်းနိုင်သည်။",
+      "evidenceChapters": [8, 9]
+    }
+  ]
+}

@@ -1,30 +1,16 @@
 import naradaRaw from "./data/study_book/abhidhamma.md?raw";
 import bodhiRaw from "./data/study_book/Comprehensive-Manual-of-Abhidhamma.md?raw";
+import { STUDY_BOOK_META } from "./studyBookMeta";
 
-const BOOK_DEFINITIONS = [
-  {
-    id: "narada",
-    title: "A Manual of Abhidhamma",
-    subtitle: "Abhidhammattha Saṅgaha",
-    author: "Narada Maha Thera",
-    description:
-      "Pali text with English translation and explanatory notes by Narada Maha Thera.",
-    chapterStarts: [16, 97, 166, 231, 265, 322, 361, 396, 430],
-    tocPages: [5, 8],
-    raw: naradaRaw,
-  },
-  {
-    id: "bodhi",
-    title: "A Comprehensive Manual of Abhidhamma",
-    subtitle: "Abhidhammattha Saṅgaha",
-    author: "Bhikkhu Bodhi (General Editor)",
-    description:
-      "The Abhidhammattha Sangaha with Pali text, English translation, and explanatory guide.",
-    chapterStarts: [50, 103, 141, 176, 212, 261, 291, 319, 356],
-    tocPages: [10, 18],
-    raw: bodhiRaw,
-  },
-];
+const RAW_BY_ID = {
+  narada: naradaRaw,
+  bodhi: bodhiRaw,
+};
+
+const BOOK_DEFINITIONS = STUDY_BOOK_META.map((meta) => ({
+  ...meta,
+  raw: RAW_BY_ID[meta.id],
+}));
 
 function cleanBookText(text) {
   let output = text.replace(/\r/g, "");

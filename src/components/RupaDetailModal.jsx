@@ -1,9 +1,6 @@
 import ModalShell from "./ModalShell";
 import { toMyanmarDigits } from "../lib/content";
-import {
-  openCetasikaDetail,
-  openCittaAnalyzer,
-} from "../lib/uiEvents";
+import { useCrossRef } from "../lib/crossRefContext";
 
 function IdChips({ label, ids, onSelect }) {
   if (!Array.isArray(ids) || ids.length === 0) return null;
@@ -43,6 +40,7 @@ function IdChips({ label, ids, onSelect }) {
 }
 
 export default function RupaDetailModal({ rupa, origins, onClose }) {
+  const crossRef = useCrossRef();
   if (!rupa) return null;
 
   const originLabels = new Map(
@@ -132,16 +130,17 @@ export default function RupaDetailModal({ rupa, origins, onClose }) {
             <IdChips
               label="Citta IDs (89)"
               ids={rupa.linkedCittaIds89}
-              onSelect={openCittaAnalyzer}
+              onSelect={crossRef.openCitta}
             />
             <IdChips
               label="Cetasika IDs"
               ids={rupa.linkedCetasikaIds}
-              onSelect={openCetasikaDetail}
+              onSelect={crossRef.openCetasika}
             />
             <IdChips
               label="Vīthimutta IDs"
               ids={rupa.linkedVithimuttaIds}
+              onSelect={crossRef.openVithimutta}
             />
           </div>
         </section>

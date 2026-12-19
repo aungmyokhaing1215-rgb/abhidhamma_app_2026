@@ -22,7 +22,7 @@ function accentFor(pariccheda) {
   return phaseAccents[index] ?? phaseAccents[0];
 }
 
-function ParicchedaCard({ pariccheda, onSelect }) {
+function ParicchedaCard({ pariccheda, onSelect, progress }) {
   const accent = accentFor(pariccheda);
 
   return (
@@ -82,6 +82,23 @@ function ParicchedaCard({ pariccheda, onSelect }) {
         </span>
       </span>
 
+      {progress ? (
+        <span className="relative mt-3 block">
+          <span className="myanmar-text flex items-center justify-between text-[10px] text-slate-500">
+            <span>တိုးတက်မှု</span>
+            <span className="font-semibold text-gold-300">
+              {toMyanmarDigits(progress.overallPercent)}%
+            </span>
+          </span>
+          <span className="mt-1 block h-1.5 overflow-hidden rounded-full bg-slate-700/60">
+            <span
+              className="block h-full rounded-full bg-gradient-to-r from-gold-500 to-gold-300 transition-[width] duration-500"
+              style={{ width: progress.overallPercent + "%" }}
+            />
+          </span>
+        </span>
+      ) : null}
+
       <span className="relative mt-auto flex items-center justify-between gap-2 pt-4 text-xs font-semibold text-slate-400 transition group-hover:text-ink">
         လေ့လာရန်
         <span
@@ -95,8 +112,18 @@ function ParicchedaCard({ pariccheda, onSelect }) {
   );
 }
 
-export default function ParicchedaRoadmap({ onSelectPariccheda }) {
+export default function ParicchedaRoadmap({
+  onSelectPariccheda,
+  chapterProgress = [],
+}) {
   const [activePhase, setActivePhase] = useState(null);
+  const progressByNumber = useMemo(
+    () =>
+      new Map(
+        chapterProgress.map((chapter) => [chapter.number, chapter]),
+      ),
+    [chapterProgress],
+  );
 
   const visibleParicchedas = useMemo(
     () =>
@@ -233,6 +260,7 @@ export default function ParicchedaRoadmap({ onSelectPariccheda }) {
             <ParicchedaCard
               key={pariccheda.number}
               pariccheda={pariccheda}
+              progress={progressByNumber.get(pariccheda.number)}
               onSelect={onSelectPariccheda}
             />
           ))}

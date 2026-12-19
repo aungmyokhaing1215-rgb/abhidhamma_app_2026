@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import ModalShell from "./ModalShell";
 import CittaEnrichedDetails from "./CittaEnrichedDetails";
+import { useCrossRef } from "../lib/crossRefContext";
 import { analyzeCitta, getCittaChoices } from "../lib/cittaAnalyzer";
 import { toMyanmarDigits } from "../lib/content";
 
@@ -25,7 +26,7 @@ function PropertyCard({ label, value }) {
   );
 }
 
-function CetasikaGroups({ groups, tone = "gold" }) {
+function CetasikaGroups({ groups, tone = "gold", onSelect }) {
   return (
     <div className="space-y-3">
       {groups.map((group) => (
@@ -40,13 +41,15 @@ function CetasikaGroups({ groups, tone = "gold" }) {
           </div>
           <div className="mt-1.5 flex flex-wrap gap-1.5">
             {group.items.map((item) => (
-              <span
+              <button
                 key={item.id}
-                title={item.pali_roman}
-                className={`rounded-lg border px-2.5 py-1.5 ${
+                type="button"
+                onClick={() => onSelect?.(item.id)}
+                title="စေတသိက် အသေးစိတ် ကြည့်ရန်"
+                className={`rounded-lg border px-2.5 py-1.5 text-left transition ${
                   tone === "gold"
-                    ? "border-gold-500/25 bg-gold-500/10"
-                    : "border-slate-700/60 bg-slate-900/40"
+                    ? "border-gold-500/25 bg-gold-500/10 hover:border-gold-500/60 hover:bg-gold-500/20"
+                    : "border-slate-700/60 bg-slate-900/40 hover:border-gold-500/40 hover:bg-slate-800/70"
                 }`}
               >
                 <span className="myanmar-text block text-[11px] font-medium text-slate-200">
@@ -55,7 +58,7 @@ function CetasikaGroups({ groups, tone = "gold" }) {
                 <span className="block text-[9px] tracking-wide text-slate-500">
                   {item.pali_roman}
                 </span>
-              </span>
+              </button>
             ))}
           </div>
         </div>
@@ -68,6 +71,7 @@ export default function CittaAnalyzerModal({
   onClose,
   initialCittaId = null,
 }) {
+  const crossRef = useCrossRef();
   const initialKey =
     initialCittaId != null &&
     choices.some((choice) => choice.key === String(initialCittaId))
@@ -209,7 +213,10 @@ export default function CittaAnalyzerModal({
                 </div>
 
                 <div className="mt-3">
-                  <CetasikaGroups groups={analysis.groups} />
+                  <CetasikaGroups
+                    groups={analysis.groups}
+                    onSelect={crossRef.openCetasika}
+                  />
                 </div>
 
                 {analysis.optionalGroups.length > 0 ? (
@@ -221,6 +228,7 @@ export default function CittaAnalyzerModal({
                       <CetasikaGroups
                         groups={analysis.optionalGroups}
                         tone="slate"
+                        onSelect={crossRef.openCetasika}
                       />
                     </div>
                   </div>

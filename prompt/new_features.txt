@@ -1,0 +1,33 @@
+ပိုလွယ်ကူစေမယ့် အဓိက feature အကြံများ (ဦးစားပေးအလိုက်) —
+
+**1. Spaced Repetition (SRS) Flashcards**
+လက်ရှိ flashcards က random ပဲဖြစ်နေတယ်။ Anki စတိုင် "ပြန်လည်သတိရမှု" (again/hard/good/easy) ထည့်ပြီး မှားတဲ့ စကားလုံးတွေကို ပိုသတိရအောင် ပြန်မေးတဲ့ system ထည့်သင့်တယ်။ `studyData.js` + localStorage နဲ့ အလွယ်တကူ လုပ်နိုင်တယ်။
+
+**2. ပရိစ္ဆေဒ တစ်ခုချင်းစီအတွက် တိုးတက်မှု (Per-chapter progress)**
+လက်ရှိ progress က bookmark + quiz score ပဲ။ Chapter တစ်ခုကို ဖတ်ပြီးမှု %, ဖတ်ပြီးသော page/section, quiz pass % ကို chapter အလိုက် ပြသနိုင်ရင် ဘယ်နေရာ လိုသေးလဲ သိလွယ်မယ်။
+
+**3. Paramattha Detail View အစစ်အမှန်**
+`src/App.jsx:390` မှာ placeholder ပဲရှိတယ်။ စိတ်/စေတသိက်/ရုပ်/နိဗ္ဗာန် card နှိပ်ရင် သက်ဆိုင်ရာ chapter, enriched data, concept map link တွေ ပေါင်းစပ်ပြသင့်တယ်။
+
+**4. Citta–Cetasika Cross Reference Links ပြည့်စုံခြင်း**
+Cetasika detail ကနေ ဆက်စပ် citta 89 ကို listener မပါဘဲ တိုက်ရိုက်ကြည့်နိုင်အောင်၊ CittaAnalyzer ထဲကနေ cetasika detail ကို ပြန်ခုန်နိုင်အောင် (citta ↔ cetasika ↔ vīthi ↔ rūpa) အားလုံး interlink လုပ်သင့်တယ်။
+
+**5. Study Book မြန်မာပြန် ပြည့်စုံအောင်**
+လက်ရှိ page translation က Bodhi chapter 1 အပိုင်းလောက်ပဲ ရှိတယ်။ ကျန်တာတွေ ဖြည့်ဖို့ နဲ့ translation auto-fallback / progress indicator (ဘယ် page တွေ ပြန်ပြီးသားလဲ) ပြသင့်တယ်။
+
+**6. စာမေးပွဲ Mode (Exam Mode)**
+`10_...exam_summary.json` ကို အသုံးချပြီး timed mock exam, chapter-wise past question style, ဖြေဆိုပြီး review mode (မှားတဲ့အဖြေကို explanation နဲ့ ပြခြင်း) ထည့်နိုင်တယ်။
+
+**7. Pali အသံထွက်/အသံ (Audio & TTS)**
+Pali Roman/Myanmar term တွေအတွက် Web Speech API သို့မဟုတ် audio file နဲ့ အသံထွက်နားထောင်နိုင်ခြင်း။ စာမေးပွဲအတွက် အကျိုးများတယ်။
+
+**8. Offline PWA + Mobile UX**
+localStorage အများကြီးသုံးနေပြီဖြစ်လို့ PWA manifest + service worker ထည့်ရင် offline လေ့လာနိုင်မယ်။ ဖုန်းမှာ reading mode / bottom nav လည်း ကောင်းမယ်။
+
+**9. Study Notes & Highlight Sync**
+Study book reader မှာရှိတဲ့ notes/highlights ကို export (Markdown/JSON) နဲ့ share/backup လုပ်နိုင်ခြင်း။
+
+**10. Myanmar Font/Translation & Data Updates**
+`project_structure.md` / `SKILLS.MD` ကို translation modules, tests, scripts ထည့်ပြီး update လုပ်ခြင်း။ OCR/Pali cleanup dictionary ကို user-editable လုပ်ခြင်း (`abhidhamma:study-book-dictionary:v1` ရှိပြီးသား)။
+
+အမြန်ဆုံး အကျိုးများမယ့် ၃ ခုက **SRS Flashcards**, **Per-chapter progress**, **Exam Mode** ဖြစ်ပြီး လက်ရှိ data အားလုံးနဲ့ တိုက်ရိုက်အသုံးချနိုင်ပါတယ်။

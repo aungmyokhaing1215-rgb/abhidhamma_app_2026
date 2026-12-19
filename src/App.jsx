@@ -2,56 +2,34 @@ import { lazy, Suspense, useEffect, useState } from "react";
 import AppHeader from "./components/AppHeader";
 import HeroBanner from "./components/HeroBanner";
 import ConceptMapBanner from "./components/ConceptMapBanner";
+import ChapterProgressPanel from "./components/ChapterProgressPanel";
+import ConceptualFrameworkView from "./components/ConceptualFrameworkView";
 import ParicchedaRoadmap from "./components/ParicchedaRoadmap";
 import ChapterExplorer from "./components/ChapterExplorer";
+import ParamatthaDetailView from "./components/ParamatthaDetailView";
 import CittaAnalyzerModal from "./components/CittaAnalyzerModal";
 import ConceptMapModal from "./components/ConceptMapModal";
 import StudyToolsModal from "./components/StudyToolsModal";
 import UtilityModals from "./components/UtilityModals";
 import CetasikaGuide from "./components/CetasikaGuide";
 import CetasikaDetailModal from "./components/CetasikaDetailModal";
-import { getCetasikaById, getEnrichedCitta } from "./lib/abhidhammaLoader";
-import { OPEN_CETASIKA_EVENT, OPEN_CITTA_EVENT } from "./lib/uiEvents";
+import VithiStageDetailModal from "./components/VithiStageDetailModal";
+import VithimuttaDetailModal from "./components/VithimuttaDetailModal";
+import RupaDetailModal from "./components/RupaDetailModal";
+import CrossRefProvider from "./components/CrossRefProvider";
+import {
+  getCetasikaById,
+  getEnrichedCitta,
+  getRupaGuideData,
+  getRupaType,
+  getVithiStage,
+  getVithimuttaCitta,
+} from "./lib/abhidhammaLoader";
 import { findParamattha } from "./lib/content";
 import { getLearningProgress, PROGRESS_EVENT } from "./lib/progress";
 
 const StudyBookView = lazy(() => import("./components/StudyBookView"));
-
-function BackButton({ onClick }) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      className="inline-flex items-center gap-2 rounded-full border border-slate-700/70 bg-slate-800/50 px-3.5 py-2 text-sm text-slate-300 transition duration-200 hover:border-gold-500/40 hover:bg-slate-700/60 hover:text-white"
-    >
-      <span aria-hidden="true">←</span>
-      Dashboard
-    </button>
-  );
-}
-
-function PlaceholderView({ eyebrow, title, description, onBack }) {
-  return (
-    <section className="glass-card relative overflow-hidden rounded-2xl p-6 sm:p-8">
-      <span
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-16 -top-16 size-56 rounded-full bg-gold-500/10 blur-3xl"
-      />
-      <div className="relative">
-        <BackButton onClick={onBack} />
-        <span className="mt-6 block text-[10px] font-semibold uppercase tracking-[0.28em] text-gold-300">
-          {eyebrow}
-        </span>
-        <h2 className="mt-2 text-balance text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-          {title}
-        </h2>
-        <p className="myanmar-text mt-3 max-w-2xl text-sm text-muted sm:text-base">
-          {description}
-        </p>
-      </div>
-    </section>
-  );
-}
+const rupaOrigins = getRupaGuideData().origins;
 
 function ProgressRow({ label, detail, percent, barClassName }) {
   return (
@@ -201,6 +179,7 @@ function parseAppHash(hash) {
   }
 
   if (raw === "guide") return { view: "cetasika-guide" };
+  if (raw === "framework") return { view: "framework" };
   if (raw === "books" || raw.startsWith("books/")) {
     return { view: "study-books" };
   }
@@ -228,6 +207,9 @@ export default function App() {
   const [activeAction, setActiveAction] = useState(null);
   const [analyzerCittaId, setAnalyzerCittaId] = useState(null);
   const [linkedCetasikaId, setLinkedCetasikaId] = useState(null);
+  const [linkedVithiStageId, setLinkedVithiStageId] = useState(null);
+  const [linkedRupaId, setLinkedRupaId] = useState(null);
+  const [linkedVithimuttaId, setLinkedVithimuttaId] = useState(null);
   const [quizChapter, setQuizChapter] = useState(null);
   const [progress, setProgress] = useState(() => getLearningProgress());
 
@@ -249,28 +231,6 @@ export default function App() {
     return () => {
       window.removeEventListener(PROGRESS_EVENT, refreshProgress);
       window.removeEventListener("storage", refreshProgress);
-    };
-  }, []);
-
-  useEffect(() => {
-    const openLinkedCitta = (event) => {
-      const id = event.detail?.id;
-      if (id == null) return;
-      const enriched = getEnrichedCitta(id);
-      setAnalyzerCittaId(enriched?.id89 ?? id);
-      setActiveAction("analyzer");
-    };
-    const openLinkedCetasika = (event) => {
-      const id = event.detail?.id;
-      if (id == null) return;
-      setLinkedCetasikaId(id);
-    };
-
-    window.addEventListener(OPEN_CITTA_EVENT, openLinkedCitta);
-    window.addEventListener(OPEN_CETASIKA_EVENT, openLinkedCetasika);
-    return () => {
-      window.removeEventListener(OPEN_CITTA_EVENT, openLinkedCitta);
-      window.removeEventListener(OPEN_CETASIKA_EVENT, openLinkedCetasika);
     };
   }, []);
 
@@ -305,6 +265,8 @@ export default function App() {
       hash = "#chapter/" + selectedPariccheda;
     } else if (view === "cetasika-guide") {
       hash = "#guide";
+    } else if (view === "framework") {
+      hash = "#framework";
     } else if (view === "study-books") {
       hash = "#books";
     } else if (view === "paramattha" && selectedParamattha) {
@@ -328,6 +290,11 @@ export default function App() {
       setView("cetasika-guide");
       return;
     }
+    if (id === "framework") {
+      setActiveAction(null);
+      setView("framework");
+      return;
+    }
     if (id === "studybook") {
       setActiveAction(null);
       setView("study-books");
@@ -343,9 +310,74 @@ export default function App() {
     setView("paramattha");
   };
 
+  const openFramework = () => {
+    setActiveAction(null);
+    setView("framework");
+  };
+
   const openPariccheda = (number) => {
     setSelectedPariccheda(number);
     setView("chapter");
+  };
+
+  const closeLinkedOverlays = () => {
+    setLinkedCetasikaId(null);
+    setLinkedVithiStageId(null);
+    setLinkedRupaId(null);
+    setLinkedVithimuttaId(null);
+  };
+
+  const openLinkedCitta = (id) => {
+    if (id == null) return;
+    const enriched = getEnrichedCitta(id);
+    closeLinkedOverlays();
+    setAnalyzerCittaId(enriched?.id89 ?? id);
+    setQuizChapter(null);
+    setActiveAction("analyzer");
+  };
+
+  const openLinkedCetasika = (id) => {
+    if (id == null) return;
+    setActiveAction(null);
+    setAnalyzerCittaId(null);
+    setQuizChapter(null);
+    closeLinkedOverlays();
+    setLinkedCetasikaId(id);
+  };
+
+  const openLinkedVithiStage = (stageId) => {
+    if (stageId == null) return;
+    setActiveAction(null);
+    setAnalyzerCittaId(null);
+    setQuizChapter(null);
+    closeLinkedOverlays();
+    setLinkedVithiStageId(stageId);
+  };
+
+  const openLinkedRupa = (rupaId) => {
+    if (rupaId == null) return;
+    setActiveAction(null);
+    setAnalyzerCittaId(null);
+    setQuizChapter(null);
+    closeLinkedOverlays();
+    setLinkedRupaId(rupaId);
+  };
+
+  const openLinkedVithimutta = (vithimuttaId) => {
+    if (vithimuttaId == null) return;
+    setActiveAction(null);
+    setAnalyzerCittaId(null);
+    setQuizChapter(null);
+    closeLinkedOverlays();
+    setLinkedVithimuttaId(vithimuttaId);
+  };
+
+  const openLinkedChapter = (number) => {
+    setActiveAction(null);
+    setAnalyzerCittaId(null);
+    setQuizChapter(null);
+    closeLinkedOverlays();
+    openPariccheda(number);
   };
 
   const closeModal = () => {
@@ -363,8 +395,18 @@ export default function App() {
     ? findParamattha(selectedParamattha)
     : null;
 
+  const crossRefValue = {
+    openCitta: openLinkedCitta,
+    openCetasika: openLinkedCetasika,
+    openVithiStage: openLinkedVithiStage,
+    openRupa: openLinkedRupa,
+    openVithimutta: openLinkedVithimutta,
+    openChapter: openLinkedChapter,
+  };
+
   return (
-    <div className="app-shell">
+    <CrossRefProvider value={crossRefValue}>
+      <div className="app-shell">
       <AppHeader
         onAction={handleAction}
         onHome={openDashboard}
@@ -373,7 +415,9 @@ export default function App() {
             ? "guide"
             : view === "study-books"
               ? "studybook"
-              : activeAction
+              : view === "framework"
+                ? "framework"
+                : activeAction
         }
       />
 
@@ -381,23 +425,44 @@ export default function App() {
         {view === "dashboard" ? (
           <>
             <HeroBanner onSelectParamattha={openParamattha} />
-            <ConceptMapBanner onExplore={() => setActiveAction("conceptmap")} />
+            <ConceptMapBanner
+              onExplore={() => setActiveAction("conceptmap")}
+              onOpenFramework={openFramework}
+            />
             <LearningProgress progress={progress} />
-            <ParicchedaRoadmap onSelectPariccheda={openPariccheda} />
+            <ChapterProgressPanel
+              chapters={progress.chapterProgress}
+              onSelectPariccheda={openPariccheda}
+            />
+            <ParicchedaRoadmap
+              chapterProgress={progress.chapterProgress}
+              onSelectPariccheda={openPariccheda}
+            />
           </>
         ) : null}
 
         {view === "paramattha" && selected ? (
-          <PlaceholderView
-            eyebrow={selected.eyebrow}
-            title={`${selected.title} (${selected.pali})`}
-            description={selected.description}
+          <ParamatthaDetailView
+            paramattha={selected}
             onBack={openDashboard}
+            onOpenChapter={openPariccheda}
+            onOpenConceptMap={() => setActiveAction("conceptmap")}
+            onOpenGuide={() => {
+              setSelectedParamattha(null);
+              setView("cetasika-guide");
+            }}
           />
         ) : null}
 
         {view === "cetasika-guide" ? (
           <CetasikaGuide onBack={openDashboard} />
+        ) : null}
+
+        {view === "framework" ? (
+          <ConceptualFrameworkView
+            onBack={openDashboard}
+            onOpenChapter={openPariccheda}
+          />
         ) : null}
 
         {view === "study-books" ? (
@@ -467,6 +532,30 @@ export default function App() {
           onClose={() => setLinkedCetasikaId(null)}
         />
       ) : null}
-    </div>
+
+      {linkedVithiStageId != null ? (
+        <VithiStageDetailModal
+          stage={getVithiStage(linkedVithiStageId)}
+          onClose={() => setLinkedVithiStageId(null)}
+        />
+      ) : null}
+
+      {linkedRupaId != null ? (
+        <RupaDetailModal
+          rupa={getRupaType(linkedRupaId)}
+          origins={rupaOrigins}
+          onClose={() => setLinkedRupaId(null)}
+        />
+      ) : null}
+
+      {linkedVithimuttaId != null ? (
+        <VithimuttaDetailModal
+          record={getVithimuttaCitta(linkedVithimuttaId)}
+          kind="citta"
+          onClose={() => setLinkedVithimuttaId(null)}
+        />
+      ) : null}
+      </div>
+    </CrossRefProvider>
   );
 }

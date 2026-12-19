@@ -1,6 +1,6 @@
 import { ArrowRightIcon, ConceptMapIcon } from "./Icons";
 
-export default function ConceptMapBanner({ onExplore }) {
+export default function ConceptMapBanner({ onExplore, onOpenFramework }) {
   return (
     <section
       aria-labelledby="concept-map-title"
@@ -38,15 +38,28 @@ export default function ConceptMapBanner({ onExplore }) {
           </div>
         </div>
 
-        <button
-          type="button"
-          onClick={onExplore}
-          aria-label="Concept Map ကို လေ့လာရန်"
-          className="group/cta inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full border border-nibbana/40 bg-nibbana/15 px-4 py-2.5 text-sm font-semibold text-nibbana-soft transition duration-200 hover:-translate-y-0.5 hover:border-nibbana/60 hover:bg-nibbana/25 hover:text-white active:translate-y-0 sm:self-auto"
-        >
-          Explore
-          <ArrowRightIcon className="size-4 transition duration-300 group-hover/cta:translate-x-0.5" />
-        </button>
+        <div className="flex shrink-0 flex-wrap items-center gap-2 self-start sm:self-auto">
+          <button
+            type="button"
+            onClick={onExplore}
+            aria-label="Concept Map ကို လေ့လာရန်"
+            className="group/cta inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full border border-nibbana/40 bg-nibbana/15 px-4 py-2.5 text-sm font-semibold text-nibbana-soft transition duration-200 hover:-translate-y-0.5 hover:border-nibbana/60 hover:bg-nibbana/25 hover:text-white active:translate-y-0 sm:self-auto"
+          >
+            Explore
+            <ArrowRightIcon className="size-4 transition duration-300 group-hover/cta:translate-x-0.5" />
+          </button>
+          {onOpenFramework ? (
+            <button
+              type="button"
+              onClick={onOpenFramework}
+              aria-label="Abhidhamma Conceptual Framework ကို လေ့လာရန်"
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-gold-500/40 bg-gold-500/10 px-4 py-2.5 text-sm font-semibold text-gold-300 transition duration-200 hover:-translate-y-0.5 hover:border-gold-400/70 hover:bg-gold-500/20 hover:text-gold-200 active:translate-y-0"
+            >
+              Framework
+              <span aria-hidden="true">→</span>
+            </button>
+          ) : null}
+        </div>
       </div>
     </section>
   );

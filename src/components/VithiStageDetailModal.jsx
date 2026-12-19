@@ -1,9 +1,6 @@
 import ModalShell from "./ModalShell";
 import { toMyanmarDigits } from "../lib/content";
-import {
-  openCetasikaDetail,
-  openCittaAnalyzer,
-} from "../lib/uiEvents";
+import { useCrossRef } from "../lib/crossRefContext";
 
 function CountChips({ title, ids, onSelect }) {
   if (!Array.isArray(ids) || ids.length === 0) return null;
@@ -44,6 +41,7 @@ function CountChips({ title, ids, onSelect }) {
 }
 
 export default function VithiStageDetailModal({ stage, onClose }) {
+  const crossRef = useCrossRef();
   if (!stage) return null;
 
   const definitionMm = stage.definition?.mm ?? "";
@@ -115,17 +113,17 @@ export default function VithiStageDetailModal({ stage, onClose }) {
             <CountChips
               title="Citta IDs (89)"
               ids={linked.citta_id_89}
-              onSelect={openCittaAnalyzer}
+              onSelect={crossRef.openCitta}
             />
             <CountChips
               title="Citta IDs (121)"
               ids={linked.citta_id_121}
-              onSelect={openCittaAnalyzer}
+              onSelect={crossRef.openCitta}
             />
             <CountChips
               title="Cetasika IDs"
               ids={linked.cetasika_ids}
-              onSelect={openCetasikaDetail}
+              onSelect={crossRef.openCetasika}
             />
             {pakinnakaRefs.length ? (
               <div>

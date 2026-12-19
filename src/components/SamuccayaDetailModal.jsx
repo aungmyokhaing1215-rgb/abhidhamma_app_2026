@@ -1,6 +1,6 @@
 import ModalShell from "./ModalShell";
 import { toMyanmarDigits } from "../lib/content";
-import { openCittaAnalyzer } from "../lib/uiEvents";
+import { useCrossRef } from "../lib/crossRefContext";
 
 function LinkList({ title, items, onSelect }) {
   if (!Array.isArray(items) || items.length === 0) return null;
@@ -41,6 +41,7 @@ export default function SamuccayaDetailModal({
   eyebrow = "Samuccaya · Enriched",
   title = "သမုစ္စည်းတရား အသေးစိတ်",
 }) {
+  const crossRef = useCrossRef();
   if (!category) return null;
 
   const links = category.links ?? {};
@@ -139,12 +140,12 @@ export default function SamuccayaDetailModal({
             <LinkList
               title="Citta IDs (89)"
               items={relatedCitta89}
-              onSelect={openCittaAnalyzer}
+              onSelect={crossRef.openCitta}
             />
             <LinkList
               title="Citta IDs (121)"
               items={relatedCitta121}
-              onSelect={openCittaAnalyzer}
+              onSelect={crossRef.openCitta}
             />
             <LinkList
               title="Cetasikas (Pali)"

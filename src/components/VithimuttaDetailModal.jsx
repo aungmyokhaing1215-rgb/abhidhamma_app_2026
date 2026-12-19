@@ -1,9 +1,6 @@
 import ModalShell from "./ModalShell";
 import { toMyanmarDigits } from "../lib/content";
-import {
-  openCetasikaDetail,
-  openCittaAnalyzer,
-} from "../lib/uiEvents";
+import { useCrossRef } from "../lib/crossRefContext";
 
 function IdChips({ label, ids, onSelect }) {
   if (!Array.isArray(ids) || ids.length === 0) return null;
@@ -44,6 +41,7 @@ function IdChips({ label, ids, onSelect }) {
 }
 
 export default function VithimuttaDetailModal({ record, kind, onClose }) {
+  const crossRef = useCrossRef();
   if (!record) return null;
 
   const isFunction = kind === "function";
@@ -79,7 +77,7 @@ export default function VithimuttaDetailModal({ record, kind, onClose }) {
             {record.id89 != null ? (
               <button
                 type="button"
-                onClick={() => openCittaAnalyzer(record.id89)}
+                onClick={() => crossRef.openCitta(record.id89)}
                 className="rounded-full border border-gold-500/25 bg-gold-500/10 px-2.5 py-1 text-[10px] text-gold-300 transition hover:border-gold-500/60"
               >
                 id_89 {toMyanmarDigits(record.id89)}
@@ -155,10 +153,21 @@ export default function VithimuttaDetailModal({ record, kind, onClose }) {
                   key={(ref.id89 ?? "ref") + "-" + index}
                   className="rounded-lg border border-slate-700/50 bg-slate-950/30 px-2.5 py-1.5"
                 >
-                  <span className="text-[10px] font-medium text-gold-300">
-                    id_89 {toMyanmarDigits(ref.id89 ?? "-")} · id_121{" "}
-                    {toMyanmarDigits(ref.id121 ?? "-")}
-                  </span>
+                  {ref.id89 != null ? (
+                    <button
+                      type="button"
+                      onClick={() => crossRef.openCitta(ref.id89)}
+                      className="text-[10px] font-medium text-gold-300 transition hover:text-gold-200"
+                    >
+                      id_89 {toMyanmarDigits(ref.id89 ?? "-")} · id_121{" "}
+                      {toMyanmarDigits(ref.id121 ?? "-")} →
+                    </button>
+                  ) : (
+                    <span className="text-[10px] font-medium text-gold-300">
+                      id_89 {toMyanmarDigits(ref.id89 ?? "-")} · id_121{" "}
+                      {toMyanmarDigits(ref.id121 ?? "-")}
+                    </span>
+                  )}
                   {ref.roleNoteMm ? (
                     <p className="myanmar-text mt-0.5 text-[11px] text-slate-300">
                       {ref.roleNoteMm}
@@ -179,7 +188,7 @@ export default function VithimuttaDetailModal({ record, kind, onClose }) {
               <IdChips
                 label="Cetasika IDs"
                 ids={record.cetasikaIds}
-                onSelect={openCetasikaDetail}
+                onSelect={crossRef.openCetasika}
               />
             </div>
           </section>

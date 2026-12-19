@@ -12,9 +12,13 @@ import { getEnrichedCitta, getParicchedaByNumber } from "../lib/abhidhammaLoader
 import { toMyanmarDigits } from "../lib/content";
 import {
   BOOKMARK_KEY,
+  markSectionsRead,
   notifyProgressChange,
   readBookmarkedSections,
+  readReadSections,
+  sectionProgressKey,
   toggleSectionBookmark,
+  toggleSectionRead,
 } from "../lib/progress";
 
 const FONT_MIN = 14;
@@ -692,6 +696,25 @@ function PaliReader({
   const [sectionBookmarks, setSectionBookmarks] = useState(() =>
     readBookmarkedSections(),
   );
+  const [readSections, setReadSections] = useState(() =>
+    readReadSections(),
+  );
+
+  const sectionEntries = chapter.sections.map((section) => {
+    const bookmarkId = section.id || section.titlePali;
+    return {
+      bookmarkId,
+      key: sectionProgressKey(chapter.number, section),
+    };
+  });
+  const readCount = sectionEntries.filter((entry) =>
+    readSections.includes(entry.key),
+  ).length;
+  const allRead =
+    sectionEntries.length > 0 && readCount === sectionEntries.length;
+  const readPercent = sectionEntries.length
+    ? Math.round((readCount / sectionEntries.length) * 100)
+    : 0;
 
   return (
     <div className="space-y-4">
@@ -771,105 +794,174 @@ function PaliReader({
         </p>
       ) : null}
 
-      <div className="space-y-4">
-        {chapter.sections.map((section) => (
-          <article
-            key={section.id || section.titlePali}
-            className="rounded-2xl border border-slate-700/60 bg-slate-800/40 p-4 sm:p-5"
-          >
-            <header className="flex flex-wrap items-start justify-between gap-2">
-              <div className="min-w-0">
-                <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300/80">
-                  {section.id || "Section"}
-                </span>
-                <h3 className="myanmar-text mt-1 text-sm font-semibold text-ink">
-                  {section.titleMyanmar || section.titlePali}
-                </h3>
-                {section.titleMyanmar && section.titlePali ? (
-                  <p className="mt-0.5 text-[10px] uppercase tracking-[0.16em] text-slate-500">
-                    {section.titlePali}
-                  </p>
-                ) : null}
-              </div>
-              <button
-                type="button"
-                onClick={() => {
-                  const bookmarkId = section.id || section.titlePali;
-                  setSectionBookmarks(
-                    toggleSectionBookmark(chapter.number, bookmarkId),
-                  );
-                }}
-                aria-pressed={sectionBookmarks.includes(
-                  chapter.number +
-                    ":" +
-                    (section.id || section.titlePali),
-                )}
-                aria-label={
-                  (section.titleMyanmar || section.titlePali) +
-                  " ကို သိမ်းရန်"
-                }
-                className={`shrink-0 rounded-full border px-2.5 py-1 text-[10px] transition ${
-                  sectionBookmarks.includes(
-                    chapter.number +
-                      ":" +
-                      (section.id || section.titlePali),
-                  )
-                    ? "border-gold-500/40 bg-gold-500/15 text-gold-300"
-                    : "border-slate-700/70 bg-slate-800/60 text-slate-500 hover:text-white"
-                }`}
-              >
-                {sectionBookmarks.includes(
-                  chapter.number +
-                    ":" +
-                    (section.id || section.titlePali),
+      {sectionEntries.length > 0 ? (
+        <div className="rounded-xl border border-slate-700/60 bg-slate-900/30 px-3.5 py-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <p className="myanmar-text text-xs font-semibold text-slate-200">
+                ဖတ်ပြီး အပိုင်းများ
+              </p>
+              <p className="myanmar-text mt-0.5 text-[10px] text-slate-500">
+                {toMyanmarDigits(readCount)} /{" "}
+                {toMyanmarDigits(sectionEntries.length)} အပိုင်း ·{" "}
+                {toMyanmarDigits(readPercent)}%
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() =>
+                setReadSections(
+                  markSectionsRead(
+                    chapter.number,
+                    sectionEntries.map((entry) => entry.bookmarkId),
+                    !allRead,
+                  ),
                 )
-                  ? "★ သိမ်းထားပြီး"
-                  : "☆ သိမ်းရန်"}
-              </button>
-            </header>
+              }
+              className={`rounded-full border px-3 py-1.5 text-[10px] font-semibold transition ${
+                allRead
+                  ? "border-cetasika/40 bg-cetasika/10 text-cetasika-soft hover:border-cetasika/60"
+                  : "border-slate-700/70 bg-slate-800/60 text-slate-400 hover:border-gold-500/40 hover:text-white"
+              }`}
+            >
+              {allRead
+                ? "အားလုံး မဖတ်ရသေးဟု ပြန်ထားရန်"
+                : "အားလုံး ဖတ်ပြီးအမှတ်ချ"}
+            </button>
+          </div>
+          <div
+            role="progressbar"
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={readPercent}
+            aria-label="ပါဠိတော်အပိုင်းများ ဖတ်ပြီးမှု"
+            className="mt-2 h-2 overflow-hidden rounded-full bg-slate-800"
+          >
+            <div
+              className="h-full rounded-full bg-gradient-to-r from-cetasika to-cetasika-soft transition-[width] duration-300"
+              style={{ width: readPercent + "%" }}
+            />
+          </div>
+        </div>
+      ) : null}
 
-            {section.paliMyanmar ? (
-              <div className="mt-4 space-y-3">
-                <div>
-                  <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-500">
-                    မြန်မာစာ
+      <div className="space-y-4">
+        {chapter.sections.map((section) => {
+          const bookmarkId = section.id || section.titlePali;
+          const sectionKey = sectionProgressKey(chapter.number, section);
+          const isBookmarked = sectionBookmarks.includes(sectionKey);
+          const isRead = readSections.includes(sectionKey);
+          return (
+            <article
+              key={bookmarkId}
+              className="rounded-2xl border border-slate-700/60 bg-slate-800/40 p-4 sm:p-5"
+            >
+              <header className="flex flex-wrap items-start justify-between gap-2">
+                <div className="min-w-0">
+                  <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300/80">
+                    {section.id || "Section"}
                   </span>
-                  <p
-                    className="myanmar-text mt-1 whitespace-pre-line text-slate-200"
-                    style={{ fontSize }}
-                  >
-                    {section.paliMyanmar}
-                  </p>
+                  <h3 className="myanmar-text mt-1 text-sm font-semibold text-ink">
+                    {section.titleMyanmar || section.titlePali}
+                  </h3>
+                  {section.titleMyanmar && section.titlePali ? (
+                    <p className="mt-0.5 text-[10px] uppercase tracking-[0.16em] text-slate-500">
+                      {section.titlePali}
+                    </p>
+                  ) : null}
                 </div>
+                <div className="flex shrink-0 flex-wrap items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSectionBookmarks(
+                        toggleSectionBookmark(
+                          chapter.number,
+                          bookmarkId,
+                        ),
+                      )
+                    }
+                    aria-pressed={isBookmarked}
+                    aria-label={
+                      (section.titleMyanmar || section.titlePali) +
+                      " ကို သိမ်းရန်"
+                    }
+                    className={`rounded-full border px-2.5 py-1 text-[10px] transition ${
+                      isBookmarked
+                        ? "border-gold-500/40 bg-gold-500/15 text-gold-300"
+                        : "border-slate-700/70 bg-slate-800/60 text-slate-500 hover:text-white"
+                    }`}
+                  >
+                    {isBookmarked ? "★ သိမ်းထားပြီး" : "☆ သိမ်းရန်"}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setReadSections(
+                        toggleSectionRead(chapter.number, bookmarkId),
+                      )
+                    }
+                    aria-pressed={isRead}
+                    aria-label={
+                      (section.titleMyanmar || section.titlePali) +
+                      " ဖတ်ပြီးအမှတ်ချရန်"
+                    }
+                    className={`rounded-full border px-2.5 py-1 text-[10px] transition ${
+                      isRead
+                        ? "border-cetasika/40 bg-cetasika/15 text-cetasika-soft"
+                        : "border-slate-700/70 bg-slate-800/60 text-slate-500 hover:border-cetasika/40 hover:text-cetasika-soft"
+                    }`}
+                  >
+                    {isRead ? "✓ ဖတ်ပြီး" : "○ မဖတ်ရသေး"}
+                  </button>
+                </div>
+              </header>
 
-                {romanVisible && section.paliRoman ? (
-                  <div className="border-t border-slate-700/50 pt-3">
+              {section.paliMyanmar ? (
+                <div className="mt-4 space-y-3">
+                  <div>
                     <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-500">
-                      Roman
+                      မြန်မာစာ
                     </span>
                     <p
-                      className="mt-1 whitespace-pre-line leading-relaxed text-slate-400"
-                      style={{ fontSize: Math.max(FONT_MIN, fontSize - 1) }}
+                      className="myanmar-text mt-1 whitespace-pre-line text-slate-200"
+                      style={{ fontSize }}
                     >
-                      {section.paliRoman}
+                      {section.paliMyanmar}
                     </p>
                   </div>
-                ) : null}
-              </div>
-            ) : (
-              <div className="mt-3 space-y-2">
-                {section.summary ? (
-                  <p className="myanmar-text text-sm text-slate-300">
-                    {section.summary}
+
+                  {romanVisible && section.paliRoman ? (
+                    <div className="border-t border-slate-700/50 pt-3">
+                      <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-500">
+                        Roman
+                      </span>
+                      <p
+                        className="mt-1 whitespace-pre-line leading-relaxed text-slate-400"
+                        style={{
+                          fontSize: Math.max(FONT_MIN, fontSize - 1),
+                        }}
+                      >
+                        {section.paliRoman}
+                      </p>
+                    </div>
+                  ) : null}
+                </div>
+              ) : (
+                <div className="mt-3 space-y-2">
+                  {section.summary ? (
+                    <p className="myanmar-text text-sm text-slate-300">
+                      {section.summary}
+                    </p>
+                  ) : null}
+                  <p className="text-xs text-slate-500">
+                    ဤအပိုင်းအတွက် ပါဠိစာသား မရှိပါ။
                   </p>
-                ) : null}
-                <p className="text-xs text-slate-500">
-                  ဤအပိုင်းအတွက် ပါဠိစာသား မရှိပါ။
-                </p>
-              </div>
-            )}
-          </article>
-        ))}
+                </div>
+              )}
+            </article>
+          );
+        })}
       </div>
     </div>
   );

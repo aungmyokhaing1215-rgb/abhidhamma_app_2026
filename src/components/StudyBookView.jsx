@@ -32,10 +32,8 @@ import {
 } from "../lib/studyBookState";
 import { toMyanmarDigits } from "../lib/content";
 import { findGlossaryMatches } from "../lib/studyBookGlossary";
-import {
-  openCetasikaDetail,
-  openCittaAnalyzer,
-} from "../lib/uiEvents";
+import { notifyProgressChange } from "../lib/progress";
+import { useCrossRef } from "../lib/crossRefContext";
 
 const books = getStudyBooks();
 const paricchedas = getAllParicchedas();
@@ -185,6 +183,7 @@ export default function StudyBookView({
   onOpenChapter,
   onOpenQuiz,
 }) {
+  const crossRef = useCrossRef();
   const [position, setPosition] = useState(() => getInitialPosition(books));
   const [query, setQuery] = useState("");
   const [searchScope, setSearchScope] = useState("book");
@@ -309,11 +308,12 @@ export default function StudyBookView({
 
   useEffect(() => {
     if (!page) return;
-    saveLastReadingPosition({
+    const saved = saveLastReadingPosition({
       bookId,
       chapterNumber,
       pageNumber: page.number,
     });
+    if (saved) notifyProgressChange();
   }, [bookId, chapterNumber, page]);
 
   useEffect(() => {
@@ -1116,8 +1116,8 @@ export default function StudyBookView({
                       type="button"
                       onClick={() =>
                         entry.kind === "citta"
-                          ? openCittaAnalyzer(entry.id)
-                          : openCetasikaDetail(entry.id)
+                          ? crossRef.openCitta(entry.id)
+                          : crossRef.openCetasika(entry.id)
                       }
                       className="w-full rounded-lg border border-slate-700/50 bg-slate-900/30 px-2.5 py-1.5 text-left transition hover:border-gold-500/40 hover:bg-slate-800/60"
                     >

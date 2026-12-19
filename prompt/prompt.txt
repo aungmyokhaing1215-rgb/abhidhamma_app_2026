@@ -219,7 +219,7 @@ Study Book နှင့် ဆက်စပ်ပြီး လေ့လာသူ 
 ဦးစားပေးလုပ်သင့်တဲ့ ၃ ခုက — **page bookmark + resume**, **မြန်မာနှင့်တွဲဖက်ဖတ်နိုင်မှု**, **term/glossary cross-linking** ဖြစ်ပါသည်။ 
 ----------------- 
 
-abhidhamma app project Conceptual framework
+abhidhamma Conceptual framework
 
 --------------
  "You are a careful Theravāda Abhidhamma translator.",

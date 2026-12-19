@@ -531,6 +531,36 @@ export function buildFlashcards(count = 12) {
     }));
 }
 
+let cachedSrsDeck = null;
+
+export function buildSrsDeck() {
+  if (cachedSrsDeck) return cachedSrsDeck;
+  const pool = SEARCH_ENTRIES.filter(
+    (entry) => entry.paliRoman && (entry.myanmar || entry.paliMyanmar),
+  );
+
+  cachedSrsDeck = pool.map((entry) => ({
+    id: "srs-" + entry.id,
+    front: entry.paliRoman,
+    frontMyanmar: entry.paliMyanmar,
+    back: entry.myanmar || entry.paliMyanmar,
+    definition:
+      entry.enriched?.definition?.mm ??
+      entry.pakinnaka?.meaningMy ??
+      entry.summary ??
+      "",
+    definitionEn:
+      entry.enriched?.definition?.en ??
+      entry.pakinnaka?.meaningEn ??
+      "",
+    chapter: entry.chapterName,
+    typeLabel: entry.typeLabel,
+    chapterNumber: entry.chapterNumber,
+  }));
+
+  return cachedSrsDeck;
+}
+
 function atPath(value, path) {
   return path.reduce(
     (current, key) =>
@@ -919,10 +949,10 @@ export function buildQuiz(count = 10, chapterNumber = null) {
 export function readStudyScore() {
   try {
     if (typeof window === "undefined" || !window.localStorage) {
-      return { attempted: 0, correct: 0, topics: {} };
+      return { attempted: 0, correct: 0, topics: {}, chapters: {} };
     }
     const raw = window.localStorage.getItem(QUIZ_SCORE_KEY);
-    if (!raw) return { attempted: 0, correct: 0, topics: {} };
+    if (!raw) return { attempted: 0, correct: 0, topics: {}, chapters: {} };
     const parsed = JSON.parse(raw);
     return {
       attempted: Number(parsed?.attempted) || 0,
@@ -931,13 +961,21 @@ export function readStudyScore() {
         parsed?.topics && typeof parsed.topics === "object"
           ? parsed.topics
           : {},
+      chapters:
+        parsed?.chapters && typeof parsed.chapters === "object"
+          ? parsed.chapters
+          : {},
     };
   } catch {
-    return { attempted: 0, correct: 0, topics: {} };
+    return { attempted: 0, correct: 0, topics: {}, chapters: {} };
   }
 }
 
-export function recordStudyAnswer(isCorrect, topic = "အခြား") {
+export function recordStudyAnswer(
+  isCorrect,
+  topic = "အခြား",
+  chapterNumber = null,
+) {
   const current = readStudyScore();
   const topics = { ...(current.topics ?? {}) };
   const previousTopic = topics[topic] ?? { attempted: 0, correct: 0 };
@@ -946,10 +984,25 @@ export function recordStudyAnswer(isCorrect, topic = "အခြား") {
     correct: previousTopic.correct + (isCorrect ? 1 : 0),
   };
 
+  const chapters = { ...(current.chapters ?? {}) };
+  const numericChapter = Number(chapterNumber);
+  if (Number.isFinite(numericChapter) && numericChapter > 0) {
+    const chapterKey = String(numericChapter);
+    const previousChapter = chapters[chapterKey] ?? {
+      attempted: 0,
+      correct: 0,
+    };
+    chapters[chapterKey] = {
+      attempted: previousChapter.attempted + 1,
+      correct: previousChapter.correct + (isCorrect ? 1 : 0),
+    };
+  }
+
   const next = {
     attempted: current.attempted + 1,
     correct: current.correct + (isCorrect ? 1 : 0),
     topics,
+    chapters,
   };
   try {
     if (typeof window !== "undefined" && window.localStorage) {
@@ -968,7 +1021,7 @@ export function resetStudyScore() {
       window.localStorage.removeItem(QUIZ_SCORE_KEY);
       notifyProgressChange();
     }
-    return { attempted: 0, correct: 0, topics: {} };
+    return { attempted: 0, correct: 0, topics: {}, chapters: {} };
   } catch {
     return readStudyScore();
   }
